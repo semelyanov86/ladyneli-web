@@ -3,9 +3,20 @@ title = "Gitleaks configuration for ladyneli-web"
 [extend]
 useDefault = true
 
-[allowlist]
+[[allowlists]]
 description = "Allow non-secret example environment templates and documentation mockups"
 paths = [
     '''^\.env\.example$''',
     '''^documentation/''',
+]
+
+[[allowlists]]
+description = "Allow dummy test password literals in Pest tests"
+condition = "AND"
+paths = [
+    '''^tests/''',
+]
+regexes = [
+    '''initial-secret-123''',
+    '''other-secret-456''',
 ]
