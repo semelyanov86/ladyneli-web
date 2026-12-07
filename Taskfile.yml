@@ -75,7 +75,7 @@ tasks:
   composer-audit:
     desc: "Audit Composer packages for security advisories"
     cmds:
-      - composer audit --abandoned=report
+      - composer audit --locked --abandoned=report
 
   npm-audit:
     desc: "Audit npm packages with time-boxed allowlist"

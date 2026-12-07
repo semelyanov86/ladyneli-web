@@ -57,7 +57,7 @@ jobs:
           coverage: none
 
       - name: Audit Composer dependencies
-        run: composer audit --abandoned=report
+        run: composer audit --locked --abandoned=report
 
       - name: Setup Node.js 24
         uses: actions/setup-node@v4
