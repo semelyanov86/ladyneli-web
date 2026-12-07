@@ -1,0 +1,22 @@
+{
+  "page": "blog/12-wedding-format.html",
+  "mode": "gallery",
+  "photos": [
+    {
+      "label": "Регистрация без торжества",
+      "image": "b13-civil-registration.png",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "label": "Торжественная церемония",
+      "image": "b13-wedding-ceremony.png",
+      "size": [
+        1200,
+        800
+      ]
+    }
+  ]
+}

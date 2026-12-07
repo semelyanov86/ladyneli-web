@@ -1,0 +1,62 @@
+.mock-photo {
+  position: relative;
+  inline-size: 100%;
+  min-inline-size: 0;
+  margin: 12px 0 15px;
+  overflow: hidden;
+  border-radius: 12px;
+  isolation: isolate;
+  background: #e4e9e1;
+}
+.mock-photo-frame { position: relative; aspect-ratio: var(--photo-ratio); overflow: hidden; }
+.mock-photo .mock-photo-frame img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  max-block-size: none;
+  max-inline-size: none;
+  border-radius: 0;
+  filter: none;
+  object-fit: cover;
+}
+.mock-photo[data-tile] .mock-photo-frame img {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  block-size: var(--tile-scale, 300%);
+  transform: translate(calc(-1 * var(--tile-x, 25%)), calc(-1 * var(--tile-y, 0%)));
+}
+.mock-photo[data-tile="planning"] { --tile-x: 75%; }
+.mock-photo[data-tile="groom"] { --tile-x: 70%; --tile-scale: 415%; }
+.mock-photo[data-tile="coordinator"] { --tile-x: 82%; --tile-scale: 415%; }
+.mock-photo[data-tile="budget"] { --tile-y: 33.333%; }
+.mock-photo[data-tile="mountains"] { --tile-x: 75%; --tile-y: 33.333%; }
+.mock-photo[data-tile="couple"] { --tile-y: 66.666%; }
+.mock-photo[data-tile="flowers"] { --tile-x: 33%; }
+.mock-photo[data-tile="beauty"] { --tile-x: 29%; --tile-y: 66.666%; }
+.mock-photo-caption {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  display: grid;
+  gap: 2px;
+  padding: clamp(14px, 2vw, 22px) 12px 10px;
+  background: linear-gradient(transparent, #152924e8 52%, #152924fa);
+  color: #fffdf7;
+  line-height: 1.25;
+}
+.mock-photo .mock-photo-caption span { position: static; padding: 0; inset: auto; background: none; color: inherit; }
+.mock-photo-label { font-size: .75rem; font-weight: 600; }
+.mock-photo-size { font-size: clamp(.82rem, 1.3vw, 1rem); font-variant-numeric: tabular-nums; }
+.mock-photo-credit { font-size: .68rem; }
+.mock-photo-credit a { color: inherit; }
+.hero-art:has(> .mock-photo) { inline-size: 100%; }
+.hero-art > .mock-photo { margin: 0; border-radius: 18px; }
+.team-slots .mock-photo { inline-size: min(100%, 250px); }
+.mock-photo-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 24px 0; }
+.mock-photo-gallery[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mock-photo-gallery .mock-photo { margin: 0; }
+@media (max-width: 600px) {
+  .mock-photo-gallery, .mock-photo-gallery[data-count="3"] { grid-template-columns: minmax(0, 1fr); }
+}

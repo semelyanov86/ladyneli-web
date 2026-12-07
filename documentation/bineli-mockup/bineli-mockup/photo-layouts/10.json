@@ -1,0 +1,33 @@
+{
+  "page": "blog/16-city-choice.html",
+  "mode": "gallery",
+  "photos": [
+    {
+      "label": "Тбилиси",
+      "image": "catalog-tbilisi.jpg",
+      "size": [
+        1200,
+        800
+      ],
+      "city": "tbilisi"
+    },
+    {
+      "label": "Батуми",
+      "image": "catalog-batumi.jpg",
+      "size": [
+        1200,
+        800
+      ],
+      "city": "batumi"
+    },
+    {
+      "label": "Кутаиси",
+      "image": "catalog-kutaisi.jpg",
+      "size": [
+        1200,
+        800
+      ],
+      "city": "kutaisi"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "alpine-js": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "computedHash": "f7a9d78988248f32cfba61f8b1b87b4dc0ca2db42a6eadcf301b66b7367e03a2",
+      "skillPath": "alpine-js/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github"
+    },
+    "laravel-blade-component-patterns": {
+      "commit": "8868214ee3fe0eee4e865dd07dbb9832a05b6ddc",
+      "computedHash": "bd8a236bca27ceb4916adfa22a8d44fce22aa9ac1a4357d6379dd535bc2bbccb",
+      "skillPath": "skills/laravel-blade-component-patterns/SKILL.md",
+      "source": "iSerter/laravel-claude-agents",
+      "sourceType": "github"
+    },
+    "laravel-patterns": {
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "computedHash": "a05d0cb036c1bd75998d368b049b758a867cbe03d88c98fec62aa421ee7939c4",
+      "skillPath": "skills/laravel-patterns/SKILL.md",
+      "source": "affaan-m/ECC",
+      "sourceType": "github"
+    },
+    "laravel-specialist": {
+      "commit": "a18b83dc75227e1900e1cdd450d5834dd6cf7e9f",
+      "computedHash": "5bacc1bd283933bfac24370008404feacce6f376eb52512a45ac371cf7115559",
+      "skillPath": "plugin/skills/laravel-specialist/SKILL.md",
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github"
+    },
+    "php-pro": {
+      "commit": "a18b83dc75227e1900e1cdd450d5834dd6cf7e9f",
+      "computedHash": "0948b9b5dbe0dcaa2fe604a311595c650539307ab194eacfef3c76f97aa42f13",
+      "skillPath": "plugin/skills/php-pro/SKILL.md",
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github"
+    },
+    "tailwind-4-docs": {
+      "commit": "634ec184c36e495fae1d8cf7975df7e6969e3a89",
+      "computedHash": "263961b82698e3defdb26dd6a1b7328044517e67a3bbe91c1b33bb2a4273f4ee",
+      "skillPath": "skills/tailwind-4-docs/SKILL.md",
+      "source": "Lombiq/Tailwind-Agent-Skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

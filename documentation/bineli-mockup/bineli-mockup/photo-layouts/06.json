@@ -1,0 +1,46 @@
+{
+  "page": "services.html",
+  "mode": "cards",
+  "photos": [
+    {
+      "label": "Свадебный образ",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        900
+      ],
+      "tile": "beauty",
+      "card": "beauty"
+    },
+    {
+      "label": "Букет и цветы",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        900
+      ],
+      "tile": "flowers",
+      "card": "flowers"
+    },
+    {
+      "label": "Оформление церемонии",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        900
+      ],
+      "tile": "mountains",
+      "card": "decor"
+    },
+    {
+      "label": "Сервировка свадебного ужина",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        900
+      ],
+      "tile": "planning",
+      "card": "dinner"
+    }
+  ]
+}

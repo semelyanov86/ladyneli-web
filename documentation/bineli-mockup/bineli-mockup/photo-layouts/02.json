@@ -1,0 +1,34 @@
+{
+  "page": "packages.html",
+  "mode": "cards",
+  "photos": [
+    {
+      "label": "Регистрация в Доме юстиции",
+      "image": "b13-civil-registration.png",
+      "size": [
+        1200,
+        800
+      ],
+      "heading": "Регистрация брака в Доме юстиции"
+    },
+    {
+      "label": "Торжественная церемония в ЗАГСе",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        800
+      ],
+      "tile": "couple",
+      "heading": "Свадебная церемония в ЗАГСе"
+    },
+    {
+      "label": "Выездная церемония",
+      "image": "b13-wedding-ceremony.png",
+      "size": [
+        1200,
+        800
+      ],
+      "heading": "Выездная свадебная церемония в Грузии"
+    }
+  ]
+}

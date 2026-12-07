@@ -1,0 +1,11 @@
+.catalog-package-help { width: min(calc(100% - 28px), 720px); margin: 0 auto 24px; text-align: center; }
+.catalog-proposal { width: min(100%, 740px); }
+.catalog-proposal textarea { min-width: 0; }
+.catalog-proposal .control-badge {
+  justify-self: start;
+  align-self: flex-start;
+  max-width: 100%;
+  margin: 0;
+}
+.catalog-proposal .form-field textarea { resize: vertical; }
+.catalog-proposal [data-proposal-result]:not([hidden]) { padding: 10px 12px; border-radius: 8px; background: var(--sage); }

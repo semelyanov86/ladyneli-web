@@ -1,0 +1,15 @@
+{
+  "page": "index.html",
+  "mode": "hero",
+  "photos": [
+    {
+      "label": "Свадьба в Грузии",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1600,
+        1200
+      ],
+      "tile": "mountains"
+    }
+  ]
+}

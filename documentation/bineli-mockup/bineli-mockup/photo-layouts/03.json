@@ -1,0 +1,16 @@
+{
+  "page": "cities/tbilisi.html",
+  "mode": "cards",
+  "photos": [
+    {
+      "label": "Церемония на Мтацминде",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        800
+      ],
+      "tile": "mountains",
+      "card": "mountain"
+    }
+  ]
+}

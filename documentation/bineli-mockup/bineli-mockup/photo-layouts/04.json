@@ -1,0 +1,15 @@
+{
+  "page": "cities/batumi.html",
+  "mode": "cards",
+  "photos": [
+    {
+      "label": "Свадьба на побережье",
+      "image": "b13-wedding-ceremony.png",
+      "size": [
+        1200,
+        800
+      ],
+      "card": "coast"
+    }
+  ]
+}

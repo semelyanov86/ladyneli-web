@@ -1,0 +1,16 @@
+{
+  "page": "cities/kutaisi.html",
+  "mode": "cards",
+  "photos": [
+    {
+      "label": "Камерная свадьба в Кутаиси",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        800
+      ],
+      "tile": "couple",
+      "card": "wedding"
+    }
+  ]
+}

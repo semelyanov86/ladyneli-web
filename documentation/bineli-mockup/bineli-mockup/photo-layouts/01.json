@@ -1,0 +1,26 @@
+{
+  "page": "about.html",
+  "mode": "cards",
+  "photos": [
+    {
+      "label": "Портрет Ильи",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        1500
+      ],
+      "tile": "groom",
+      "heading": "Илья Билецки"
+    },
+    {
+      "label": "Портрет Евгении",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        1500
+      ],
+      "tile": "coordinator",
+      "heading": "Евгения"
+    }
+  ]
+}

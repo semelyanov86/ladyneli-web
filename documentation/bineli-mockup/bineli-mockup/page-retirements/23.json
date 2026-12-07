@@ -1,0 +1,16 @@
+{
+  "path": "ru/vyezdnaya-ceremoniya/index.html",
+  "target": "packages.html#outdoor-ceremony",
+  "heading": "Выездная церемония в Грузии",
+  "topic": "vyezdnaya-ceremoniya",
+  "links": [
+    [
+      "packages.html#comparison",
+      "Сравнить с церемонией в ЗАГСе"
+    ],
+    [
+      "blog/15-day-coordination.html",
+      "Как спланировать трансфер и координацию"
+    ]
+  ]
+}

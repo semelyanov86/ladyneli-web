@@ -1,0 +1,24 @@
+{
+  "page": "blog/15-day-coordination.html",
+  "mode": "gallery",
+  "photos": [
+    {
+      "label": "Координация подготовки",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        800
+      ],
+      "tile": "planning"
+    },
+    {
+      "label": "Площадка перед церемонией",
+      "image": "blog-category-atlas.png",
+      "size": [
+        1200,
+        800
+      ],
+      "tile": "mountains"
+    }
+  ]
+}

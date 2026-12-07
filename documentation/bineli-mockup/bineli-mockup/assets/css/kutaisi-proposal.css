@@ -1,0 +1,51 @@
+.catalog-package-help { width: min(calc(100% - 28px), 720px); margin: 0 auto 24px; text-align: center; }
+.catalog-proposal { width: min(100%, 740px); }
+.catalog-proposal textarea { min-width: 0; }
+.catalog-proposal legend {
+  max-width: 100%;
+  padding-inline: 5px;
+  font: 650 1rem/1.4 system-ui, sans-serif;
+}
+.catalog-proposal .catalog-options {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 8px;
+}
+.catalog-proposal .catalog-option {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  min-width: 0;
+  min-height: 44px;
+  gap: 4px 9px;
+  padding: 9px 10px;
+  border: 1px solid var(--catalog-border);
+  border-radius: 9px;
+  background: var(--paper);
+}
+.catalog-proposal .catalog-option:has(input:checked) {
+  border-color: #80998a;
+  background: #eaf0e9;
+}
+.catalog-proposal .catalog-option > input[type="checkbox"] {
+  grid-area: 1 / 1;
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  margin: 2px 0 0;
+  padding: 0;
+}
+.catalog-proposal .catalog-option > span:not(.control-badge) {
+  grid-area: 1 / 2;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.catalog-proposal .catalog-option > .control-badge { grid-area: 2 / 2; }
+.catalog-proposal .control-badge {
+  justify-self: start;
+  align-self: flex-start;
+  max-width: 100%;
+  margin: 0;
+}
+.catalog-proposal .form-field textarea { resize: vertical; }
+.catalog-proposal [data-proposal-result]:not([hidden]) { padding: 10px 12px; border-radius: 8px; background: var(--sage); }
