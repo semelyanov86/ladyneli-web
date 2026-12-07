@@ -1,0 +1,190 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  security:
+    name: Security & Secrets
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Ensure no secret files are tracked in Git
+        run: |
+          set -euo pipefail
+          forbidden=$(git ls-files -- '.env' '.env.*' | grep -vxE '\.env\.(example|testing)' || true)
+          if [[ -n "$forbidden" ]]; then
+            echo "::error::Forbidden environment files tracked in Git:"
+            echo "$forbidden"
+            exit 1
+          fi
+
+      - name: Scan repository for leaked secrets (Gitleaks)
+        env:
+          GITLEAKS_VERSION: '8.24.2'
+        run: |
+          set -euo pipefail
+          tools_dir="$(mktemp -d "$RUNNER_TEMP/gitleaks.XXXXXX")"
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" \
+            -o "$tools_dir/gitleaks.tar.gz"
+          tar -xzf "$tools_dir/gitleaks.tar.gz" -C "$tools_dir" gitleaks
+          "$tools_dir/gitleaks" version
+          "$tools_dir/gitleaks" detect --source . --config .gitleaks.toml --no-banner --redact --verbose
+
+      - name: Setup PHP 8.5
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          tools: composer:v2
+          coverage: none
+
+      - name: Audit Composer dependencies
+        run: composer audit --abandoned=report
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Audit npm dependencies
+        run: npm run audit
+
+  quality:
+    name: Code Quality (PHP, Blade, JS)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP 8.5
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: mbstring, xml, dom, curl, gd, intl, zip, bcmath, sqlite3, pdo_sqlite, pdo_mysql, pcntl
+          tools: composer:v2
+          coverage: none
+
+      - name: Validate composer.json
+        run: composer validate --strict --no-check-publish
+
+      - name: Cache Composer packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.composer/cache
+          key: composer-8.5-${{ hashFiles('composer.lock', 'vendor-bin/phplint/composer.lock') }}
+          restore-keys: |
+            composer-8.5-
+
+      - name: Install Composer dependencies & phplint
+        run: |
+          composer install --no-interaction --prefer-dist
+          composer bin phplint install --no-interaction --prefer-dist
+
+      - name: Verify composer.json normalization
+        run: composer normalize --dry-run --no-interaction
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install npm dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Prepare environment
+        run: |
+          cp -n .env.example .env
+          php artisan key:generate --force
+
+      - name: Run phplint
+        run: composer lint
+
+      - name: Check PHP code style (Pint)
+        run: composer phpcs:check
+
+      - name: Run static analysis (PHPStan / Larastan)
+        run: composer phpstan
+
+      - name: Check Rector rules
+        run: composer rector-check
+
+      - name: Compile Blade templates
+        run: |
+          php artisan view:cache
+          php artisan view:clear
+
+      - name: Check Blade, CSS & JS formatting (Prettier)
+        run: npm run format:check
+
+      - name: Lint JS files (ESLint)
+        run: npm run lint:check
+
+  tests:
+    name: Tests & Build (Pest + Vite)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP 8.5
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: mbstring, xml, dom, curl, gd, intl, zip, bcmath, sqlite3, pdo_sqlite, pdo_mysql, pcntl
+          tools: composer:v2
+          coverage: none
+
+      - name: Cache Composer packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.composer/cache
+          key: composer-8.5-${{ hashFiles('composer.lock') }}
+          restore-keys: |
+            composer-8.5-
+
+      - name: Install Composer dependencies
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install npm dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Prepare environment
+        run: |
+          cp -n .env.example .env
+          php artisan key:generate --force
+
+      - name: Build frontend assets (Vite)
+        run: npm run build
+
+      - name: Run Pest test suite
+        run: php artisan test --compact

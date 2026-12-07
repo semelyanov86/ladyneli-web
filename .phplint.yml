@@ -1,0 +1,15 @@
+path:
+  - ./
+jobs: 10
+cache-adapter:
+  - never
+file-extensions:
+  - php
+exclude:
+  - vendor
+  - vendor-bin
+  - public
+  - storage
+  - node_modules
+  - documentation
+  - var

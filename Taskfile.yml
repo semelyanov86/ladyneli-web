@@ -1,0 +1,214 @@
+version: '3'
+
+tasks:
+  var:
+    desc: "Ensure var/cache directory exists"
+    cmds:
+      - mkdir -p var/cache
+
+  vendor:
+    desc: "Install Composer dependencies"
+    cmds:
+      - composer install
+      - composer bin phplint install
+    sources:
+      - composer.json
+      - composer.lock
+      - vendor-bin/phplint/composer.json
+      - vendor-bin/phplint/composer.lock
+
+  install:
+    desc: "Full local project setup"
+    cmds:
+      - composer install
+      - composer bin phplint install
+      - npm install
+      - php -r "file_exists('.env') || copy('.env.example', '.env');"
+      - php artisan key:generate
+      - php -r "file_exists('database/database.sqlite') || touch('database/database.sqlite');"
+      - php artisan migrate --force
+      - php artisan db:seed --force
+      - php artisan storage:link --force
+      - php artisan filament:assets
+      - npm run build
+      - php artisan optimize:clear
+
+  check:
+    desc: "Run all quality checks (PHP, Blade, JS, security audits)"
+    cmds:
+      - task: composer-validate
+      - task: composer-normalize:check
+      - task: audit
+      - task: lint
+      - task: phpcs
+      - task: phpstan
+      - task: rector
+      - task: blade:check
+      - task: format:check
+      - task: eslint:check
+
+  fix:
+    desc: "Run all automatic code fixers"
+    cmds:
+      - task: rector:fix
+      - task: fixcs
+      - task: prettier
+      - task: eslint
+      - task: composer-normalize
+      - task: lint
+
+  composer-validate:
+    desc: "Validate composer.json and composer.lock"
+    cmds:
+      - composer validate --strict --no-check-publish
+
+  composer-normalize:
+    desc: "Normalize composer.json"
+    cmds:
+      - composer normalize --no-interaction
+
+  composer-normalize:check:
+    desc: "Verify composer.json normalization"
+    cmds:
+      - composer normalize --dry-run --no-interaction
+
+  composer-audit:
+    desc: "Audit Composer packages for security advisories"
+    cmds:
+      - composer audit --abandoned=report
+
+  npm-audit:
+    desc: "Audit npm packages with time-boxed allowlist"
+    cmds:
+      - npm run audit
+
+  audit:
+    desc: "Audit both backend and frontend dependencies"
+    cmds:
+      - task: composer-audit
+      - task: npm-audit
+
+  lint:
+    desc: "Check PHP syntax across the codebase via phplint"
+    cmds:
+      - composer lint
+    deps: [var]
+
+  phpcs:
+    desc: "Check PHP code style via Laravel Pint"
+    cmds:
+      - composer phpcs:check
+
+  fixcs:
+    desc: "Fix PHP code style via Laravel Pint"
+    cmds:
+      - composer phpcs
+
+  phpstan:
+    desc: "Run PHPStan / Larastan static analysis (level max)"
+    cmds:
+      - composer phpstan
+
+  rector:
+    desc: "Check Rector rules (dry-run)"
+    cmds:
+      - composer rector-check
+
+  rector:fix:
+    desc: "Apply Rector refactorings"
+    cmds:
+      - composer rector
+
+  blade:check:
+    desc: "Compile all Blade templates to catch syntax errors"
+    cmds:
+      - php artisan view:cache
+      - php artisan view:clear
+
+  prettier:
+    desc: "Format Blade, CSS, and JS files with Prettier"
+    cmds:
+      - npm run format
+
+  format:check:
+    desc: "Check Blade, CSS, and JS formatting with Prettier"
+    cmds:
+      - npm run format:check
+
+  eslint:
+    desc: "Lint and autofix JS files with ESLint"
+    cmds:
+      - npm run lint
+
+  eslint:check:
+    desc: "Check JS files with ESLint (no autofix)"
+    cmds:
+      - npm run lint:check
+
+  test:
+    desc: "Run Pest test suite"
+    cmds:
+      - composer test
+
+  test:stop:
+    desc: "Run Pest tests and stop on first failure"
+    cmds:
+      - ./vendor/bin/pest --bail
+
+  dev:
+    desc: "Run Vite dev server"
+    cmds:
+      - npm run dev
+
+  build:
+    desc: "Build frontend assets for production"
+    cmds:
+      - npm run build
+
+  start:
+    desc: "Start application with Laravel Octane (FrankenPHP)"
+    cmds:
+      - php artisan octane:start --server=frankenphp
+
+  start-dev:
+    desc: "Start application with Laravel Octane (FrankenPHP) in watch mode"
+    cmds:
+      - php artisan octane:start --server=frankenphp --watch
+
+  reload:
+    desc: "Reload Laravel Octane workers"
+    cmds:
+      - php artisan octane:reload
+
+  work:
+    desc: "Start Laravel queue worker"
+    cmds:
+      - php artisan queue:work
+
+  seed:
+    desc: "Run database seeders (creates default Filament admin)"
+    cmds:
+      - php artisan db:seed
+
+  seed:admin:
+    desc: "Run AdminUserSeeder only"
+    cmds:
+      - php artisan db:seed --class=AdminUserSeeder
+
+  make-admin:
+    desc: "Create or promote a Filament administrator interactively"
+    cmds:
+      - php artisan app:make-admin {{.CLI_ARGS}}
+
+  clean:
+    desc: "Clear all Laravel caches"
+    cmds:
+      - php artisan optimize:clear
+
+  all:
+    desc: "Run fix, check, build, and test"
+    cmds:
+      - task: fix
+      - task: check
+      - task: build
+      - task: test

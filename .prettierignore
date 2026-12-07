@@ -1,0 +1,8 @@
+vendor/
+vendor-bin/
+node_modules/
+public/
+storage/
+documentation/
+resources/views/mail/
+resources/views/vendor/

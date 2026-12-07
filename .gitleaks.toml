@@ -1,0 +1,11 @@
+title = "Gitleaks configuration for ladyneli-web"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow non-secret example environment templates and documentation mockups"
+paths = [
+    '''^\.env\.example$''',
+    '''^documentation/''',
+]
