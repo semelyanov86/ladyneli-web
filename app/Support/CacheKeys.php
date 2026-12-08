@@ -66,6 +66,11 @@ final class CacheKeys
         return 'ladyneli.faqs.'.$code;
     }
 
+    public static function vtigerSession(string $apiUrl, string $username): string
+    {
+        return 'ladyneli.vtiger.session.'.hash('sha256', strtolower(trim($apiUrl)).'|'.strtolower(trim($username)));
+    }
+
     /**
      * @return list<string>
      */

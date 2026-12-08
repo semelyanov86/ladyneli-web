@@ -19,7 +19,7 @@ use Illuminate\Database\Eloquent\Model;
  * @property LeadFormId $form_id
  * @property Locale $locale
  * @property CarbonInterface|null $desired_date
- * @property list<string>|null $inquiry_topics
+ * @property list<string|array<string, mixed>>|null $inquiry_topics
  * @property array<string, mixed>|null $form_payload
  * @property array<string, mixed>|null $attribution
  * @property bool $consent_analytics

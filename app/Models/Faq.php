@@ -7,6 +7,7 @@ namespace App\Models;
 use App\Enums\FaqSource;
 use App\Enums\Locale;
 use App\Services\CatalogCacheService;
+use Carbon\CarbonInterface;
 use Database\Factories\FaqFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -14,6 +15,13 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
+/**
+ * @property Locale $locale
+ * @property FaqSource $source
+ * @property bool $is_active
+ * @property int $sort_order
+ * @property CarbonInterface|null $synced_at
+ */
 #[Fillable([
     'crm_code',
     'vtiger_id',

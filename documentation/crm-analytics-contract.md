@@ -656,7 +656,7 @@ LIMIT 0, 100;
 **Получить все опубликованные FAQ для сайта (все языки или конкретный язык):**
 
 ```sql
-SELECT id, question, answer, faqcategories, faqstatus,
+SELECT id, question, faq_answer, faqcategories, faqstatus,
        ln_web_code, ln_publish_web, ln_language, ln_sort_order
 FROM Faq
 WHERE ln_publish_web = '1' AND faqstatus = 'Published'
@@ -664,7 +664,7 @@ LIMIT 0, 100;
 ```
 
 ```sql
-SELECT id, question, answer, faqcategories, faqstatus,
+SELECT id, question, faq_answer, faqcategories, faqstatus,
        ln_web_code, ln_publish_web, ln_language, ln_sort_order
 FROM Faq
 WHERE ln_publish_web = '1' AND faqstatus = 'Published' AND ln_language = 'ru'

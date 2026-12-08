@@ -7,6 +7,7 @@ namespace App\Filament\Widgets;
 use App\Enums\CrmSyncStatus;
 use App\Filament\Resources\LeadSubmissions\LeadSubmissionResource;
 use App\Filament\Resources\Posts\PostResource;
+use App\Filament\Support\CrmSyncHelper;
 use App\Models\LeadSubmission;
 use App\Models\Post;
 use App\Services\SiteSettingsService;
@@ -19,6 +20,11 @@ class StatsOverviewWidget extends BaseStatsOverviewWidget
     protected static ?int $sort = 1;
 
     protected static bool $isLazy = false;
+
+    public function syncCrmCatalog(): void
+    {
+        CrmSyncHelper::executeCatalogSync();
+    }
 
     protected function getStats(): array
     {
@@ -35,6 +41,7 @@ class StatsOverviewWidget extends BaseStatsOverviewWidget
         $totalPosts = Post::query()->count();
 
         $lastCrmSyncAt = resolve(SiteSettingsService::class)->lastCrmSyncAt();
+        $vtigerEnabled = (bool) config('vtiger.enabled', false);
 
         return [
             Stat::make('Заявки за 7 дней', (string) $leadsLast7Days)
@@ -61,11 +68,17 @@ class StatsOverviewWidget extends BaseStatsOverviewWidget
 
             Stat::make(
                 'Синхронизация каталога CRM',
-                $lastCrmSyncAt !== null ? $lastCrmSyncAt->format('d.m.Y H:i') : 'Ожидает этапа 4',
+                $lastCrmSyncAt !== null
+                    ? $lastCrmSyncAt->format('d.m.Y H:i')
+                    : ($vtigerEnabled ? 'Ещё не выполнялась' : 'CRM отключена'),
             )
-                ->description($lastCrmSyncAt !== null ? 'Последний успешный синк Vtiger' : 'Каталог работает на локальных данных')
+                ->description($vtigerEnabled ? 'Нажмите, чтобы синхронизировать с CRM' : 'Локальный режим · нажмите для сброса кэша')
                 ->descriptionIcon(Heroicon::OutlinedArrowPath)
-                ->color($lastCrmSyncAt !== null ? 'success' : 'gray'),
+                ->color($lastCrmSyncAt !== null ? 'success' : 'gray')
+                ->extraAttributes([
+                    'class' => 'cursor-pointer',
+                    'wire:click' => 'syncCrmCatalog',
+                ]),
         ];
     }
 }

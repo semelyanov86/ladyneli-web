@@ -18,7 +18,7 @@
 | **1** | `/data/web/ladyneli-web` | Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI | `done` | 2026-12-08 | `main` |
 | **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `done` | 2026-12-08 | `main` |
 | **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `done` | 2026-12-08 | `main` |
-| **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `pending` | — | — |
+| **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `done` | 2026-12-08 | `main` |
 | **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `pending` | — | — |
 | **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `pending` | — | — |
 | **7** | `/data/web/ladyneli-web` | Интерактивные формы (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`) | `pending` | — | — |
@@ -199,6 +199,37 @@
   - На этапе 4 подключить `SyncCrmCatalogAction::run()` в `App\Filament\Support\CrmSyncHelper::syncCatalogHeaderAction()` и диспатч `PushLeadToVtigerJob` в `CrmSyncHelper::retryLeadSync()`, а также задать `VTIGER_URL` в `.env` для прямых ссылок на лиды.
   - Все сервисы кэширования обязаны кэшировать только скалярные массивы (через `CacheModelHydrator`), чтобы не нарушать Laravel 13 `cache.serializable_classes = false`.
   - Следующий шаг: запуск **Этапа 4** в `/data/web/ladyneli-web` (сквозная интеграция с Vtiger CRM).
+
+### 2026-12-08 — Этап 4: Сквозная двусторонняя интеграция с Vtiger CRM 8.4 (Лиды + Каталог/FAQ + Коллтрекинг)
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Добавлена Octane-safe конфигурация `config/vtiger.php` (все параметры читаются строго через `config('vtiger.*')`) и шаблон переменных `VTIGER_*` (без реальных секретов) в `.env.example`, а также ключ кэширования сессии `CacheKeys::vtigerSession(...)`.
+  - Реализован типизированный HTTP-клиент `App\Services\Vtiger\VtigerClient` с типизированными исключениями (`VtigerException`, `VtigerConnectionException`, `VtigerAuthException`, `VtigerApiException`): прозрачная аутентификация `getchallenge` → `md5($token . $accessKey)` → `login` (`application/x-www-form-urlencoded`), кэширование `sessionName` в `Cache` (TTL 10 мин, чистый скалярный массив, без статических свойств), автоматический однократный re-login при `INVALID_SESSIONID`, методы `describe`, `query`, `queryAll` (пагинация `LIMIT offset, 100`), `create`, `revise`, `retrieve` и безопасное экранирование VTQL-строк (`escapeVtqlString` / `quoteVtql`).
+  - Реализованы типизированные DTO (`spatie/laravel-data`) в `app/Data/Vtiger/`: `LeadSubmissionInputData`, `VtigerLeadPayloadData` (маппинг на стандартные + все 49 клиентских `ln_*` полей контракта, включая Consent Mode v2 и calltracking), `VtigerProductData`, `VtigerServiceData`, `VtigerFaqData`, `CatalogSyncResultData`, `CallTrackingWebhookData`, а также утилиты `PhoneNormalizer` (E.164) и `LeadSourceResolver` (строго по разделу 2 контракта).
+  - Реализован исходящий поток лидов: `App\Actions\Leads\SubmitLeadAction` (детерминированный `external_lead_id` `site_YYYYMMDD_<ulid>`, нормализация телефона E.164, вычисление `lead_source`, fallback `Website Inquiry #<id>` для обязательного `lastname`, SHA-256 `ip_hash`, сохранение `LeadSubmission` со статусом `Pending`, диспатч `SyncLeadToVtigerJob` с `afterCommit()`) и `App\Jobs\SyncLeadToVtigerJob` (`tries = 5`, `backoff = [30, 120, 600, 1800, 3600]`, обязательная дедупликация по `ln_external_lead_id` перед `create`, фиксация `crm_attempts` / `crm_last_error` / `Failed` при сбое, graceful skip при `VTIGER_ENABLED=false`).
+  - Реализован входящий поток каталога и FAQ: `App\Actions\Crm\SyncCrmCatalogAction` (асинхронный синк `Products`/`Services`/`Faq` с пагинацией, сохранением всех 7-язычных маркетинговых переводов в `packages` и `addon_services`, мягкой деактивацией снятых с публикации позиций без удаления и без затрагивания `source = Local` FAQ, обновлением `site_settings.last_crm_sync_at` и сбросом кэшей; при недоступности CRM локальное зеркало остаётся нетронутым), Artisan-команды `crm:sync-catalog` (зарегистрирована в `routes/console.php` каждые 15 мин с `withoutOverlapping(10)`) и `crm:healthcheck`.
+  - Подключены реальные действия в Filament 5: `CrmSyncHelper::executeCatalogSync()` в `PackageResource`, `AddonServiceResource`, `FaqResource`, кастомном `App\Filament\Pages\Dashboard` и кликабельной карточке `StatsOverviewWidget::syncCrmCatalog()`; `CrmSyncHelper::retryLeadSync()` диспатчит `SyncLeadToVtigerJob` (или `SyncCallTrackingLeadToVtigerJob` для `LeadFormId::Call`); `vtigerLeadUrl` переведён на `config('vtiger.crm_public_url')`.
+  - Реализован webhook коллтрекинга `POST /api/webhooks/calltracking` (`routes/api.php` подключён в `bootstrap/app.php`): защита middleware `VerifyCallTrackingWebhook` (constant-time проверка HMAC-SHA256 `X-Webhook-Signature` или секрета `X-Webhook-Secret`, `503` если секрет не настроен, `401` при невалидной подписи), валидация `CallTrackingWebhookRequest`, сохранение/обновление `LeadSubmission` (`form_id = Call`) через `ReceiveCallTrackingWebhookAction` и queued job `SyncCallTrackingLeadToVtigerJob` (поиск по `ln_call_id` → `create` или `revise`).
+  - **Живая проверка выявила важное уточнение Vtiger 8.4:** в Webservice API модуля `Faq` поле ответа называется `faq_answer` (а не `answer`, что является именем БД-колонки). Обновлены VTQL-запрос, `VtigerFaqData`, `CrmHealthcheckCommand` и раздел 7.4 `documentation/crm-analytics-contract.md`.
+- **Ключевые файлы и артефакты:**
+  - `config/vtiger.php`, `.env.example`, `app/Support/CacheKeys.php`, `bootstrap/app.php`, `routes/api.php`, `routes/console.php`
+  - `app/Services/Vtiger/{VtigerClient,PhoneNormalizer,LeadSourceResolver}.php`, `app/Services/Vtiger/Exceptions/*`
+  - `app/Data/Vtiger/{LeadSubmissionInputData,VtigerLeadPayloadData,VtigerProductData,VtigerServiceData,VtigerFaqData,CatalogSyncResultData,CallTrackingWebhookData}.php`
+  - `app/Actions/Leads/SubmitLeadAction.php`, `app/Actions/Crm/{SyncCrmCatalogAction,ReceiveCallTrackingWebhookAction}.php`
+  - `app/Jobs/{SyncLeadToVtigerJob,SyncCallTrackingLeadToVtigerJob}.php`
+  - `app/Console/Commands/{SyncCrmCatalogCommand,CrmHealthcheckCommand}.php`
+  - `app/Http/Middleware/VerifyCallTrackingWebhook.php`, `app/Http/Requests/CallTrackingWebhookRequest.php`, `app/Http/Controllers/Api/CallTrackingWebhookController.php`
+  - `app/Filament/Support/CrmSyncHelper.php`, `app/Filament/Widgets/StatsOverviewWidget.php`, `app/Filament/Pages/Dashboard.php`, `app/Providers/Filament/AdminPanelProvider.php`
+  - `tests/Feature/Vtiger/{VtigerClientTest,LeadSubmissionSyncTest,CatalogSyncTest,CallTrackingWebhookTest}.php`
+- **Проверки (тесты, линтеры, живая CRM):**
+  - Живой прогон против локальной Vtiger 8.4 (`https://ladyneli.test/webservice.php`, пользователь `api_website`): `php artisan crm:healthcheck` — `OK` по всем 4 модулям (`Leads` 87 полей, `Products` 48, `Services` 34, `Faq` 17); `php artisan crm:sync-catalog` — успешно синхронизированы `9` пакетов, `10` допуслуг и `6` RU FAQ (0 ошибок, локальные переводы и прочие языки FAQ сохранены).
+  - Проверены `php artisan schedule:list` (`*/15 * * * * php artisan crm:sync-catalog`) и `php artisan route:list --path=api` (`POST api/webhooks/calltracking`).
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Laravel Pint (`passed`), PHPLint (`217 files OK`), Composer validate/normalize/audit (`0 advisories`), npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build, Pest (`82 passed`, `7280 assertions`).
+- **Заметки и ограничения для следующей сессии:**
+  - Публичные страницы читают каталог и FAQ исключительно из локальной БД/кэша (`CatalogCacheService`) — 0 синхронных HTTP-запросов к CRM.
+  - На этапах 6–7 все формы `F01`–`F06` должны вызывать `App\Actions\Leads\SubmitLeadAction::run(new LeadSubmissionInputData(...))` — это автоматически обеспечит нормализацию E.164, атрибуцию, Consent Mode v2, дедупликацию и надёжную доставку в Vtiger через очередь.
+  - В Vtiger 8.4 `Faq` Webservice API поле ответа называется `faq_answer` (а `category`/`status` → `faqcategories`/`faqstatus`).
+  - Следующий шаг: запуск **Этапа 5** в `/data/web/ladyneli-web` (дизайн-система по Брендбуку v2.0, общий лейаут и Главная страница).
 
 ---
 
