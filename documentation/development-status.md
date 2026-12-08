@@ -14,7 +14,7 @@
 
 | Этап | Репозиторий | Название | Статус | Дата | Коммит |
 |---|---|---|---|---|---|
-| **0** | `/data/vtiger/ladyneli` | Подготовка CRM: `api_website`, поля/категории и сид `Products`, `Services`, `Faq` | `pending` | — | — |
+| **0** | `/data/vtiger/ladyneli` | Подготовка CRM: `api_website`, поля/категории и сид `Products`, `Services`, `Faq` | `done` | 2026-12-08 | `43751db` |
 | **1** | `/data/web/ladyneli-web` | Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI | `pending` | — | — |
 | **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `pending` | — | — |
 | **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `pending` | — | — |
@@ -49,9 +49,23 @@
 
 - **Языки (7):** `ru`, `en`, `de`, `tr`, `ka`, `he` (RTL), `ar` (RTL).
 - **Утверждённые стартовые цены городов (Брендбук v2.0):** Тбилиси — от `800 €`, Батуми — от `900 €`, Кутаиси — от `850 €`.
-- **Коды пакетов (`crm_code` / `ln_web_code`):** будут подтверждены по итогам Этапа 0.
-- **Коды допуслуг (`crm_code` / `ln_web_code`):** будут подтверждены по итогам Этапа 0.
-- **Коды FAQ (`crm_code` / `ln_web_code`):** будут подтверждены по итогам Этапа 0.
+- **Коды пакетов (`crm_code` / `ln_web_code`, `Products`, EUR):**
+  - Тбилиси: `PKG-TBILISI-MIN` (`800 €`), `PKG-TBILISI-CLASSIC` (`1450 €`), `PKG-TBILISI-INTIMATE` (`2800 €`), `PKG-TBILISI-PREMIUM` (`от 4900 €`, `ln_price_is_from=1`).
+  - Батуми: `PKG-BATUMI-MIN` (`900 €`), `PKG-BATUMI-CLASSIC` (`1550 €`), `PKG-BATUMI-COAST` (`2800 €`).
+  - Кутаиси: `PKG-KUTAISI-MIN` (`850 €`), `PKG-KUTAISI-CLASSIC` (`1450 €`).
+- **Коды допуслуг (`crm_code` / `ln_web_code`, `Services`, EUR):**
+  - `ADDON-URGENT-APOSTILLE` (`150 €`, `per_document`, `Legalization`, `All`)
+  - `ADDON-SECOND-CERTIFICATE` (`120 €`, `per_document`, `Legalization`, `All`)
+  - `ADDON-CONSULAR-LEGALIZATION` (`250 €`, `per_document`, `Legalization`, `All`)
+  - `ADDON-TBILISI-AIRPORT-TRANSFER` (`50 €`, `per_route`, `Logistics`, `Tbilisi`)
+  - `ADDON-INTERCITY-TRANSFER` (`180 €`, `per_route`, `Logistics`, `All`)
+  - `ADDON-BRIDAL-MAKEUP-HAIR` (`220 €`, `per_order`, `Style & Beauty`, `All`)
+  - `ADDON-EXTRA-PHOTO-HOUR` (`100 €`, `per_hour`, `Photo & Video`, `All`)
+  - `ADDON-DRONE-VIDEO` (`200 €`, `per_order`, `Photo & Video`, `All`)
+  - `ADDON-FLORAL-ARCH` (`от 400 €`, `ln_price_is_from=1`, `per_order`, `Ceremony`, `All`)
+  - `ADDON-CEREMONY-MASTER` (`180 €`, `per_order`, `Ceremony`, `All`)
+- **Коды FAQ (`crm_code` / `ln_web_code`, `Faq`, `ln_language=ru`, `faqstatus=Published`):**
+  - `FAQ-COST` (`Pricing & Payment`), `FAQ-TIMING` (`Timeline & Travel`), `FAQ-BUDGET` (`Pricing & Payment`), `FAQ-LEGALIZATION` (`Legalization`), `FAQ-AFTER-REGISTRATION` (`Documents`), `FAQ-DELIVERY` (`Documents`).
 
 ---
 
@@ -75,6 +89,33 @@
   - Блог в Filament 5 реализуется собственным ресурсом (`PostResource` + `PostCategoryResource`) без сторонних плагинов (совместимость с Laravel 13, Filament 5, PHP 8.5, PHPStan `max` и 7 языками с RTL).
   - Интеграция с CRM полностью асинхронная и кэшируемая: публичные страницы не делают синхронных HTTP-запросов к Vtiger.
 - **Следующий шаг:** запустить **Промпт 0** в `/data/vtiger/ladyneli` и **Промпт 1** в `/data/web/ladyneli-web`.
+
+### 2026-12-08 — Этап 0: Подготовка CRM (`api_website`, поля/категории и сид `Products`, `Services`, `Faq`)
+- **Репозиторий / Коммит:** `/data/vtiger/ladyneli` · `43751db`
+- **Что сделано:**
+  - Проверен `webservice.php` на PHP 8.5 (`describe`, `query`, `retrieve` по `Products`, `Services`, `Faq`) — работает чисто без ошибок.
+  - Создана Phinx-миграция `db/migrations/20261208170000_add_website_catalog_and_faq_fields.php`: добавлены категории (`Wedding Package`, 6 категорий услуг, 5 категорий FAQ) и детерминированные поля `ln_*` в блоки `LBL_LN_WEBSITE_CATALOG` (`Products`, `Services`) и `LBL_LN_WEBSITE_FAQ` (`Faq`) с индексами в БД. Исправлен баг Vtiger 8.4/PHP 8.5 в `modules/Vtiger/handlers/FieldEventHandler.php` (проверка наличия таблицы `vtiger_inventorycustomfield` перед запросом при удалении полей Products/Services).
+  - Добавлены переводы новых блоков, полей и picklist-значений в `languages/{en_us,ru_ru,de_de}/{Products,Services,Faq}.php`.
+  - Создана идемпотентная Phinx-миграция `db/migrations/20261208171000_seed_website_catalog_and_faq_data.php`: засеяны 9 свадебных пакетов (`Products`, EUR, `discontinued=1`), 10 допуслуг (`Services`, EUR, `discontinued=1`) и 6 стартовых FAQ (`Faq`, `status=Published`, `ln_language=ru`) строго по матрице Брендбука v2.0.
+  - Написан идемпотентный CLI-скрипт `scripts/provision-api-user.php` (без секретов в Git) для создания/обновления least-privilege пользователя `api_website` (профиль `Website API Profile`, роль `Website API`: `Leads` create/read/update без delete; `Products`/`Services`/`Faq` только read/query; прочие модули закрыты).
+  - Дополнен контракт `documentation/crm-analytics-contract.md` (раздел 7) и синхронизирован в `/data/web/ladyneli-web/documentation/crm-analytics-contract.md`; обновлена `shared-memory` (`Integration:ladyneli:WebsiteCatalogAndFaq`).
+- **Ключевые файлы и артефакты:**
+  - `db/migrations/20261208170000_add_website_catalog_and_faq_fields.php`
+  - `db/migrations/20261208171000_seed_website_catalog_and_faq_data.php`
+  - `scripts/provision-api-user.php`
+  - `modules/Vtiger/handlers/FieldEventHandler.php`
+  - `languages/{en_us,ru_ru,de_de}/{Products,Services,Faq}.php`
+  - `documentation/crm-analytics-contract.md` (и копия в `/data/web/ladyneli-web/documentation/crm-analytics-contract.md`)
+- **Проверки (тесты, линтеры, API):**
+  - Проверен полный цикл `task migrate` → `rollback` → `task migrate` → `task privileges` (0 ошибок).
+  - Проверена идемпотентность `php scripts/provision-api-user.php` (повторный запуск сохраняет ID и Access Key).
+  - Выполнен реальный HTTP end-to-end тест против `https://ladyneli.test/webservice.php` от имени `api_website`: `getchallenge`, `login`, `describe` (`Products`/`Services`/`Faq`/`Leads`), `query` (9 пакетов, 10 услуг, 6 FAQ), `retrieve`, `create`+`query`+`revise` тестового лида, подтверждён `ACCESS_DENIED` на `delete Leads` / `create Products` / `query Potentials`; тестовый лид удалён.
+  - Прогнан `task check` (`composer validate --strict` + `phplint` на PHP 8.5) — чисто.
+- **Заметки и ограничения для следующей сессии:**
+  - В Vtiger 8.4 `discontinued = '1'` означает активный товар/услугу; в VTQL-синхронизации сайта использовать `WHERE ln_publish_web = '1' AND discontinued = '1'`.
+  - В `Faq` API-имена стандартных полей: `faqcategories` (колонка `category`) и `faqstatus` (колонка `status`, фильтровать `faqstatus = 'Published'`).
+  - Для получения Access Key на локальном стенде (`ladyneli.test`) или на проде выполнить `php scripts/provision-api-user.php --print-key`.
+  - Следующий шаг: запуск **Этапа 1** в `/data/web/ladyneli-web`.
 
 ---
 

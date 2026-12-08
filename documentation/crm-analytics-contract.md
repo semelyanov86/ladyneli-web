@@ -12,10 +12,17 @@
 
 ### Рекомендация по безопасности (сервисный пользователь)
 
-Не используйте учётную запись `admin` для интеграций. Перед запуском сайта и коллтрекинга создайте в Vtiger отдельного сервисного пользователя:
-- Например: `api_website` (и при желании отдельного `api_calltracking`).
-- Назначьте ему минимально необходимую роль с правами на `Leads`, `Potentials`, `Contacts`.
-- Скопируйте **Access Key** пользователя (Профиль пользователя → *My Preferences* → *Access Key*) и храните его **только** в `.env` / secrets-хранилище Laravel (`VTIGER_API_URL`, `VTIGER_API_USER`, `VTIGER_API_ACCESS_KEY`).
+Не используйте учётную запись `admin` для интеграций. Для сайта используется выделенный сервисный пользователь `api_website` с минимально необходимыми правами (роль `Website API`, профиль `Website API Profile`), который создаётся и обновляется идемпотентным CLI-скриптом:
+
+```bash
+php scripts/provision-api-user.php --print-key
+```
+
+Матрица прав профиля `Website API Profile`:
+- `Leads`: `create`, `read`/`query`, `update`/`revise` (`delete` запрещён).
+- `Products`, `Services`, `Faq`: только чтение (`describe`, `query`, `retrieve`; `create`/`update`/`delete` запрещены).
+- Остальные модули CRM (включая `Potentials`, `Contacts`, `Accounts`, системные настройки): доступ закрыт.
+- Access Key хранится **только** в `.env` / secrets-хранилище Laravel (`VTIGER_API_URL`, `VTIGER_API_USER`, `VTIGER_API_ACCESS_KEY`) и никогда не коммитится в Git. Для ротации ключа используйте `php scripts/provision-api-user.php --rotate-key --print-key`.
 
 ### Шаг 1. Получить challenge-токен (`GET`)
 
@@ -67,6 +74,9 @@ operation=login&username=<API_USERNAME>&accessKey=<MD5_HASH>
 
 ```http
 GET /webservice.php?operation=describe&sessionName=<SESSION_NAME>&elementType=Leads
+GET /webservice.php?operation=describe&sessionName=<SESSION_NAME>&elementType=Products
+GET /webservice.php?operation=describe&sessionName=<SESSION_NAME>&elementType=Services
+GET /webservice.php?operation=describe&sessionName=<SESSION_NAME>&elementType=Faq
 GET /webservice.php?operation=describe&sessionName=<SESSION_NAME>&elementType=Potentials
 GET /webservice.php?operation=describe&sessionName=<SESSION_NAME>&elementType=Contacts
 ```
@@ -522,4 +532,141 @@ php scripts/dispatch-conversions.php --dry-run --limit=50
 
 ```cron
 */15 * * * * www-data cd /var/www/ladyneli && php8.5 scripts/dispatch-conversions.php --limit=100 >> /var/www/ladyneli/logs/analytics_conversions.log 2>&1
+```
+
+---
+
+## 7. Синхронизация каталога и FAQ (`Products`, `Services`, `Faq`)
+
+Сайт Lady Neli LLC (`ladyneli-web`) периодически (асинхронно, каждые 15 минут через `crm:sync-catalog` и по кнопке в Filament) забирает из CRM актуальные тарифы, активность, порядок сортировки и опубликованные FAQ, кэшируя их в локальной БД Laravel. Публичные страницы **не делают** синхронных запросов к `webservice.php`.
+
+> **Критическая особенность Vtiger 8.4 (`discontinued`):**
+> В модулях `Products` и `Services` колонка `discontinued` соответствует чекбоксу *Product Active* / *Service Active*: значение `'1'` означает **активную** позицию, `'0'` — отключённую. В VTQL-запросах для витрины сайта всегда фильтруйте `discontinued = '1' AND ln_publish_web = '1'`.
+
+Все поля и категории созданы Phinx-миграцией `db/migrations/20261208170000_add_website_catalog_and_faq_fields.php`, а стартовые данные по Брендбуку v2.0 — идемпотентной миграцией `db/migrations/20261208171000_seed_website_catalog_and_faq_data.php`. Базовая валюта всех цен — **EUR** (`currency_id = 1`).
+
+### 7.1. Модуль `Products` (Основные свадебные пакеты)
+
+- **Категория (`productcategory`):** добавлено значение `Wedding Package` (существующие сохранены).
+- **Блок:** `LBL_LN_WEBSITE_CATALOG` (таблица `vtiger_productcf`).
+
+| API-имя поля | Тип / БД-колонка | Допустимые значения / формат | Индекс БД | Назначение |
+|---|---|---|---|---|
+| `ln_web_code` | string (`VARCHAR(64)`) | Стабильный код (`PKG-*`) | Да (`idx_productcf_ln_web_code`) | Ключ связки с таблицей `packages.crm_code` и 7-язычными переводами на сайте |
+| `ln_publish_web` | boolean (`VARCHAR(3)`) | `'0'` / `'1'` | Да (`idx_productcf_ln_publish_web`) | Публиковать ли пакет на сайте |
+| `ln_city` | picklist (`VARCHAR(100)`) | `Tbilisi`, `Batumi`, `Kutaisi`, `All` (общий справочник `vtiger_ln_city`) | — | Город оказания услуги |
+| `ln_package_tier` | picklist (`VARCHAR(100)`) | `Legal Minimum`, `Classic for Two`, `Intimate Celebration`, `Premium Turnkey`, `Custom` | — | Уровень пакета |
+| `ln_price_is_from` | boolean (`VARCHAR(3)`) | `'0'` / `'1'` | — | `'1'` — отображать как «от X €», `'0'` — фиксированная цена |
+| `ln_weekend_price` | currency (`DECIMAL(12,2)`) | Опциональная цена в EUR (может быть `""`/пусто) | — | Доплата/тариф выходного дня |
+| `ln_processing_days` | string (`VARCHAR(100)`) | Напр., `1-4 business days`, `8 business days` | — | Ориентировочный срок оформления |
+| `ln_sort_order` | integer (`INT(11)`) | Целое число (по умолчанию `0`) | — | Порядок сортировки на витрине |
+
+#### Утверждённые коды пакетов (`ln_web_code`, Брендбук v2.0, EUR)
+
+| `ln_web_code` | Город (`ln_city`) | Уровень (`ln_package_tier`) | Цена (`unit_price`, EUR) | `ln_price_is_from` | Название в CRM |
+|---|---|---|---|---|---|
+| `PKG-TBILISI-MIN` | `Tbilisi` | `Legal Minimum` | `800.00` | `0` | Юридический минимум |
+| `PKG-TBILISI-CLASSIC` | `Tbilisi` | `Classic for Two` | `1450.00` | `0` | Классика для двоих |
+| `PKG-TBILISI-INTIMATE` | `Tbilisi` | `Intimate Celebration` | `2800.00` | `0` | Торжество в кругу близких |
+| `PKG-TBILISI-PREMIUM` | `Tbilisi` | `Premium Turnkey` | `4900.00` | `1` | Премиум под ключ |
+| `PKG-BATUMI-MIN` | `Batumi` | `Legal Minimum` | `900.00` | `0` | Юридический минимум — Батуми |
+| `PKG-BATUMI-CLASSIC` | `Batumi` | `Classic for Two` | `1550.00` | `0` | Классика для двоих — Батуми |
+| `PKG-BATUMI-COAST` | `Batumi` | `Intimate Celebration` | `2800.00` | `0` | Церемония у моря — Батуми |
+| `PKG-KUTAISI-MIN` | `Kutaisi` | `Legal Minimum` | `850.00` | `0` | Юридический минимум — Кутаиси |
+| `PKG-KUTAISI-CLASSIC` | `Kutaisi` | `Classic for Two` | `1450.00` | `0` | Классика для двоих — Кутаиси |
+
+### 7.2. Модуль `Services` (Дополнительные услуги)
+
+- **Категории (`servicecategory`):** добавлены `Legalization`, `Logistics`, `Style & Beauty`, `Photo & Video`, `Ceremony`, `Documents`.
+- **Блок:** `LBL_LN_WEBSITE_CATALOG` (таблица `vtiger_servicecf`).
+
+| API-имя поля | Тип / БД-колонка | Допустимые значения / формат | Индекс БД | Назначение |
+|---|---|---|---|---|
+| `ln_web_code` | string (`VARCHAR(64)`) | Стабильный код (`ADDON-*`) | Да (`idx_servicecf_ln_web_code`) | Ключ связки с `addon_services.crm_code` на сайте |
+| `ln_publish_web` | boolean (`VARCHAR(3)`) | `'0'` / `'1'` | Да (`idx_servicecf_ln_publish_web`) | Публиковать ли услугу на сайте |
+| `ln_city` | picklist (`VARCHAR(100)`) | `All`, `Tbilisi`, `Batumi`, `Kutaisi` | — | Область действия по городам |
+| `ln_price_is_from` | boolean (`VARCHAR(3)`) | `'0'` / `'1'` | — | `'1'` — «от X €», `'0'` — фиксированная цена |
+| `ln_price_unit` | picklist (`VARCHAR(50)`) | `per_order`, `per_couple`, `per_hour`, `per_document`, `per_route`, `on_request` | — | Единица тарификации |
+| `ln_sort_order` | integer (`INT(11)`) | Целое число (по умолчанию `0`) | — | Порядок сортировки на витрине |
+
+#### Утверждённые коды допуслуг (`ln_web_code`, Брендбук v2.0, EUR)
+
+| `ln_web_code` | Категория (`servicecategory`) | Город (`ln_city`) | Цена (`unit_price`, EUR) | `ln_price_is_from` | `ln_price_unit` | Название в CRM |
+|---|---|---|---|---|---|---|
+| `ADDON-URGENT-APOSTILLE` | `Legalization` | `All` | `150.00` | `0` | `per_document` | Срочный апостиль (1 рабочий день) |
+| `ADDON-SECOND-CERTIFICATE` | `Legalization` | `All` | `120.00` | `0` | `per_document` | Второй экземпляр свидетельства с апостилем |
+| `ADDON-CONSULAR-LEGALIZATION` | `Legalization` | `All` | `250.00` | `0` | `per_document` | Консульская легализация |
+| `ADDON-TBILISI-AIRPORT-TRANSFER` | `Logistics` | `Tbilisi` | `50.00` | `0` | `per_route` | Встреча в аэропорту Тбилиси |
+| `ADDON-INTERCITY-TRANSFER` | `Logistics` | `All` | `180.00` | `0` | `per_route` | Индивидуальный трансфер Тбилиси — Батуми / Казбеги / Кахетия |
+| `ADDON-BRIDAL-MAKEUP-HAIR` | `Style & Beauty` | `All` | `220.00` | `0` | `per_order` | Макияж и причёска невесты с выездом |
+| `ADDON-EXTRA-PHOTO-HOUR` | `Photo & Video` | `All` | `100.00` | `0` | `per_hour` | Дополнительный час свадебной фотосъёмки |
+| `ADDON-DRONE-VIDEO` | `Photo & Video` | `All` | `200.00` | `0` | `per_order` | Аэросъёмка с квадрокоптера (дрон) |
+| `ADDON-FLORAL-ARCH` | `Ceremony` | `All` | `400.00` | `1` | `per_order` | Арка из живых сезонных цветов |
+| `ADDON-CEREMONY-MASTER` | `Ceremony` | `All` | `180.00` | `0` | `per_order` | Услуги церемониймейстера |
+
+### 7.3. Модуль `Faq` (Частые вопросы для сайта)
+
+- **Категории (`faqcategories`):** добавлены `Documents`, `Pricing & Payment`, `Timeline & Travel`, `Legalization`, `Ceremony` (существующая `General` сохранена).
+- **Статус (`faqstatus`):** для сайта используются только записи со статусом `Published`.
+- **Блок:** `LBL_LN_WEBSITE_FAQ` (таблица `vtiger_faqcf`).
+
+| API-имя поля | Тип / БД-колонка | Допустимые значения / формат | Индекс БД | Назначение |
+|---|---|---|---|---|
+| `ln_web_code` | string (`VARCHAR(64)`) | Стабильный код (`FAQ-*`) | Да (`idx_faqcf_ln_web_code`, `idx_faqcf_ln_web_code_lang`) | Ключ связки с `faqs.crm_code` (уникален в паре с `ln_language`) |
+| `ln_publish_web` | boolean (`VARCHAR(3)`) | `'0'` / `'1'` | Да (`idx_faqcf_ln_publish_web`) | Публиковать ли вопрос на сайте |
+| `ln_language` | picklist (`VARCHAR(20)`) | `ru`, `en`, `de`, `tr`, `ka`, `he`, `ar` | Составной (`ln_web_code`, `ln_language`) | Язык текста вопроса и ответа |
+| `ln_sort_order` | integer (`INT(11)`) | Целое число (по умолчанию `0`) | — | Порядок отображения |
+
+#### Утверждённые стартовые коды FAQ (`ln_web_code`, `ln_language = ru`, `faqstatus = Published`)
+
+| `ln_web_code` | Категория (`faqcategories`) | `ln_sort_order` | Вопрос |
+|---|---|---|---|
+| `FAQ-COST` | `Pricing & Payment` | `10` | Сколько стоит регистрация брака в Грузии? |
+| `FAQ-TIMING` | `Timeline & Travel` | `20` | Как быстро можно организовать регистрацию брака в Грузии? |
+| `FAQ-BUDGET` | `Pricing & Payment` | `30` | Возможна ли официальная регистрация брака с небольшим бюджетом? |
+| `FAQ-LEGALIZATION` | `Legalization` | `40` | Нужна ли легализация свидетельства о браке из Грузии? |
+| `FAQ-AFTER-REGISTRATION` | `Documents` | `50` | Как проходит оформление документов после бракосочетания? |
+| `FAQ-DELIVERY` | `Documents` | `60` | Можно ли получить свидетельство о браке по почте? |
+
+### 7.4. Примеры VTQL-запросов (`operation=query`)
+
+> **Примечание по пагинации VTQL:** Vtiger возвращает максимум 100 записей за один `query`. Для обхода используйте `LIMIT <offset>, 100;` (например, `LIMIT 0, 100;`). Для всех запросов обязательна точка с запятой `;` в конце.
+
+**Получить все активные свадебные пакеты для сайта:**
+
+```sql
+SELECT id, productname, productcategory, unit_price, discontinued, description,
+       ln_web_code, ln_publish_web, ln_city, ln_package_tier,
+       ln_price_is_from, ln_weekend_price, ln_processing_days, ln_sort_order
+FROM Products
+WHERE ln_publish_web = '1' AND discontinued = '1'
+LIMIT 0, 100;
+```
+
+**Получить все активные дополнительные услуги для сайта:**
+
+```sql
+SELECT id, servicename, servicecategory, unit_price, discontinued, description,
+       ln_web_code, ln_publish_web, ln_city, ln_price_is_from, ln_price_unit, ln_sort_order
+FROM Services
+WHERE ln_publish_web = '1' AND discontinued = '1'
+LIMIT 0, 100;
+```
+
+**Получить все опубликованные FAQ для сайта (все языки или конкретный язык):**
+
+```sql
+SELECT id, question, answer, faqcategories, faqstatus,
+       ln_web_code, ln_publish_web, ln_language, ln_sort_order
+FROM Faq
+WHERE ln_publish_web = '1' AND faqstatus = 'Published'
+LIMIT 0, 100;
+```
+
+```sql
+SELECT id, question, answer, faqcategories, faqstatus,
+       ln_web_code, ln_publish_web, ln_language, ln_sort_order
+FROM Faq
+WHERE ln_publish_web = '1' AND faqstatus = 'Published' AND ln_language = 'ru'
+LIMIT 0, 100;
 ```
