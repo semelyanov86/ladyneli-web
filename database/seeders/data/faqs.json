@@ -1,0 +1,290 @@
+[
+  {
+    "crm_code": "FAQ-COST",
+    "category": "Pricing & Payment",
+    "source": "local",
+    "sort_order": 10,
+    "translations": {
+      "ru": {
+        "question": "Сколько стоит регистрация брака в Грузии?",
+        "answer": "Стоимость базовых пакетов Lady Neli начинается от 800 € в Тбилиси, от 850 € в Кутаиси и от 900 € в Батуми. Фиксированная стоимость пакета закрепляется в договоре без скрытых доплат на месте. Окончательный бюджет зависит от выбранного формата церемонии, необходимых переводов и срочности легализации свидетельства о браке под требования вашей страны."
+      },
+      "en": {
+        "question": "How much does marriage registration in Georgia cost?",
+        "answer": "Lady Neli base packages start at 800 € in Tbilisi, 850 € in Kutaisi, and 900 € in Batumi. Fixed package pricing is written into your contract with no hidden on-site fees. Your final budget depends on the chosen ceremony format, required translations, and legalization turnaround tailored to your destination country."
+      },
+      "de": {
+        "question": "Was kostet die Eheschließung in Georgien?",
+        "answer": "Die Basispakete von Lady Neli beginnen bei 800 € in Tiflis, 850 € in Kutaissi und 900 € in Batumi. Der Festpreis wird vertraglich festgehalten — ohne versteckte Nachzahlungen vor Ort. Das Gesamtbudget richtet sich nach dem gewählten Format, den erforderlichen Übersetzungen und der gewünschten Legalisierungsfrist."
+      },
+      "tr": {
+        "question": "Gürcistan'da resmi nikah ücreti ne kadar?",
+        "answer": "Lady Neli başlangıç paketleri Tiflis'te 800 €, Kutaisi'de 850 € ve Batum'da 900 €'dan başlar. Sabit paket fiyatı sözleşmede belirlenir ve yerinde gizli ek ücret çıkmaz. Toplam bütçe seçilen tören formatına, tercümelere ve ülkeniz için gereken tasdik hızına göre netleşir."
+      },
+      "ka": {
+        "question": "რა ღირს ქორწინების რეგისტრაცია საქართველოში?",
+        "answer": "Lady Neli-ს საბაზო პაკეტები იწყება 800 €-დან თბილისში, 850 €-დან ქუთაისში და 900 €-დან ბათუმში. ფიქსირებული ღირებულება აისახება ხელშეკრულებაში ფარული გადასახადების გარეშე. საბოლოო ბიუჯეტი დამოკიდებულია ცერემონიის ფორმატზე, თარგმანებსა და ლეგალიზაციის სისწრაფეზე."
+      },
+      "he": {
+        "question": "כמה עולה רישום נישואין בגאורגיה?",
+        "answer": "חבילות הבסיס של Lady Neli מתחילות מ-800 € בטביליסי, 850 € בקוטאיסי ו-900 € בבטומי. מחיר החבילה קבוע בחוזה ללא תוספות נסתרות במקום. התקציב הסופי תלוי בפורמט הטקס שתבחרו, בתרגומים הנדרשים ובמהירות האפוסטיל והלגליזציה למדינת היעד."
+      },
+      "ar": {
+        "question": "كم تبلغ تكلفة تسجيل الزواج في جورجيا؟",
+        "answer": "تبدأ الباقات الأساسية لدى Lady Neli من 800 € في تبليسي و850 € في كوتايسي و900 € في باتومي. يُثبت السعر الثابت في العقد دون أي رسوم خفية في الموقع. وتعتمد الميزانية النهائية على صيغة الحفل المختارة والترجمات وسرعة التصديق المطلوبة لبلدكم."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-TIMING",
+    "category": "Timeline & Travel",
+    "source": "local",
+    "sort_order": 20,
+    "translations": {
+      "ru": {
+        "question": "Как быстро можно организовать регистрацию брака в Грузии?",
+        "answer": "Регистрация брака в Доме Юстиции занимает 1 рабочий день после предварительной подачи и верификации документов. Подготовка апостиля на свидетельство о браке с нотариальным переводом занимает от 1 до 4 рабочих дней в зависимости от выбранного регламента — мы заранее согласуем график с учётом ваших дат прилёта и вылета."
+      },
+      "en": {
+        "question": "How quickly can marriage registration in Georgia be arranged?",
+        "answer": "Civil registration at the Public Service Hall takes 1 business day after advance document verification and filing. Preparing the apostilled marriage certificate with notarized translation takes 1 to 4 business days depending on your selected speed — we align the entire schedule with your flight dates beforehand."
+      },
+      "de": {
+        "question": "Wie schnell lässt sich eine Eheschließung in Georgien organisieren?",
+        "answer": "Die standesamtliche Trauung im Public Service Hall dauert 1 Werktag nach vorheriger Prüfung und Einreichung der Unterlagen. Die Ausstellung von Apostille und notarieller Übersetzung nimmt je nach gewähltem Tarif 1 bis 4 Werktage in Anspruch — wir stimmen den Zeitplan vorab auf Ihre Flugdaten ab."
+      },
+      "tr": {
+        "question": "Gürcistan'da resmi nikah ne kadar hızlı organize edilebilir?",
+        "answer": "Belgelerin ön kontrolü ve başvurusu sonrasında Adalet Evi'ndeki nikah işlemi 1 iş günü sürer. Apostil ve noter onaylı tercümenin hazırlanması seçilen hıza göre 1 ila 4 iş günü alır; tüm takvimi uçuş tarihlerinize göre önceden planlıyoruz."
+      },
+      "ka": {
+        "question": "რამდენად სწრაფად შეიძლება ქორწინების რეგისტრაცია საქართველოში?",
+        "answer": "იუსტიციის სახლში რეგისტრაცია დოკუმენტების წინასწარი ვერიფიკაციის შემდეგ 1 სამუშაო დღეს იკავებს. აპოსტილისა და ნოტარიული თარგმანის მომზადება არჩეული რეგლამენტის მიხედვით 1-დან 4 სამუშაო დღემდე გრძელდება."
+      },
+      "he": {
+        "question": "כמה מהר אפשר לארגן רישום נישואין בגאורגיה?",
+        "answer": "הרישום בבית המשפט הציבורי אורך יום עסקים אחד לאחר בדיקה והגשה מוקדמת של המסמכים. הכנת האפוסטיל והתרגום הנוטריוני אורכת בין יום עסקים אחד ל-4 ימי עסקים בהתאם למסלול שתבחרו — אנו מתאמים מראש את לוח הזמנים עם תאריכי הטיסות שלכם."
+      },
+      "ar": {
+        "question": "ما مدى سرعة تنظيم تسجيل الزواج في جورجيا؟",
+        "answer": "يستغرق التسجيل في دار العدل يوم عمل واحداً بعد الفحص المسبق للمستندات وتقديم الطلب. أما تجهيز الأبوستيل والترجمة الموثقة فيستغرق من 1 إلى 4 أيام عمل حسب المسار المختار، ونقوم بتنسيق الجدول مسبقاً مع مواعيد رحلاتكم."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-BUDGET",
+    "category": "Pricing & Payment",
+    "source": "local",
+    "sort_order": 30,
+    "translations": {
+      "ru": {
+        "question": "Возможна ли официальная регистрация брака с небольшим бюджетом?",
+        "answer": "Да. Для пар, которым важен официальный правовой статус без лишних торжественных расходов, предусмотрен пакет «Юридический минимум» (800 € в Тбилиси, 850 € в Кутаиси, 900 € в Батуми). В цену уже входят проверка документов, нотариальный перевод паспортов, подача заявления, 2 официальных свидетеля, сопровождение, свидетельство с апостилем и нотариальный перевод."
+      },
+      "en": {
+        "question": "Is an official marriage registration possible on a modest budget?",
+        "answer": "Yes. Couples seeking official legal marriage without celebration extras can choose our Legal Minimum package (800 € in Tbilisi, 850 € in Kutaisi, 900 € in Batumi). It already includes document review, notarized passport translations, filing, 2 official witnesses, on-site coordination, apostilled certificate, and notarized translation."
+      },
+      "de": {
+        "question": "Ist eine offizielle Eheschließung auch mit kleinem Budget möglich?",
+        "answer": "Ja. Für Paare, die ohne Feier rechtsgültig heiraten möchten, bieten wir das Paket „Rechtliches Minimum“ (800 € in Tiflis, 850 € in Kutaissi, 900 € in Batumi). Enthalten sind bereits Dokumentenprüfung, notarielle Passübersetzungen, Antragstellung, 2 Trauzeugen, Begleitung, Apostille und notarielle Übersetzung."
+      },
+      "tr": {
+        "question": "Mütevazı bir bütçeyle resmi nikah mümkün mü?",
+        "answer": "Evet. Tören harcamaları olmadan resmi evlilik isteyen çiftler için Yasal Minimum paketimiz mevcuttur (Tiflis 800 €, Kutaisi 850 €, Batum 900 €). Ön belge kontrolü, noter tercümeleri, başvuru, 2 resmi şahit, refakat ve apostilli belge dahildir."
+      },
+      "ka": {
+        "question": "შესაძლებელია თუ არა ოფიციალური რეგისტრაცია შეზღუდული ბიუჯეტით?",
+        "answer": "დიახ. წყვილებისთვის შექმნილია პაკეტი „იურიდიული მინიმუმი“ (800 € თბილისში, 850 € ქუთაისში, 900 € ბათუმში), რომელიც უკვე მოიცავს დოკუმენტების შემოწმებას, თარგმანებს, 2 მოწმეს, თანხლებასა და აპოსტილს."
+      },
+      "he": {
+        "question": "האם אפשר לבצע רישום נישואין רשמי בתקציב צנוע?",
+        "answer": "כן. לזוגות שמעוניינים במעמד חוקי רשמי ללא הוצאות אירוע, קיימת חבילת מינימום משפטי (800 € בטביליסי, 850 € בקוטאיסי, 900 € בבטומי) הכוללת בדיקת מסמכים, תרגומים נוטריוניים, הגשה, 2 עדים רשמיים, ליווי, אפוסטיל ותרגום."
+      },
+      "ar": {
+        "question": "هل يمكن تسجيل الزواج الرسمي بميزانية محدودة؟",
+        "answer": "نعم، توفر باقة الحد الأدنى القانوني (800 € في تبليسي، 850 € في كوتايسي، 900 € في باتومي) كل ما يلزم للزواج الرسمي دون تكاليف احتفال إضافية، بما في ذلك فحص المستندات والترجمة الموثقة والشاهدين والأبوستيل."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-LEGALIZATION",
+    "category": "Legalization",
+    "source": "local",
+    "sort_order": 40,
+    "translations": {
+      "ru": {
+        "question": "Нужна ли легализация свидетельства о браке из Грузии?",
+        "answer": "Для использования грузинского свидетельства о браке за границей обычно требуются нотариальный перевод и международная легализация. Для стран — участниц Гаагской конвенции (Германия, Израиль, страны ЕС, США, Великобритания и др.) оформляется апостиль; для стран вне конвенции (например, ОАЭ, Катар) — консульская легализация. Мы заранее проверяем требования вашей страны и готовим пакет под конкретную юрисдикцию."
+      },
+      "en": {
+        "question": "Does a Georgian marriage certificate require legalization abroad?",
+        "answer": "Yes, to use a Georgian marriage certificate internationally you typically need a notarized translation and legalization. Hague Convention countries (Germany, Israel, EU states, US, UK, etc.) require an apostille, while non-Hague countries (e.g., UAE, Qatar) require consular legalization. We verify your country's rules in advance and prepare the exact format required."
+      },
+      "de": {
+        "question": "Muss eine georgische Heiratsurkunde im Ausland legalisiert werden?",
+        "answer": "Für die Verwendung im Ausland sind in der Regel eine Übersetzung und internationale Legalisierung erforderlich. Für Staaten des Haager Übereinkommens (Deutschland, Israel, EU, USA, UK usw.) erfolgt eine Apostille; für Nicht-Vertragsstaaten (z. B. VAE, Katar) eine konsularische Legalisation. Wir prüfen die Anforderungen Ihres Ziellandes vorab."
+      },
+      "tr": {
+        "question": "Gürcistan evlilik belgesinin yurt dışında tasdik edilmesi gerekir mi?",
+        "answer": "Evet, yurt dışında geçerli olması için genellikle noter onaylı tercüme ve uluslararası tasdik gerekir. Lahey Sözleşmesi ülkeleri (Almanya, İsrail, AB, ABD, Birleşik Krallık vb.) için apostil; sözleşme dışı ülkeler (BAE, Katar vb.) için konsolosluk tasdiki yapılır. Ülkenizin kurallarını önceden doğruluyoruz."
+      },
+      "ka": {
+        "question": "საჭიროა თუ არა საქართველოს ქორწინების მოწმობის ლეგალიზაცია?",
+        "answer": "საზღვარგარეთ გამოსაყენებლად, როგორც წესი, საჭიროა ნოტარიული თარგმანი და საერთაშორისო ლეგალიზაცია. ჰააგის კონვენციის ქვეყნებისთვის (გერმანია, ისრაელი, ევროკავშირი, აშშ და სხვ.) ფორმდება აპოსტილი, ხოლო სხვა ქვეყნებისთვის (მაგ., UAE, ყატარი) — საკონსულო ლეგალიზაცია."
+      },
+      "he": {
+        "question": "האם יש צורך בלגליזציה של תעודת הנישואין מגאורגיה?",
+        "answer": "לשימוש בתעודה מחוץ לגאורגיה נדרשים בדרך כלל תרגום נוטריוני ולגליזציה בינלאומית. עבור מדינות אמנת האג (ישראל, גרמניה, האיחוד האירופי, ארה״ב, בריטניה ועוד) מונפק אפוסטיל; עבור מדינות שאינן חברות באמנה (כגון איחוד האמירויות, קטאר) מבוצעת לגליזציה קונסולרית."
+      },
+      "ar": {
+        "question": "هل تحتاج شهادة الزواج الجورجية إلى تصديق للاستخدام في الخارج؟",
+        "answer": "نعم، لاستخدام شهادة الزواج خارج جورجيا يلزم عادةً ترجمة موثقة وتصديق دولي. بالنسبة لدول اتفاقية لاهاي (ألمانيا، إسرائيل، دول الاتحاد الأوروبي، الولايات المتحدة، المملكة المتحدة وغيرها) يُعتمد الأبوستيل، وللدول خارج الاتفاقية (مثل الإمارات وقطر) يُجرى التصديق القنصلي."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-AFTER-REGISTRATION",
+    "category": "Documents",
+    "source": "local",
+    "sort_order": 50,
+    "translations": {
+      "ru": {
+        "question": "Как проходит оформление документов после бракосочетания?",
+        "answer": "После регистрации брака наши специалисты организуют получение свидетельства, выполнение нотариальных переводов и проставление апостиля или консульскую легализацию. Мы заранее согласуем точные сроки готовности и удобный способ передачи документов с учётом вашего маршрута поездки."
+      },
+      "en": {
+        "question": "How are documents finalized after the marriage registration?",
+        "answer": "Right after registration, our team handles collecting your marriage certificate, notarized translations, and apostille or consular legalization. We confirm exact turnaround times and your preferred handover or delivery method before you travel."
+      },
+      "de": {
+        "question": "Wie läuft die Dokumentenfertigstellung nach der Trauung ab?",
+        "answer": "Direkt nach der Trauung übernehmen unsere Spezialisten die Abholung der Urkunde, notarielle Übersetzungen sowie Apostille oder konsularische Legalisation. Fertigstellungstermine und Übergabeart stimmen wir vor Ihrer Reise verbindlich ab."
+      },
+      "tr": {
+        "question": "Nikah sonrasında belgeler nasıl hazırlanıyor?",
+        "answer": "Nikah sonrasında ekibimiz evlilik belgesinin alınmasını, noter onaylı tercümeleri ve apostil veya konsolosluk tasdikini eksiksiz yürütür. Hazırlık sürelerini ve teslim şeklini seyahatinizden önce netleştiririz."
+      },
+      "ka": {
+        "question": "როგორ მიმდინარეობს დოკუმენტების გაფორმება რეგისტრაციის შემდეგ?",
+        "answer": "რეგისტრაციის შემდეგ ჩვენი სპეციალისტები უზრუნველყოფენ მოწმობის მიღებას, ნოტარიულ თარგმანსა და აპოსტილს ან საკონსულო ლეგალიზაციას. ვადებს და გადაცემის ფორმას წინასწარ ვათანხმებთ."
+      },
+      "he": {
+        "question": "כיצד מתבצע הטיפול במסמכים לאחר טקס הנישואין?",
+        "answer": "לאחר הרישום הצוות שלנו מטפל בקבלת התעודה, בתרגומים הנוטריוניים ובאפוסטיל או בלגליזציה הקונסולרית. אנו מתאמים מראש את זמני המוכנות ואת אופן המסירה הנוח ביותר עבורכם."
+      },
+      "ar": {
+        "question": "كيف تُستكمل المستندات بعد تسجيل الزواج؟",
+        "answer": "بعد التسجيل مباشرةً يتولى فريقنا استلام الشهادة وإنجاز الترجمات الموثقة والأبوستيل أو التصديق القنصلي، مع تحديد مواعيد التسليم وطريقته المفضلة قبل سفركم."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-DELIVERY",
+    "category": "Documents",
+    "source": "local",
+    "sort_order": 60,
+    "translations": {
+      "ru": {
+        "question": "Можно ли получить свидетельство о браке по почте?",
+        "answer": "Да, вам необязательно оставаться в Грузии до завершения всех процедур легализации. После регистрации брака наши специалисты по доверенности получат свидетельство, оформят переводы и апостиль, а затем организуют отслеживаемую курьерскую доставку готовых документов по вашему адресу."
+      },
+      "en": {
+        "question": "Can we receive our legalized marriage certificate by courier?",
+        "answer": "Yes, you do not need to stay in Georgia until legalization finishes. Under a power of attorney, our specialists collect your certificate, complete translations and apostille, and ship the finalized package directly to your address via tracked international courier."
+      },
+      "de": {
+        "question": "Können wir die Heiratsurkunde per Kurier zugeschickt bekommen?",
+        "answer": "Ja, Sie müssen nicht bis zum Abschluss der Legalisierung in Georgien bleiben. Mit Vollmacht holen unsere Mitarbeiter die Urkunde ab, erledigen Übersetzung und Apostille und versenden alles per nachverfolgbarem Kurier an Ihre Adresse."
+      },
+      "tr": {
+        "question": "Evlilik belgemizi kurye ile adresimize alabilir miyiz?",
+        "answer": "Evet, tüm tasdik işlemleri bitene kadar Gürcistan'da kalmanız gerekmez. Vekaletname ile ekibimiz belgenizi teslim alır, tercüme ve apostil işlemlerini tamamlar ve takipli uluslararası kurye ile adresinize gönderir."
+      },
+      "ka": {
+        "question": "შეიძლება თუ არა ქორწინების მოწმობის კურიერით მიღება?",
+        "answer": "დიახ, ლეგალიზაციის დასრულებამდე საქართველოში დარჩენა აუცილებელი არ არის. მინდობილობით ჩვენი სპეციალისტები გააფორმებენ თარგმანსა და აპოსტილს და დოკუმენტებს საერთაშორისო კურიერით გამოგიგზავნიან."
+      },
+      "he": {
+        "question": "האם ניתן לקבל את תעודת הנישואין במשלוח בדואר או שליחים?",
+        "answer": "כן, אין חובה להישאר בגאורגיה עד סיום כל שלבי הלגליזציה. באמצעות ייפוי כוח הצוות שלנו אוסף את התעודה, משלים תרגום ואפוסטיל ושולח את המסמכים במשלוח שליחים בינלאומי עם מעקב ישירות לכתובתכם."
+      },
+      "ar": {
+        "question": "هل يمكن استلام شهادة الزواج المصدّقة عبر البريد السريع؟",
+        "answer": "نعم، لا يلزم البقاء في جورجيا حتى اكتمال جميع إجراءات التصديق. بموجب توكيل رسمي يستلم فريقنا الشهادة ويُتم الترجمة والأبوستيل ثم يرسلها عبر البريد السريع الدولي مع رقم تتبع إلى عنوانكم."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-WITNESSES",
+    "category": "Ceremony",
+    "source": "local",
+    "sort_order": 70,
+    "translations": {
+      "ru": {
+        "question": "Нужны ли свидетели для регистрации брака в Грузии?",
+        "answer": "Да, по законодательству Грузии на официальной регистрации брака обязательно присутствие двух совершеннолетних дееспособных свидетелей с паспортами. Если вы приезжаете вдвоём без гостей, Lady Neli LLC предоставляет двух официальных свидетелей — это уже включено во все наши пакеты."
+      },
+      "en": {
+        "question": "Are witnesses required for marriage registration in Georgia?",
+        "answer": "Yes, Georgian law requires two adult witnesses with valid passports to be present at the official registration. If you are traveling just as a couple, Lady Neli LLC provides two official witnesses — already included in every package."
+      },
+      "de": {
+        "question": "Sind Trauzeugen für die Eheschließung in Georgien erforderlich?",
+        "answer": "Ja, nach georgischem Recht sind zwei volljährige Trauzeugen mit gültigem Ausweis erforderlich. Wenn Sie nur zu zweit reisen, stellt Lady Neli LLC zwei offizielle Trauzeugen — in jedem Paket bereits enthalten."
+      },
+      "tr": {
+        "question": "Gürcistan'da resmi nikah için şahit gerekiyor mu?",
+        "answer": "Evet, Gürcistan yasalarına göre resmi nikahta geçerli pasaportlu iki yetişkin şahit bulunmalıdır. Sadece iki kişi geliyorsanız Lady Neli LLC iki resmi şahit sağlar — bu hizmet tüm paketlerimize dahildir."
+      },
+      "ka": {
+        "question": "საჭიროა თუ არა მოწმეები საქართველოში ქორწინების რეგისტრაციისთვის?",
+        "answer": "დიახ, საქართველოს კანონმდებლობით ოფიციალურ რეგისტრაციაზე სავალდებულოა ორი სრულწლოვანი მოწმის დასწრება. თუ მარტო ორნი ჩამოდიხართ, Lady Neli LLC უზრუნველყოფს 2 ოფიციალურ მოწმეს ყველა პაკეტში."
+      },
+      "he": {
+        "question": "האם נדרשים עדים לרישום נישואין בגאורגיה?",
+        "answer": "כן, החוק הגאורגי מחייב נוכחות של שני עדים בגירים עם דרכון בתוקף. אם אתם מגיעים לבד כזוג, Lady Neli LLC מספקת שני עדים רשמיים — כלול בכל החבילות שלנו."
+      },
+      "ar": {
+        "question": "هل يلزم وجود شهود لتسجيل الزواج في جورجيا؟",
+        "answer": "نعم، يشترط القانون الجورجي حضور شاهدين بالغين يحملان جوازي سفر ساريين. وإذا كنتم تسافرون بمفردكم كزوجين، توفر Lady Neli LLC شاهدين رسميين ضمن جميع الباقات."
+      }
+    }
+  },
+  {
+    "crm_code": "FAQ-VISA-HONESTY",
+    "category": "Legalization",
+    "source": "local",
+    "sort_order": 80,
+    "translations": {
+      "ru": {
+        "question": "Гарантирует ли брак в Грузии автоматическое получение визы или ВНЖ?",
+        "answer": "Нет — и мы открыто говорим об этом сразу. Решение о выдаче визы воссоединения, ВНЖ или прохождении процедуры СТУПРО принимают исключительно суверенные государственные органы страны вашего проживания. Lady Neli LLC обеспечивает безупречную юридическую чистоту самой регистрации, свидетельства о браке, апостиля и переводов под требования принимающей страны."
+      },
+      "en": {
+        "question": "Does marriage in Georgia automatically guarantee a visa or residence permit?",
+        "answer": "No — and we are completely transparent about this from day one. Decisions on reunification visas, residency, or STUPRO rest solely with the sovereign authorities of your destination country. Lady Neli LLC ensures legally flawless marriage registration, apostille, and notarized translations tailored to your country's rules."
+      },
+      "de": {
+        "question": "Garantiert eine Heirat in Georgien automatisch ein Visum oder eine Aufenthaltserlaubnis?",
+        "answer": "Nein — und wir kommunizieren das von Anfang an offen. Über Ehegattennachzug, Visa oder Aufenthaltstitel entscheiden ausschließlich die souveränen Behörden Ihres Ziellandes. Lady Neli LLC gewährleistet die rechtlich einwandfreie Trauung, Apostille und Übersetzung gemäß den dortigen Anforderungen."
+      },
+      "tr": {
+        "question": "Gürcistan'da evlenmek otomatik olarak vize veya oturum izni garantiler mi?",
+        "answer": "Hayır — bunu baştan açıkça belirtiyoruz. Aile birleşimi vizesi veya oturum izni kararları yalnızca ilgili ülkenin resmi makamlarına aittir. Lady Neli LLC, evlilik kaydının, apostilin ve noter tercümelerinin kusursuz şekilde hazırlanmasını sağlar."
+      },
+      "ka": {
+        "question": "იძლევა თუ არა საქართველოში ქორწინება ვიზის ან ბინადრობის ავტომატურ გარანტიას?",
+        "answer": "არა — ამას პირველივე დღიდან გულწრფელად ვამბობთ. ვიზისა და ბინადრობის გადაწყვეტილებებს იღებენ მხოლოდ შესაბამისი ქვეყნის სუვერენული ორგანოები. Lady Neli LLC უზრუნველყოფს ქორწინების მოწმობის, აპოსტილისა და თარგმანების იურიდიულ სიზუსტეს."
+      },
+      "he": {
+        "question": "האם נישואין בגאורגיה מבטיחים אוטומטית ויזה או מעמד תושבות?",
+        "answer": "לא — ואנו שקופים לגבי כך מהרגע הראשון. ההחלטה על אשרות איחוד משפחות או הליך מדורג (סטופרו) נתונה אך ורק לרשויות המוסמכות במדינת היעד. Lady Neli LLC מבטיחה רישום נישואין, אפוסטיל ותרגומים מדויקים ותקינים משפטית."
+      },
+      "ar": {
+        "question": "هل يضمن الزواج في جورجيا الحصول التلقائي على تأشيرة أو إقامة؟",
+        "answer": "لا — ونحن نوضح ذلك بشفافية تامة منذ البداية. قرارات تأشيرة لمّ الشمل أو الإقامة تعود حصراً للسلطات السيادية في بلد الإقامة. تضمن Lady Neli LLC سلامة ودقة تسجيل الزواج والأبوستيل والترجمات الموثقة وفق متطلبات بلد التقديم."
+      }
+    }
+  }
+]

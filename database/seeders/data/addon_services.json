@@ -1,0 +1,382 @@
+[
+  {
+    "crm_code": "ADDON-URGENT-APOSTILLE",
+    "slug": "urgent-apostille",
+    "category": "legalization",
+    "city_scope": "all",
+    "price_eur": 150,
+    "price_is_from": false,
+    "price_unit": "per_document",
+    "is_active": true,
+    "sort_order": 10,
+    "title": {
+      "ru": "Срочный апостиль (1 рабочий день)",
+      "en": "Urgent Apostille (1 Business Day)",
+      "de": "Eil-Apostille (1 Werktag)",
+      "tr": "Acil Apostil (1 İş Günü)",
+      "ka": "სასწრაფო აპოსტილი (1 სამუშაო დღე)",
+      "he": "אפוסטיל מהיר (יום עסקים אחד)",
+      "ar": "أبوستيل مستعجل (يوم عمل واحد)"
+    },
+    "description": {
+      "ru": "Ускоренное проставление апостиля на свидетельство о браке за 1 рабочий день, чтобы вы могли забрать готовый комплект до обратного вылета.",
+      "en": "Expedited apostille legalization of your marriage certificate within 1 business day so you can collect it before your return flight.",
+      "de": "Beschleunigte Apostillierung Ihrer Heiratsurkunde innerhalb von 1 Werktag, damit Sie das Dokument noch vor Ihrem Rückflug mitnehmen können.",
+      "tr": "Dönüş uçuşunuzdan önce teslim alabilmeniz için evlilik belgenizin 1 iş günü içinde hızlandırılmış apostil işlemi.",
+      "ka": "ქორწინების მოწმობაზე აპოსტილის დაჩქარებული დასმა 1 სამუშაო დღეში, რათა დოკუმენტი გამგზავრებამდე მიიღოთ.",
+      "he": "הנפקת אפוסטיל מזורזת לתעודת הנישואין בתוך יום עסקים אחד, כך שתוכלו לקבל את המסמך לפני הטיסה חזרה.",
+      "ar": "تصديق أبوستيل مستعجل لشهادة الزواج خلال يوم عمل واحد لتتمكنوا من استلامها قبل رحلة العودة."
+    },
+    "note": {
+      "ru": "Фиксированная стоимость за один документ, включая государственные пошлины за срочность.",
+      "en": "Fixed price per document including expedited state fees.",
+      "de": "Festpreis pro Dokument inklusive staatlicher Eilgebühren.",
+      "tr": "Devlet hızlandırma harçları dahil belge başına sabit fiyat.",
+      "ka": "ფიქსირებული ფასი ერთ დოკუმენტზე, სახელმწიფო ბაჟის ჩათვლით.",
+      "he": "מחיר קבוע למסמך כולל אגרות ממשלתיות להליך מהיר.",
+      "ar": "سعر ثابت لكل مستند شامل الرسوم الحكومية للاستعجال."
+    }
+  },
+  {
+    "crm_code": "ADDON-SECOND-CERTIFICATE",
+    "slug": "second-certificate-with-apostille",
+    "category": "legalization",
+    "city_scope": "all",
+    "price_eur": 120,
+    "price_is_from": false,
+    "price_unit": "per_document",
+    "is_active": true,
+    "sort_order": 20,
+    "title": {
+      "ru": "Второй экземпляр свидетельства с отдельным апостилем",
+      "en": "Second Marriage Certificate with Separate Apostille",
+      "de": "Zweites Exemplar der Heiratsurkunde mit eigener Apostille",
+      "tr": "Ayrı Apostilli İkinci Evlilik Belgesi Nüshası",
+      "ka": "ქორწინების მოწმობის მეორე ეგზემპლარი ცალკე აპოსტილით",
+      "he": "עותק שני של תעודת הנישואין עם אפוסטיל נפרד",
+      "ar": "نسخة ثانية من شهادة الزواج مع أبوستيل مستقل"
+    },
+    "description": {
+      "ru": "Дополнительный официальный экземпляр грузинского свидетельства о браке с отдельным апостилем — удобно при подаче документов одновременно в две страны или два ведомства.",
+      "en": "An additional official Georgian marriage certificate with its own apostille — ideal when filing simultaneously in two countries or separate authorities.",
+      "de": "Ein zusätzliches offizielles Exemplar der Heiratsurkunde mit eigener Apostille — ideal für gleichzeitige Anträge in zwei Ländern oder bei verschiedenen Behörden.",
+      "tr": "İki farklı ülkeye veya kuruma aynı anda başvuru yapmak için ayrı apostilli ikinci resmi evlilik belgesi.",
+      "ka": "დამატებითი ოფიციალური მოწმობა ცალკე აპოსტილით — მოსახერხებელია ორ ქვეყანაში ან უწყებაში ერთდროულად წარსადგენად.",
+      "he": "עותק רשמי נוסף של תעודת הנישואין עם אפוסטיל נפרד — נוח במיוחד להגשה מקבילה בשתי מדינות או שתי רשויות.",
+      "ar": "نسخة رسمية إضافية من شهادة الزواج الجورجية مع أبوستيل مستقل — مثالية للتقديم المتزامن في دولتين أو جهتين."
+    },
+    "note": {
+      "ru": "Рекомендуется парам с гражданством двух разных стран.",
+      "en": "Recommended for binational couples filing in two jurisdictions.",
+      "de": "Empfohlen für binationale Paare mit Anträgen in zwei Ländern.",
+      "tr": "İki farklı ülkede işlem yapacak çiftler için önerilir.",
+      "ka": "რეკომენდებულია სხვადასხვა მოქალაქეობის მქონე წყვილებისთვის.",
+      "he": "מומלץ לזוגות בינלאומיים המגישים מסמכים בשתי מדינות.",
+      "ar": "يُوصى بها للأزواج من جنسيتين مختلفتين."
+    }
+  },
+  {
+    "crm_code": "ADDON-CONSULAR-LEGALIZATION",
+    "slug": "consular-legalization",
+    "category": "legalization",
+    "city_scope": "all",
+    "price_eur": 250,
+    "price_is_from": false,
+    "price_unit": "per_document",
+    "is_active": true,
+    "sort_order": 30,
+    "title": {
+      "ru": "Консульская легализация",
+      "en": "Consular Legalization",
+      "de": "Konsularische Legalisation",
+      "tr": "Konsolosluk Tasdiki",
+      "ka": "საკონსულო ლეგალიზაცია",
+      "he": "לגליזציה קונסולרית",
+      "ar": "التصديق القنصلي"
+    },
+    "description": {
+      "ru": "Полная консульская легализация свидетельства о браке для стран, не входящих в Гаагскую конвенцию об апостиле (например, ОАЭ, Катар и ряд других государств).",
+      "en": "Full consular legalization of your marriage certificate for countries outside the Hague Apostille Convention (such as the UAE, Qatar, and others).",
+      "de": "Vollständige konsularische Legalisation Ihrer Heiratsurkunde für Länder außerhalb des Haager Apostille-Übereinkommens (z. B. VAE, Katar u. a.).",
+      "tr": "Lahey Apostil Sözleşmesi'ne taraf olmayan ülkeler (BAE, Katar vb.) için evlilik belgesinin tam konsolosluk tasdiki.",
+      "ka": "ქორწინების მოწმობის სრული საკონსულო ლეგალიზაცია ქვეყნებისთვის, რომლებიც არ არიან ჰააგის კონვენციის წევრები (მაგ., UAE, ყატარი და სხვ.).",
+      "he": "לגליזציה קונסולרית מלאה לתעודת הנישואין עבור מדינות שאינן חברות באמנת האג (כגון איחוד האמירויות, קטאר ועוד).",
+      "ar": "تصديق قنصلي كامل لشهادة الزواج للدول غير المنضمة لاتفاقية لاهاي للأبوستيل (مثل الإمارات وقطر وغيرها)."
+    },
+    "note": {
+      "ru": "Сроки зависят от регламента МИД Грузии и консульства страны назначения и подтверждаются заранее.",
+      "en": "Turnaround depends on the Georgian MFA and destination consulate schedules and is confirmed in advance.",
+      "de": "Bearbeitungszeiten richten sich nach dem Außenministerium und dem jeweiligen Konsulat und werden vorab bestätigt.",
+      "tr": "Süreler Gürcistan Dışişleri ve ilgili konsolosluğun takvimine göre önceden teyit edilir.",
+      "ka": "ვადები დამოკიდებულია საგარეო საქმეთა სამინისტროსა და საკონსულოს რეგლამენტზე და წინასწარ თანხმდება.",
+      "he": "לוחות הזמנים תלויים במשרד החוץ הגאורגי ובקונסוליה הרלוונטית ומאושרים מראש.",
+      "ar": "تعتمد المدة على جدول وزارة الخارجية الجورجية والقنصلية المعنية ويتم تأكيدها مسبقاً."
+    }
+  },
+  {
+    "crm_code": "ADDON-TBILISI-AIRPORT-TRANSFER",
+    "slug": "tbilisi-airport-transfer",
+    "category": "logistics",
+    "city_scope": "tbilisi",
+    "price_eur": 50,
+    "price_is_from": false,
+    "price_unit": "per_route",
+    "is_active": true,
+    "sort_order": 40,
+    "title": {
+      "ru": "Встреча в аэропорту Тбилиси и трансфер",
+      "en": "Tbilisi Airport Meet & Transfer",
+      "de": "Flughafenabholung & Transfer in Tiflis",
+      "tr": "Tiflis Havalimanı Karşılama ve Transfer",
+      "ka": "დახვედრა თბილისის აეროპორტში და ტრანსფერი",
+      "he": "איסוף והעברה משדה התעופה של טביליסי",
+      "ar": "الاستقبال والنقل من مطار تبليسي"
+    },
+    "description": {
+      "ru": "Личная встреча с табличкой в Международном аэропорту Тбилиси (TBS) и комфортный трансфер до вашего отеля на автомобиле комфорт-класса.",
+      "en": "Personal meet-and-greet at Tbilisi International Airport (TBS) and smooth transfer to your hotel in a comfort-class sedan.",
+      "de": "Persönliche Begrüßung am Flughafen Tiflis (TBS) und bequemer Transfer im Komfort-Fahrzeug direkt zu Ihrem Hotel.",
+      "tr": "Tiflis Uluslararası Havalimanı'nda (TBS) kişisel karşılama ve konfor sınıfı araçla otelinize rahat ulaşım.",
+      "ka": "პირადი დახვედრა თბილისის საერთაშორისო აეროპორტში (TBS) და კომფორტული ტრანსფერი სასტუმრომდე.",
+      "he": "קבלת פנים אישית בשדה התעופה הבינלאומי של טביליסי (TBS) והעברה נוחה למלון ברכב בדרגת קומפורט.",
+      "ar": "استقبال شخصي في مطار تبليسي الدولي (TBS) ونقل مريح إلى الفندق بسيارة من الفئة المريحة."
+    },
+    "note": {
+      "ru": "Стоимость указана за один маршрут (прилёт или вылет) для пары с багажом.",
+      "en": "Price is per one-way transfer (arrival or departure) for the couple with luggage.",
+      "de": "Preis gilt pro Strecke (Ankunft oder Abflug) für das Paar mit Gepäck.",
+      "tr": "Fiyat çift ve bagaj için tek yön (geliş veya gidiş) geçerlidir.",
+      "ka": "ფასი მოცემულია ერთ მიმართულებაზე (ჩამოფრენა ან გაფრენა).",
+      "he": "המחיר הינו לכיוון אחד (הגעה או יציאה) לזוג עם כבודה.",
+      "ar": "السعر لاتجاه واحد (وصول أو مغادرة) للزوجين مع الأمتعة."
+    }
+  },
+  {
+    "crm_code": "ADDON-INTERCITY-TRANSFER",
+    "slug": "intercity-transfer",
+    "category": "logistics",
+    "city_scope": "all",
+    "price_eur": 180,
+    "price_is_from": false,
+    "price_unit": "per_route",
+    "is_active": true,
+    "sort_order": 50,
+    "title": {
+      "ru": "Индивидуальный трансфер Тбилиси — Батуми / Казбеги / Кахетия",
+      "en": "Private Intercity Transfer (Tbilisi — Batumi / Kazbegi / Kakheti)",
+      "de": "Privater Intercity-Transfer (Tiflis — Batumi / Kasbegi / Kachetien)",
+      "tr": "Özel Şehirler Arası Transfer (Tiflis — Batum / Kazbegi / Kaheti)",
+      "ka": "ინდივიდუალური ტრანსფერი თბილისი — ბათუმი / ყაზბეგი / კახეთი",
+      "he": "העברה פרטית בין-עירונית (טביליסי — בטומי / קזבגי / קאחתי)",
+      "ar": "نقل خاص بين المدن (تبليسي — باتومي / كازبيجي / كاخيتي)"
+    },
+    "description": {
+      "ru": "Комфортабельный индивидуальный автомобиль с опытным водителем для поездок между городами и живописными регионами Грузии — с остановками в красивых точках по пути.",
+      "en": "Comfortable private vehicle with an experienced driver for intercity routes and scenic regions of Georgia, including optional photo stops along the way.",
+      "de": "Komfortables Privatfahrzeug mit erfahrenem Fahrer für Überlandfahrten und malerische Regionen Georgiens, inklusive Fotostopps unterwegs.",
+      "tr": "Gürcistan'ın şehirleri ve doğal bölgeleri arasında deneyimli şoförle konforlu özel araç ve yol boyunca manzara molaları.",
+      "ka": "კომფორტული ინდივიდუალური ავტომობილი გამოცდილი მძღოლით ქალაქებსა და რეგიონებს შორის მგზავრობისთვის.",
+      "he": "רכב פרטי נוח עם נהג מנוסה לנסיעות בין ערים ואזורי נוף בגאורגיה, כולל עצירות צילום בדרך.",
+      "ar": "سيارة خاصة مريحة مع سائق خبير للتنقل بين المدن والمناطق الخلابة في جورجيا مع إمكانية التوقف للتصوير."
+    },
+    "note": {
+      "ru": "Фиксированная цена за маршрут в одну сторону.",
+      "en": "Fixed price per one-way route.",
+      "de": "Festpreis pro einfacher Strecke.",
+      "tr": "Tek yön rota için sabit fiyat.",
+      "ka": "ფიქსირებული ფასი ერთი მიმართულებით.",
+      "he": "מחיר קבוע למסלול לכיוון אחד.",
+      "ar": "سعر ثابت للمسار في اتجاه واحد."
+    }
+  },
+  {
+    "crm_code": "ADDON-BRIDAL-MAKEUP-HAIR",
+    "slug": "bridal-makeup-and-hair",
+    "category": "style_beauty",
+    "city_scope": "all",
+    "price_eur": 220,
+    "price_is_from": false,
+    "price_unit": "per_order",
+    "is_active": true,
+    "sort_order": 60,
+    "title": {
+      "ru": "Свадебный макияж и причёска невесты с выездом",
+      "en": "Bridal Makeup & Hair Styling at Your Hotel",
+      "de": "Braut-Make-up & Frisur im Hotel (inkl. Probe)",
+      "tr": "Otelde Gelin Makyajı ve Saç Tasarımı (Prova Dahil)",
+      "ka": "პატარძლის საქორწილო მაკიაჟი და ვარცხნილობა გამოძახებით",
+      "he": "איפור ועיצוב שיער לכלה במלון (כולל ניסיון)",
+      "ar": "مكياج وتسريحة العروس في الفندق (مع بروفة)"
+    },
+    "description": {
+      "ru": "Профессиональный свадебный макияж и причёска невесты с выездом проверенного стилиста в ваш отель, включая предварительную репетицию образа.",
+      "en": "Professional bridal makeup and hair styling by a vetted stylist visiting your hotel, including an advance look rehearsal.",
+      "de": "Professionelles Braut-Make-up und Frisur durch eine geprüfte Stylistin direkt in Ihrem Hotel, inklusive Vorab-Probe.",
+      "tr": "Deneyimli stilistin otelinize gelerek gerçekleştirdiği profesyonel gelin makyajı ve saç tasarımı, ön prova dahil.",
+      "ka": "პროფესიონალური საქორწილო მაკიაჟი და ვარცხნილობა სტილისტის სასტუმროში ვიზიტით, წინასწარი რეპეტიციის ჩათვლით.",
+      "he": "איפור ועיצוב שיער מקצועי לכלה בהגעת סטייליסטית מנוסה למלון שלכם, כולל פגישת ניסיון מוקדמת.",
+      "ar": "مكياج وتسريحة زفاف احترافية بحضور خبيرة تجميل معتمدة إلى فندقك، تشمل بروفة مسبقة للإطلالة."
+    },
+    "note": {
+      "ru": "Рекомендуем бронировать заранее в высокий свадебный сезон (май–октябрь).",
+      "en": "Early booking recommended during peak wedding season (May–October).",
+      "de": "In der Hochsaison (Mai–Oktober) empfehlen wir eine frühzeitige Buchung.",
+      "tr": "Yoğun düğün sezonunda (Mayıs–Ekim) erken rezervasyon önerilir.",
+      "ka": "მაღალ სეზონზე (მაისი–ოქტომბერი) რეკომენდებულია წინასწარი დაჯავშნა.",
+      "he": "מומלץ לשריין מראש בעונת החתונות (מאי–אוקטובר).",
+      "ar": "ننصح بالحجز المبكر خلال موسم الذروة (مايو–أكتوبر)."
+    }
+  },
+  {
+    "crm_code": "ADDON-EXTRA-PHOTO-HOUR",
+    "slug": "extra-photo-hour",
+    "category": "photo_video",
+    "city_scope": "all",
+    "price_eur": 100,
+    "price_is_from": false,
+    "price_unit": "per_hour",
+    "is_active": true,
+    "sort_order": 70,
+    "title": {
+      "ru": "Дополнительный час профессиональной свадебной фотосъёмки",
+      "en": "Additional Hour of Professional Wedding Photography",
+      "de": "Zusätzliche Stunde Hochzeitsfotografie",
+      "tr": "Ek Saat Profesyonel Düğün Fotoğraf Çekimi",
+      "ka": "პროფესიონალური საქორწილო ფოტოგადაღების დამატებითი საათი",
+      "he": "שעה נוספת של צילום חתונה מקצועי",
+      "ar": "ساعة إضافية من التصوير الفوتوغرافي الاحترافي للزفاف"
+    },
+    "description": {
+      "ru": "Продление работы профессионального свадебного фотографа на 1 час с последующей цветокоррекцией и передачей всех удачных кадров в онлайн-галерее.",
+      "en": "Extend your professional wedding photographer by 1 hour, including color grading and full-resolution delivery via online gallery.",
+      "de": "Verlängerung der professionellen Hochzeitsfotografie um 1 Stunde inklusive Farbkorrektur und Online-Galerie.",
+      "tr": "Renk düzenlemesi ve çevrimiçi galeri teslimi dahil profesyonel düğün fotoğrafçısı süresini 1 saat uzatma.",
+      "ka": "ფოტოგრაფის მუშაობის გაგრძელება 1 საათით, ფერთა კორექციით და ონლაინ გალერეით გადაცემით.",
+      "he": "הארכת עבודת צלם החתונה המקצועי בשעה נוספת, כולל עיבוד צבע ומסירה בגלריה מקוונת.",
+      "ar": "تمديد عمل مصور الزفاف المحترف لساعة إضافية مع تعديل الألوان وتسليم الصور عبر معرض إلكتروني."
+    },
+    "note": {
+      "ru": "Стоимость 100 € за каждый дополнительный час.",
+      "en": "100 € per additional hour.",
+      "de": "100 € pro zusätzlicher Stunde.",
+      "tr": "Her ek saat için 100 €.",
+      "ka": "100 € თითოეულ დამატებით საათზე.",
+      "he": "100 € לכל שעה נוספת.",
+      "ar": "100 € لكل ساعة إضافية."
+    }
+  },
+  {
+    "crm_code": "ADDON-DRONE-VIDEO",
+    "slug": "drone-aerial-video",
+    "category": "photo_video",
+    "city_scope": "all",
+    "price_eur": 200,
+    "price_is_from": false,
+    "price_unit": "per_order",
+    "is_active": true,
+    "sort_order": 80,
+    "title": {
+      "ru": "Аэросъёмка с квадрокоптера (4K-видеоклип)",
+      "en": "4K Drone Aerial Video Clip",
+      "de": "4K-Drohnen-Luftaufnahmen (Videoclip)",
+      "tr": "4K Drone Hava Çekimi (Video Klip)",
+      "ka": "აეროგადაღება დრონით (4K ვიდეოკლიპი)",
+      "he": "צילום אווירי ברחפן (קליפ 4K)",
+      "ar": "تصوير جوي بالدرون (فيديو 4K)"
+    },
+    "description": {
+      "ru": "Кинематографическая аэросъёмка с квадрокоптера в горах, на панорамных террасах или у моря с монтажом атмосферного 4K-видеоклипа.",
+      "en": "Cinematic aerial drone footage in the mountains, panoramic terraces, or coastline edited into an atmospheric 4K highlight video.",
+      "de": "Kinoreife Drohnenaufnahmen in den Bergen, auf Panoramaterrassen oder an der Küste, geschnitten als 4K-Videoclip.",
+      "tr": "Dağlarda, panoramik teraslarda veya deniz kıyısında sinematik drone çekimi ve 4K klip kurgusu.",
+      "ka": "კინემატოგრაფიული აეროგადაღება მთებში, ტერასებზე ან ზღვის პირას 4K ვიდეოკლიპის მონტაჟით.",
+      "he": "צילום אווירי קולנועי ברחפן בהרים, במרפסות תצפית או מול הים עם עריכת קליפ 4K.",
+      "ar": "تصوير جوي سينمائي بالدرون في الجبال أو التراسات البانورامية أو الساحل مع مونتاج فيديو 4K."
+    },
+    "note": {
+      "ru": "Выполнение зависит от погодных условий и действующих зон разрешения полётов.",
+      "en": "Subject to weather conditions and local flight zone permissions.",
+      "de": "Abhängig von Wetterbedingungen und lokalen Flugzonengenehmigungen.",
+      "tr": "Hava koşullarına ve yerel uçuş izinlerine bağlıdır.",
+      "ka": "შესრულება დამოკიდებულია ამინდსა და ფრენის ნებადართულ ზონებზე.",
+      "he": "מותנה בתנאי מזג האוויר ואזורי הטיסה המותרים.",
+      "ar": "يخضع للأحوال الجوية وتصاريح مناطق الطيران المحلية."
+    }
+  },
+  {
+    "crm_code": "ADDON-FLORAL-ARCH",
+    "slug": "live-floral-arch",
+    "category": "ceremony",
+    "city_scope": "all",
+    "price_eur": 400,
+    "price_is_from": true,
+    "price_unit": "per_order",
+    "is_active": true,
+    "sort_order": 90,
+    "title": {
+      "ru": "Арка из живых сезонных цветов индивидуального дизайна",
+      "en": "Custom Fresh Seasonal Floral Ceremony Arch",
+      "de": "Individueller Traubogen aus frischen saisonalen Blumen",
+      "tr": "Kişiye Özel Tasarım Canlı Mevsim Çiçekleri Kemeri",
+      "ka": "ცოცხალი სეზონური ყვავილების ინდივიდუალური თაღი",
+      "he": "חופת פרחים עונתיים חיים בעיצוב אישי",
+      "ar": "قوس حفل من الزهور الموسمية الطبيعية بتصميم خاص"
+    },
+    "description": {
+      "ru": "Создание и монтаж церемониальной арки из свежих сезонных цветов по вашей цветовой палитре и стилю площадки.",
+      "en": "Bespoke floral design and installation of a fresh seasonal ceremony arch matched to your color palette and venue style.",
+      "de": "Individuelle Floristik und Aufbau eines Traubogens aus frischen saisonalen Blumen passend zu Farbkonzept und Location.",
+      "tr": "Renk paletinize ve mekan tarzınıza uygun taze mevsim çiçeklerinden tören kemeri tasarımı ve kurulumu.",
+      "ka": "ცოცხალი სეზონური ყვავილების ცერემონიალური თაღის შექმნა და მონტაჟი თქვენს ფერთა პალიტრაში.",
+      "he": "עיצוב והקמה של חופה מפרחים עונתיים טריים בהתאמה לפלטת הצבעים וללוקיישן שלכם.",
+      "ar": "تصميم وتركيب قوس حفل من الزهور الموسمية الطازجة المتناسقة مع ألوانكم وطابع الموقع."
+    },
+    "note": {
+      "ru": "Цена «от 400 €» зависит от объёма композиции и выбранных сортов цветов; смета утверждается заранее.",
+      "en": "Pricing starts from 400 € depending on scale and floral varieties; exact quote approved in advance.",
+      "de": "Preis ab 400 € je nach Umfang und Blumenauswahl; konkretes Angebot wird vorab bestätigt.",
+      "tr": "Fiyat 400 €'dan başlar, hacim ve çiçek türüne göre önceden onaylanır.",
+      "ka": "ფასი 400 €-დან დამოკიდებულია კომპოზიციის მოცულობაზე და წინასწარ თანხმდება.",
+      "he": "החל מ-400 € בהתאם להיקף וסוגי הפרחים; הצעת מחיר מדויקת מאושרת מראש.",
+      "ar": "يبدأ السعر من 400 € حسب الحجم ونوع الزهور، ويتم اعتماد التكلفة الدقيقة مسبقاً."
+    }
+  },
+  {
+    "crm_code": "ADDON-CEREMONY-MASTER",
+    "slug": "ceremony-master",
+    "category": "ceremony",
+    "city_scope": "all",
+    "price_eur": 180,
+    "price_is_from": false,
+    "price_unit": "per_order",
+    "is_active": true,
+    "sort_order": 100,
+    "title": {
+      "ru": "Услуги англоязычного / русскоязычного церемониймейстера",
+      "en": "English / Russian-Speaking Ceremony Officiant",
+      "de": "Englisch- / Russischsprachiger Zeremonienmeister",
+      "tr": "İngilizce / Rusça Konuşan Tören Sunucusu",
+      "ka": "ინგლისურენოვანი / რუსულენოვანი ცერემონიის წამყვანი",
+      "he": "עורך/מנחה טקס דובר אנגלית או רוסית",
+      "ar": "مقدم حفل زفاف باللغة الإنجليزية أو الروسية"
+    },
+    "description": {
+      "ru": "Проведение трогательной персонализированной свадебной церемонии на английском или русском языке (включая подготовку сценария и обмен клятвами).",
+      "en": "Warm, personalized wedding ceremony conducted in English or Russian, including tailored script preparation and vow exchange.",
+      "de": "Einfühlsame, persönliche Hochzeitszeremonie auf Englisch oder Russisch inklusive individuellem Ablauf und Ehegelübde.",
+      "tr": "Özel metin hazırlığı ve yemin değişimi dahil İngilizce veya Rusça sıcak ve kişisel nikah töreni sunumu.",
+      "ka": "ემოციური პერსონალიზებული ცერემონიის წაყვანა ინგლისურ ან რუსულ ენაზე, სცენარისა და ფიცის გაცვლის ჩათვლით.",
+      "he": "ניהול טקס חתונה מרגש ואישי באנגלית או רוסית, כולל הכנת תסריט מותאם והחלפת נדרים.",
+      "ar": "إدارة حفل زفاف مؤثر ومخصص باللغة الإنجليزية أو الروسية، بما في ذلك إعداد السيناريو وتبادل العهود."
+    },
+    "note": {
+      "ru": "По запросу также подбираем церемониймейстеров на немецком, иврите и других языках.",
+      "en": "Officiants in German, Hebrew, and other languages can also be arranged on request.",
+      "de": "Auf Anfrage organisieren wir auch Zeremonienmeister auf Deutsch, Hebräisch und weiteren Sprachen.",
+      "tr": "Talep üzerine Almanca, İbranice ve diğer dillerde sunucular da organize edilebilir.",
+      "ka": "მოთხოვნით ასევე ხელმისაწვდომია გერმანული, ებრაული და სხვა ენები.",
+      "he": "לפי בקשה ניתן לתאם מנחים גם בעברית, גרמנית ושפות נוספות.",
+      "ar": "عند الطلب نوفر أيضاً مقدمي حفلات بالألمانية والعبرية ولغات أخرى."
+    }
+  }
+]

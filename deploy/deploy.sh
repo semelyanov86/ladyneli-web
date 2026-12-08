@@ -64,6 +64,7 @@ echo "==> Running Laravel migrations and caches"
 (
     umask 0007
     php8.5 artisan migrate --force --no-interaction
+    php8.5 artisan db:seed --class=SiteContentSeeder --force --no-interaction
     php8.5 artisan optimize:clear --no-interaction
     php8.5 artisan optimize --no-interaction
     php8.5 artisan filament:cache-components --no-interaction || true

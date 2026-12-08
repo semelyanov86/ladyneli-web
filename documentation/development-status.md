@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|
 | **0** | `/data/vtiger/ladyneli` | Подготовка CRM: `api_website`, поля/категории и сид `Products`, `Services`, `Faq` | `done` | 2026-12-08 | `43751db` |
 | **1** | `/data/web/ladyneli-web` | Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI | `done` | 2026-12-08 | `main` |
-| **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `pending` | — | — |
+| **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `done` | 2026-12-08 | `main` |
 | **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `pending` | — | — |
 | **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `pending` | — | — |
 | **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `pending` | — | — |
@@ -141,6 +141,31 @@
   - Для переводимых полей в моделях используйте `getTranslation(...)` (строки), `getTranslationList(...)` (списки вроде `Package::includes`) и `getTranslationData(...)` (структурированные JSON-блоки вроде `City::places_json`, `Post::sections_json`, `Page::sections_json`).
   - В `SiteSetting` юрданные разбиты на `legal_name`, `legal_registration_number`, `legal_address` (JSON 7 языков), `legal_notice` (JSON 7 языков), а `working_hours` — JSON 7 языков.
   - Следующий шаг: запуск **Этапа 2** в `/data/web/ladyneli-web` (фирменные ассеты бренда + идемпотентные сидеры контента + хук в `deploy/deploy.sh`).
+
+### 2026-12-08 — Этап 2: Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh`
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Скопированы утверждённые фирменные ассеты Брендбука v2.0: `public/favicon.ico`, `public/favicon.svg`, `public/images/brand/{Lady-Neli-Wordmark.{svg,png},Lady-Neli-Logo-Compact.svg,Lady-Neli-Logo-Compact-480.png,Lady-Neli-Logo-Compact-960.png}`.
+  - Отобраны все 9 реальных фотографий из `documentation/bineli-mockup/bineli-mockup/assets/images/` (устаревшие SVG-заглушки исключены) и сконвертированы в оптимизированные WebP + прогрессивные fallback JPG (до 1600 px) в `public/images/content/`.
+  - Подготовлены 10 чистых 7-язычных JSON-датасетов в `database/seeders/data/` (`site_settings`, `cities`, `packages`, `addon_services`, `post_categories`, `posts`, `pages`, `faqs`, `team_members`, `stories`) строго по Брендбуку v2.0: 3 города (Тбилиси от 800 €, Батуми от 900 €, Кутаиси от 850 €), 9 пакетов и 10 допуслуг с точными CRM-кодами `crm_code` (`PKG-*`, `ADDON-*`), 6 категорий и 16 экспертных статей `B01`–`B16` (извлечённых из макета, очищенных от `Bineli`, `LadyNeli` без пробела, комментариев, SEO-блоков и меток согласования, с `target_form` по `content-map.md` и структурированными секциями `#p01`–`#p07`), 6 CMS-страниц (`about`, `guide`, `documents-overview`, `apostille-translation` с разделами `#for-germany` и `#for-israel`, `privacy`, `terms`), 8 FAQ × 7 языков = 56 записей (включая все 6 CRM-кодов `FAQ-*`), 2 участника команды (Илья Билецкий — 10+ лет практики отдельно от юрлица Lady Neli LLC; Евгения — местный координатор в Тбилиси) и 3 честных структурированных кейс-сценария.
+  - Реализованы 100% идемпотентные сидеры (`firstOrCreate` без `truncate` и без перезаписи ручных правок): `SiteSettingsSeeder`, `CityAndPackageSeeder`, `AddonServiceSeeder`, `PostCategorySeeder`, `PostSeeder`, `PageSeeder`, `FaqSeeder`, `TeamMemberSeeder`, `StorySeeder`, мастер-оркестратор `SiteContentSeeder` (с очисткой кэшей каталога/настроек) и трейт `Database\Seeders\Concerns\LoadsSeedData`; `SiteContentSeeder` подключён в `DatabaseSeeder`.
+  - В `deploy/deploy.sh` после `php8.5 artisan migrate --force --no-interaction` добавлен безопасный вызов `php8.5 artisan db:seed --class=SiteContentSeeder --force --no-interaction`.
+  - Написан Pest-тест `tests/Feature/SiteContentSeederTest.php` на идемпотентность (сохранение ручных правок при повторном запуске), полноту каталога/CRM-кодов/16 статей/6 страниц/FAQ, отсутствие подстроки `bineli` и меток согласования во всей БД, а также наличие всех бренд-ассетов и WebP/JPG изображений на диске.
+- **Ключевые файлы и артефакты:**
+  - `public/{favicon.ico,favicon.svg}`, `public/images/brand/*`, `public/images/content/*.{webp,jpg}`
+  - `database/seeders/data/{site_settings,cities,packages,addon_services,post_categories,posts,pages,faqs,team_members,stories}.json`
+  - `database/seeders/Concerns/LoadsSeedData.php`
+  - `database/seeders/{SiteSettingsSeeder,CityAndPackageSeeder,AddonServiceSeeder,PostCategorySeeder,PostSeeder,PageSeeder,FaqSeeder,TeamMemberSeeder,StorySeeder,SiteContentSeeder,DatabaseSeeder}.php`
+  - `deploy/deploy.sh`
+  - `tests/Feature/SiteContentSeederTest.php`
+- **Проверки (тесты, линтеры, сборка):**
+  - `task seed && task seed` — повторный запуск прошёл чисто и идемпотентно (154 ms → 20 ms).
+  - `bash -n deploy/deploy.sh` — синтаксис валиден.
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Pint (`passed`), PHPLint (`132 files OK`), Composer/npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors` в `app/`, `tests/` и дополнительно `database/seeders/`), Blade `view:cache`, Prettier, ESLint, Vite build, Pest (`44 passed`, `6845 assertions`).
+- **Заметки и ограничения для следующей сессии:**
+  - Все 16 статей (`B01`–`B16`) и 6 страниц (`about`, `guide`, `documents-overview`, `apostille-translation`, `privacy`, `terms`) имеют 7-язычные `title`, `body`, `sections_json` и SEO-поля; `apostille-translation` содержит секции `for-germany` и `for-israel`.
+  - Для изображений в сидерах прописаны пути `/images/content/*.webp` (для каждого файла на диске также есть fallback `/images/content/*.jpg`, что удобно для `<picture>` и OG-метатегов на этапах 5–8).
+  - Следующий шаг: запуск **Этапа 3** в `/data/web/ladyneli-web` (админ-панель Filament 5).
 
 ---
 

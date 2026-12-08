@@ -1,0 +1,503 @@
+[
+  {
+    "slug": "about",
+    "template": "about",
+    "is_published": true,
+    "title": {
+      "ru": "О компании Lady Neli LLC",
+      "en": "About Lady Neli LLC",
+      "de": "Über Lady Neli LLC",
+      "tr": "Lady Neli LLC Hakkında",
+      "ka": "Lady Neli LLC-ის შესახებ",
+      "he": "אודות Lady Neli LLC",
+      "ar": "عن شركة Lady Neli LLC"
+    },
+    "subtitle": {
+      "ru": "Официальная регистрация брака с международным признанием и свадебное сопровождение в Грузии — юридическая точность, честность и личная забота.",
+      "en": "Official marriage registration with international recognition and wedding coordination in Georgia — legal precision, honesty, and personal care.",
+      "de": "Offizielle Eheschließung mit internationaler Anerkennung und Hochzeitsbegleitung in Georgien — rechtliche Präzision, Ehrlichkeit und persönliche Betreuung.",
+      "tr": "Gürcistan'da uluslararası geçerli resmi nikah ve düğün koordinasyonu — hukuki hassasiyet, şeffaflık ve kişisel ilgi.",
+      "ka": "ოფიციალური ქორწინების რეგისტრაცია საერთაშორისო აღიარებით და საქორწილო თანხლება საქართველოში — იურიდიული სიზუსტე და გულწრფელობა.",
+      "he": "רישום נישואין רשמי עם הכרה בינלאומית וליווי יום חתונה בגאורגיה — דיוק משפטי, שקיפות וליווי אישי.",
+      "ar": "تسجيل الزواج الرسمي باعتراف دولي وتنسيق يوم الزفاف في جورجيا — دقة قانونية وشفافية واهتمام شخصي."
+    },
+    "body": {
+      "ru": "<p><strong>Lady Neli LLC</strong> — профильная грузинская компания, зарегистрированная в Доме Юстиции Грузии в строгом соответствии с законодательством Грузии. Мы объединяем более чем десятилетний опыт основателя Ильи Билецкого в сфере международных бракосочетаний (Дания и Грузия) и энергию местной команды в Грузии.</p><p>Мы строго разделяем личную многолетнюю практику основателя и возраст самого юридического лица: мы никогда не приписываем грузинской компании годы работы основателя в профессии, сохраняя кристальную правовую честность.</p><p>Мы не обещаем того, что зависит от суверенных органов третьих стран (например, автоматического одобрения визы воссоединения консульством). Вместо этого мы проверяем ситуацию каждого партнёра заранее, письменно фиксируем сроки и стоимость в договоре и обеспечиваем безупречность грузинского свидетельства о браке, апостиля и нотариальных переводов под требования вашей страны.</p>",
+      "en": "<p><strong>Lady Neli LLC</strong> is a dedicated Georgian company registered with the Public Service Hall of Georgia. We unite founder Ilya Biletsky's 10+ years of international marriage practice (Denmark and Georgia) with a responsive local coordination team on the ground in Georgia.</p><p>We keep our trust contour completely transparent: we always describe the founder's decade-plus professional experience separately from the legal age of Lady Neli LLC, with zero exaggeration.</p><p>We never promise outcomes controlled by sovereign foreign authorities (such as guaranteed reunification visas). Instead, we verify both partners' documents upfront, fix package pricing in a written contract with zero hidden fees, and guarantee legally accurate Georgian marriage certificates, apostilles, and notarized translations tailored to your destination country.</p>",
+      "de": "<p><strong>Lady Neli LLC</strong> ist ein offiziell im Public Service Hall Georgiens registriertes Unternehmen. Wir verbinden die über zehnjährige internationale Eheschließungspraxis unseres Gründers Ilya Biletsky (Dänemark und Georgien) mit einem engagierten lokalen Team vor Ort.</p><p>Wir trennen die persönliche Berufserfahrung des Gründers strikt vom Gründungsdatum der georgischen Gesellschaft — für volle rechtliche Transparenz ohne Übertreibungen.</p><p>Wir versprechen niemals Entscheidungen, die allein souveränen Behörden anderer Staaten obliegen (wie automatische Visazusagen). Stattdessen prüfen wir Ihre Unterlagen im Voraus, fixieren alle Preise vertraglich und liefern rechtssichere Urkunden, Apostillen und Übersetzungen für Ihr Zielland.</p>",
+      "tr": "<p><strong>Lady Neli LLC</strong>, Gürcistan Adalet Evi'nde resmi olarak tescilli uzman bir Gürcü şirketidir. Kurucumuz Ilya Biletsky'nin Danimarka ve Gürcistan'daki 10 yılı aşkın uluslararası evlilik deneyimini Gürcistan'daki yerel ekibimizin dinamizmiyle birleştiriyoruz.</p><p>Kurucunun kişisel uzmanlık yılları ile tüzel kişiliğin kuruluş tarihini her zaman şeffaf biçimde ayrı tutuyoruz.</p><p>Üçüncü ülkelerin egemen makamlarına bağlı sonuçlar (örneğin otomatik vize onayı) hakkında asla garanti vermiyoruz. Bunun yerine belgelerinizi önceden doğruluyor, sabit fiyatı sözleşmeye yazıyor ve ülkenizin şartlarına tam uyumlu evlilik belgesi, apostil ve tercümeleri eksiksiz hazırlıyoruz.</p>",
+      "ka": "<p><strong>Lady Neli LLC</strong> საქართველოს იუსტიციის სახლში რეგისტრირებული პროფილური ქართული კომპანიაა. ჩვენ ვაერთიანებთ დამფუძნებელ ილია ბილეცკის 10+ წლიან საერთაშორისო პრაქტიკას (დანია და საქართველო) და ადგილობრივი გუნდის მომსახურებას საქართველოში.</p><p>ჩვენ მკაფიოდ ვმიჯნავთ დამფუძნებლის პირად მრავალწლიან გამოცდილებასა და თავად იურიდიული პირის ასაკს, სრული სამართლებრივი გულწრფელობის დაცვით.</p><p>ჩვენ არ ვპირდებით იმას, რაც სხვა სახელმწიფოთა სუვერენულ ორგანოებზეა დამოკიდებული (მაგალითად, ვიზის ავტომატურ გაცემას). სამაგიეროდ, წინასწარ ვამოწმებთ დოკუმენტებს, ფასს ვაფიქსირებთ ხელშეკრულებაში და უზრუნველვყოფთ მოწმობის, აპოსტილისა და თარგმანების სიზუსტეს.</p>",
+      "he": "<p><strong>Lady Neli LLC</strong> היא חברה גאורגית רשמית הרשומה בבית המשפט הציבורי של גאורגיה. אנו משלבים למעלה מעשר שנות ניסיון בינלאומי של המייסד איליה בילצקי (בדנמרק ובגאורגיה) יחד עם צוות תיאום מקומי ומסור בשטח.</p><p>אנו מפרידים בשקיפות מלאה בין הניסיון המקצועי הרב-שנתי של המייסד לבין גילה המשפטי של החברה הגאורגית — ללא הגזמות וללא הבטחות שווא.</p><p>איננו מבטיחים החלטות שתלויות ברשויות ריבוניות של מדינות זרות (כגון אישור ויזה אוטומטי). אנו בודקים מראש את המסמכים של שני בני הזוג, מעגנים מחיר קבוע בחוזה ודואגים לתעודת נישואין, אפוסטיל ותרגומים נוטריוניים מדויקים.</p>",
+      "ar": "<p><strong>Lady Neli LLC</strong> شركة جورجية متخصصة مسجلة رسمياً في دار العدل في جورجيا. نجمع بين أكثر من عشر سنوات من الخبرة الدولية للمؤسس إيليا بيليتسكي (في الدنمارك وجورجيا) وعمل فريق محلي متفرغ على أرض الواقع.</p><p>نلتزم بالشفافية القانونية الكاملة ونفصل بوضوح بين الخبرة المهنية الطويلة للمؤسس وعمر الكيان القانوني للشركة.</p><p>لا نعد أبداً بقرارات تعود للسلطات السيادية في دول أخرى (مثل ضمان التأشيرة التلقائي). بدلاً من ذلك، نفحص مستندات كلا الشريكين مسبقاً ونثبت السعر في العقد ونضمن دقة شهادة الزواج والأبوستيل والترجمات الموثقة لبلدكم."
+    },
+    "sections_json": {
+      "ru": [
+        { "id": "trust", "heading": "Контур доверия и принцип честности", "items": ["Более 10 лет международной практики основателя Ильи Билецкого (Дания и Грузия) — описывается отдельно от юрлица Lady Neli LLC.", "Официальная регистрация Lady Neli LLC в Доме Юстиции Грузии.", "Личное присутствие местного координатора на каждом этапе в Тбилиси, Батуми и Кутаиси.", "Фиксированные тарифы в договоре без скрытых доплат на месте."] },
+        { "id": "approach", "heading": "Как мы работаем с каждой парой", "items": ["1. Сначала выслушаем и проверим исходные документы обоих партнёров до покупки билетов.", "2. Предложим понятный план, точные сроки и фиксированный расчёт стоимости.", "3. Возьмём на себя организацию регистрации, свидетелей, переводов, апостиля и свадебного дня."] }
+      ],
+      "en": [
+        { "id": "trust", "heading": "Trust Contour & Legal Honesty", "items": ["Founder Ilya Biletsky's 10+ years of international practice (Denmark & Georgia) stated separately from Lady Neli LLC.", "Official Georgian registration of Lady Neli LLC with the Public Service Hall.", "Dedicated local coordinator on-site across Tbilisi, Batumi, and Kutaisi.", "Fixed written contract pricing with zero hidden on-site fees."] },
+        { "id": "approach", "heading": "How We Work with Every Couple", "items": ["1. Review both partners' situations and documents before you buy plane tickets.", "2. Confirm a clear plan, exact turnaround, and fixed cost in writing.", "3. Handle filings, witnesses, translations, apostille, and your celebration day."] }
+      ],
+      "de": [
+        { "id": "trust", "heading": "Vertrauensprinzip & Rechtliche Ehrlichkeit", "items": ["Über 10 Jahre internationale Praxis des Gründers Ilya Biletsky (Dänemark & Georgien) getrennt vom Alter der Lady Neli LLC.", "Offizielle Registrierung der Lady Neli LLC in Georgien.", "Persönliche Koordinatorin vor Ort in Tiflis, Batumi und Kutaissi.", "Vertraglich fixierte Preise ohne versteckte Zuschläge."] },
+        { "id": "approach", "heading": "Unser Ablauf für jedes Paar", "items": ["1. Vorabprüfung aller Unterlagen beider Partner vor der Flugbuchung.", "2. Verbindlicher Zeitplan und transparente Festpreiskalkulation.", "3. Komplette Organisation von Trauung, Zeugen, Übersetzungen, Apostille und Feier."] }
+      ],
+      "tr": [
+        { "id": "trust", "heading": "Güven ve Hukuki Şeffaflık İlkemiz", "items": ["Kurucu Ilya Biletsky'nin Danimarka ve Gürcistan'daki 10+ yıllık deneyimi şirket yaşından ayrı ifade edilir.", "Lady Neli LLC'nin Gürcistan Adalet Evi'nde resmi tescili.", "Tiflis, Batum ve Kutaisi'de birebir yerel koordinasyon.", "Sözleşmede sabit fiyat, yerinde gizli masraf yok."] },
+        { "id": "approach", "heading": "Her Çiftle Çalışma Yöntemimiz", "items": ["1. Uçak bileti almadan önce belgelerin ön kontrolü.", "2. Net takvim ve sabit fiyat teklifi.", "3. Nikah, şahitler, tercüme, apostil ve düğün gününün eksiksiz organizasyonu."] }
+      ],
+      "ka": [
+        { "id": "trust", "heading": "ნდობის კონტური და სამართლებრივი გულწრფელობა", "items": ["დამფუძნებელ ილია ბილეცკის 10+ წლიანი პრაქტიკა (დანია და საქართველო) გამიჯნულია Lady Neli LLC-ის ასაკისგან.", "Lady Neli LLC-ის ოფიციალური რეგისტრაცია საქართველოს იუსტიციის სახლში.", "ადგილობრივი კოორდინატორის პირადი თანხლება თბილისში, ბათუმსა და ქუთაისში.", "ფიქსირებული ტარიფები ხელშეკრულებით, ფარული ხარჯების გარეშე."] },
+        { "id": "approach", "heading": "როგორ ვმუშაობთ თითოეულ წყვილთან", "items": ["1. ბილეთების შეძენამდე ვამოწმებთ ორივე პარტნიორის დოკუმენტებს.", "2. წერილობით ვათანხმებთ გეგმას, ვადებსა და ფიქსირებულ ბიუჯეტს.", "3. ვუზრუნველვყოფთ რეგისტრაციას, მოწმეებს, თარგმანსა და აპოსტილს."] }
+      ],
+      "he": [
+        { "id": "trust", "heading": "מעגל האמון ושקיפות משפטית", "items": ["למעלה מ-10 שנות ניסיון של המייסד איליה בילצקי (דנמרק וגאורגיה) המוצגות בנפרד מגיל החברה Lady Neli LLC.", "רישום רשמי של Lady Neli LLC בבית המשפט הציבורי של גאורגיה.", "ליווי אישי של רכזת מקומית בטביליסי, בטומי וקוטאיסי.", "מחירים קבועים בחוזה ללא הפתעות ותוספות במקום."] },
+        { "id": "approach", "heading": "איך אנחנו עובדים עם כל זוג", "items": ["1. בדיקת מסמכי שני בני הזוג לפני רכישת כרטיסי טיסה.", "2. תוכנית ברורה, לוח זמנים מדויק והצעת מחיר קבועה בכתב.", "3. ניהול מלא של הרישום, העדים, התרגומים, האפוסטיל ויום האירוע."] }
+      ],
+      "ar": [
+        { "id": "trust", "heading": "مبدأ الثقة والشفافية القانونية", "items": ["خبرة المؤسس إيليا بيليتسكي لأكثر من 10 سنوات (الدنمارك وجورجيا) تُعرض منفصلة عن عمر شركة Lady Neli LLC.", "تسجيل رسمي لشركة Lady Neli LLC في دار العدل الجورجية.", "منسق محلي حاضر شخصياً في تبليسي وباتومي وكوتايسي.", "أسعار ثابتة بالعقد دون أي رسوم خفية في الموقع."] },
+        { "id": "approach", "heading": "كيف نعمل مع كل زوجين", "items": ["1. فحص مستندات كلا الشريكين قبل حجز تذاكر الطيران.", "2. تأكيد خطة واضحة ومواعيد دقيقة وسعر ثابت كتابياً.", "3. تولي التسجيل والشهود والترجمة والأبوستيل وتنسيق يوم الزفاف."] }
+      ]
+    },
+    "seo_title": {
+      "ru": "О компании Lady Neli LLC — официальная регистрация брака в Грузии",
+      "en": "About Lady Neli LLC — Official Marriage Registration in Georgia",
+      "de": "Über Lady Neli LLC — Offizielle Eheschließung in Georgien",
+      "tr": "Lady Neli LLC Hakkında — Gürcistan'da Resmi Nikah",
+      "ka": "Lady Neli LLC-ის შესახებ — ოფიციალური ქორწინება საქართველოში",
+      "he": "אודות Lady Neli LLC — רישום נישואין רשמי בגאורגיה",
+      "ar": "عن شركة Lady Neli LLC — تسجيل الزواج الرسمي في جورجيا"
+    },
+    "seo_description": {
+      "ru": "Узнайте о команде Lady Neli LLC: 10+ лет международной практики основателя Ильи Билецкого, местная команда в Тбилиси, прозрачные договоры и правовая честность.",
+      "en": "Meet Lady Neli LLC: founder Ilya Biletsky's 10+ years of international practice, our local team in Tbilisi, fixed contracts, and full legal honesty.",
+      "de": "Lernen Sie Lady Neli LLC kennen: über 10 Jahre Praxis des Gründers Ilya Biletsky, lokales Team in Tiflis, Festpreisverträge und rechtliche Ehrlichkeit.",
+      "tr": "Lady Neli LLC'yi tanıyın: kurucu Ilya Biletsky'nin 10+ yıllık uluslararası deneyimi, Tiflis yerel ekibi ve şeffaf sabit sözleşmeler.",
+      "ka": "გაიცანით Lady Neli LLC: დამფუძნებელ ილია ბილეცკის 10+ წლიანი პრაქტიკა, ადგილობრივი გუნდი თბილისში და გამჭვირვალე ხელშეკრულებები.",
+      "he": "הכירו את Lady Neli LLC: מעל 10 שנות ניסיון של המייסד איליה בילצקי, צוות מקומי בטביליסי, חוזים קבועים ושקיפות משפטית.",
+      "ar": "تعرف على Lady Neli LLC: خبرة المؤسس إيليا بيليتسكي لأكثر من 10 سنوات، فريقنا المحلي في تبليسي، عقود ثابتة وشفافية قانونية كاملة."
+    }
+  },
+  {
+    "slug": "guide",
+    "template": "guide",
+    "is_published": true,
+    "title": {
+      "ru": "Общая памятка: документы, этапы и расходы",
+      "en": "General Guide: Documents, Steps & Budget",
+      "de": "Allgemeiner Leitfaden: Dokumente, Schritte & Kosten",
+      "tr": "Genel Rehber: Belgeler, Adımlar ve Bütçe",
+      "ka": "ზოგადი გზამკვლევი: დოკუმენტები, ეტაპები და ხარჯები",
+      "he": "מדריך כללי: מסמכים, שלבים ותקציב",
+      "ar": "الدليل العام: المستندات، المراحل والتكاليف"
+    },
+    "subtitle": {
+      "ru": "Понятная структура подготовки к официальному бракосочетанию в Грузии: 7 шагов, 4 категории расходов и чек-лист для сравнения предложений.",
+      "en": "Clear preparation guide for official marriage registration in Georgia: 7 steps, 4 budget categories, and an objective comparison checklist.",
+      "de": "Klare Struktur zur Vorbereitung Ihrer Eheschließung in Georgien: 7 Schritte, 4 Kostenkategorien und eine Checkliste zum Angebotsvergleich.",
+      "tr": "Gürcistan'da resmi nikah için net hazırlık rehberi: 7 adım, 4 bütçe kategorisi ve teklif karşılaştırma kontrol listesi.",
+      "ka": "მკაფიო გზამკვლევი საქართველოში ქორწინების მოსამზადებლად: 7 ნაბიჯი, ხარჯების 4 კატეგორია და შედარების ჩეკ-ლისტი.",
+      "he": "מבנה ברור להכנה לנישואין רשמיים בגאורגיה: 7 שלבים, 4 קטגוריות תקציב ורשימת בדיקה להשוואת הצעות.",
+      "ar": "دليل واضح للتحضير للزواج الرسمي في جورجيا: 7 خطوات، 4 فئات للميزانية وقائمة مقارنة شفافة للعروض."
+    },
+    "body": {
+      "ru": "<p>Эта памятка помогает парам спокойно подготовиться к консультации до покупки авиабилетов. Она не заменяет индивидуальную проверку документов, но показывает все ключевые этапы пути и помогает сравнивать предложения по одинаковому составу услуг.</p><p>Начинайте с фактов по каждому партнёру: гражданство по паспорту, страна текущего проживания, наличие предыдущих браков, имеющиеся оригиналы и возможные расхождения в написании имени или фамилии. Если по какому-то пункту нет уверенности — отметьте это открыто, не заменяя пробел предположением.</p>",
+      "en": "<p>This guide helps couples prepare calmly for a consultation before buying plane tickets. It does not replace an individualized document check, yet it outlines all seven steps of the journey and helps compare offers on an apples-to-apples basis.</p><p>Start with clear facts for each partner: passport citizenship, current country of residence, prior marriages, which original documents you hold, and any spelling differences across documents. Whenever something is uncertain, flag it openly rather than guessing.</p>",
+      "de": "<p>Dieser Leitfaden hilft Paaren, sich vor der Flugbuchung strukturiert auf das Beratungsgespräch vorzubereiten. Er ersetzt keine individuelle Dokumentenprüfung, zeigt aber alle sieben Schritte sowie alle Kostenkategorien für einen fairen Angebotsvergleich.</p><p>Sammeln Sie für beide Partner: Staatsangehörigkeit, Wohnsitzland, etwaige Vorehen, vorhandene Originale und mögliche Schreibweisenabweichungen bei Namen.</p>",
+      "tr": "<p>Bu rehber, uçak bileti almadan önce danışmanlık görüşmesine sistemli biçimde hazırlanmanıza yardımcı olur. Kişisel belge kontrolünün yerini almaz ancak 7 aşamayı ve adil teklif karşılaştırması için 4 bütçe kategorisini gösterir.</p><p>Her iki eş için pasaport vatandaşlığı, ikamet ülkesi, önceki evlilikler, eldeki asıl belgeler ve isim yazımı farklarını not alarak başlayın.</p>",
+      "ka": "<p>ეს გზამკვლევი წყვილებს ეხმარება ბილეთების შეძენამდე მშვიდად მოემზადონ კონსულტაციისთვის. ის არ ცვლის ინდივიდუალურ შემოწმებას, მაგრამ აჩვენებს 7 ძირითად ეტაპსა და ხარჯების 4 კატეგორიას.</p><p>დაიწყეთ თითოეული პარტნიორის მონაცემებით: მოქალაქეობა, საცხოვრებელი ქვეყანა, წინა ქორწინებები, არსებული ორიგინალები და სახელების მართლწერის სხვაობები.</p>",
+      "he": "<p>מדריך זה עוזר לזוגות להתכונן בצורה מסודרת לייעוץ עוד לפני הזמנת הטיסות. הוא אינו מחליף בדיקת מסמכים אישית, אך מציג את 7 השלבים ו-4 קטגוריות ההוצאות להשוואה הוגנת בין הצעות.</p><p>התחילו בעובדות לכל בן זוג: אזרחות לפי הדרכון, מדינת מגורים, נישואין קודמים, אילו מסמכי מקור קיימים והאם יש הבדלי איות בשמות.</p>",
+      "ar": "<p>يساعد هذا الدليل الأزواج على الاستعداد المنظم للاستشارة قبل حجز التذاكر. وهو لا يغني عن الفحص الشخصي للمستندات، لكنه يوضح الخطوات السبع وفئات الميزانية الأربع لمقارنة العروض بعدالة.</p><p>ابدؤوا بحقائق واضحة لكل شريك: الجنسية في الجواز، بلد الإقامة الحالي، الزيجات السابقة، الأصول المتوفرة وأي فروق في تهجئة الأسماء.</p>"
+    },
+    "sections_json": {
+      "ru": [
+        { "id": "steps", "heading": "7 шагов от первого запроса до готового свидетельства", "items": ["01. Получаете индивидуальный список документов и план действий.", "02. Согласуем имеющиеся оригиналы и определяем, что нужно уточнить.", "03. Выбираем город (Тбилиси от 800 €, Кутаиси от 850 €, Батуми от 900 €), пакет и фиксируем бюджет в договоре.", "04. Планируем даты поездки, перелёты и расписание на месте.", "05. Проходите официальную регистрацию брака в Грузии с сопровождением координатора и 2 свидетелями.", "06. Оформляем апостиль или консульскую легализацию и нотариальные переводы под вашу страну.", "07. Передаём готовый комплект лично до вылета или отправляем международным курьером."] },
+        { "id": "budget", "heading": "4 категории расходов для честного расчёта", "items": ["Включено в фиксированный пакет: работы, госпошлины, переводы и услуги, прямо прописанные в договоре.", "Внешние обязательные расходы: авиабилеты, проживание и сборы принимающей страны после возвращения.", "Зависит от ситуации пары: перевод и заверение документов о разводе, срочный апостиль (150 €), второй экземпляр (120 €), консульская легализация (250 €).", "По желанию: церемония, флористика, стилист, дополнительный час фото, дрон, трансферы и праздничный ужин."] },
+        { "id": "checklist", "heading": "Чек-лист сравнения предложений", "items": ["Включены ли 2 официальных свидетеля и личный координатор?", "Включены ли нотариальные переводы паспортов и свидетельства о браке?", "Указан ли точный срок готовности апостиля и начало его отсчёта?", "Зафиксирована ли итоговая стоимость в договоре без доплат на месте?", "Объяснена ли честно граница ответственности по визам и решениям третьих стран?"] }
+      ],
+      "en": [
+        { "id": "steps", "heading": "7 Steps from Inquiry to Legalized Certificate", "items": ["01. Receive your personalized document checklist and action plan.", "02. Confirm existing originals and identify any missing or non-standard records.", "03. Choose your city (Tbilisi from 800 €, Kutaisi from 850 €, Batumi from 900 €), package, and sign a fixed-price contract.", "04. Align travel dates, flights, and on-the-ground schedule.", "05. Complete official marriage registration in Georgia with our coordinator and 2 official witnesses.", "06. Finalize apostille or consular legalization and notarized translations for your destination country.", "07. Collect your complete package before flying home or receive it via tracked international courier."] },
+        { "id": "budget", "heading": "4 Budget Categories for Honest Planning", "items": ["Included in your fixed package: services, state fees, translations, and coordination written into your contract.", "External travel & destination costs: flights, hotel, and fees charged by authorities in your home country.", "Case-dependent items: divorce record translations, urgent 1-day apostille (150 €), second apostilled copy (120 €), consular legalization (250 €).", "Optional enhancements: ceremony styling, live floral arch, hair/makeup, extra photography, 4K drone, transfers, dinner."] },
+        { "id": "checklist", "heading": "Offer Comparison Checklist", "items": ["Are 2 official witnesses and a personal on-site coordinator included?", "Are notarized translations of passports and the marriage certificate included?", "Is the exact apostille turnaround time clearly stated?", "Is the total price locked in a written contract with zero hidden fees?", "Are legal boundaries regarding foreign visas explained honestly?"] }
+      ],
+      "de": [
+        { "id": "steps", "heading": "7 Schritte von der Anfrage bis zur Urkunde", "items": ["01. Persönliche Dokumentenliste und Ablaufplan erhalten.", "02. Vorhandene Originale abgleichen und offene Punkte klären.", "03. Stadt (Tiflis ab 800 €, Kutaissi ab 850 €, Batumi ab 900 €) und Paket vertraglich fixieren.", "04. Reisedaten, Flüge und Terminplan abstimmen.", "05. Offizielle Trauung in Georgien mit Koordinatorin und 2 Trauzeugen.", "06. Apostille bzw. konsularische Legalisation und notarielle Übersetzungen erstellen.", "07. Persönliche Übergabe vor Rückflug oder Versand per Kurier."] },
+        { "id": "budget", "heading": "4 Kostenkategorien für volle Transparenz", "items": ["Im Festpreis-Paket enthalten: vertraglich definierte Gebühren, Übersetzungen und Begleitung.", "Externe Kosten: Flüge, Hotel und Behördengebühren im Zielland.", "Situationsabhängig: Scheidungsübersetzungen, Eil-Apostille (150 €), Zweitexemplar (120 €), konsularische Legalisation (250 €).", "Optional: Zeremonie, Blumenbogen, Styling, zusätzliche Fotostunde, Drohne, Transfers."] },
+        { "id": "checklist", "heading": "Checkliste zum Angebotsvergleich", "items": ["Sind 2 offizielle Trauzeugen und persönliche Begleitung enthalten?", "Sind notarielle Pass- und Urkundenübersetzungen inklusive?", "Ist die genaue Bearbeitungszeit der Apostille schriftlich genannt?", "Ist der Gesamtpreis ohne versteckte Nachzahlungen fixiert?", "Werden rechtliche Grenzen bei Visa offen kommuniziert?"] }
+      ],
+      "tr": [
+        { "id": "steps", "heading": "İlk Başvurudan Onaylı Belgeye 7 Adım", "items": ["01. Kişiselleştirilmiş belge listesi ve yol haritası alın.", "02. Mevcut asıl belgeleri ve eksikleri netleştirin.", "03. Şehir (Tiflis 800 €, Kutaisi 850 €, Batum 900 €) ve paketi sözleşmede sabitleyin.", "04. Uçuş ve seyahat programını planlayın.", "05. Yerel koordinatör ve 2 resmi şahitle resmi nikahınızı gerçekleştirin.", "06. Ülkenize uygun apostil veya konsolosluk tasdiki ve tercümeleri tamamlayın.", "07. Belgelerinizi dönüş öncesi elden veya uluslararası kurye ile teslim alın."] },
+        { "id": "budget", "heading": "Şeffaf Bütçe İçin 4 Harcama Kategorisi", "items": ["Sabit pakete dahil olanlar: sözleşmede yazılı hizmetler, harçlar ve tercümeler.", "Dış zorunlu giderler: uçuş, konaklama ve dönüş sonrası ülke içi harçlar.", "Duruma bağlı kalemler: boşanma belgesi tercümesi, acil apostil (150 €), ikinci nüsha (120 €), konsolosluk tasdiki (250 €).", "İsteğe bağlı ekler: tören dekoru, saç-makyaj, ek fotoğraf saati, drone, transferler."] },
+        { "id": "checklist", "heading": "Teklif Karşılaştırma Kontrol Listesi", "items": ["2 resmi şahit ve birebir koordinatör dahil mi?", "Pasaport ve evlilik belgesi noter tercümeleri dahil mi?", "Apostil hazırlık süresi net belirtilmiş mi?", "Toplam ücret sözleşmede gizli masrafsız sabitlenmiş mi?", "Vize ve üçüncü ülke kararlarının sınırları dürüstçe açıklanmış mı?"] }
+      ],
+      "ka": [
+        { "id": "steps", "heading": "7 ნაბიჯი მიმართვიდან აპოსტილირებულ მოწმობამდე", "items": ["01. მიიღებთ ინდივიდუალურ დოკუმენტების სიასა და გეგმას.", "02. შევამოწმებთ არსებულ ორიგინალებს.", "03. შეარჩევთ ქალაქს (თბილისი 800 €-დან, ქუთაისი 850 €-დან, ბათუმი 900 €-დან) და პაკეტს.", "04. დავგეგმავთ მგზავრობის თარიღებს.", "05. გაივლით ოფიციალურ რეგისტრაციას კოორდინატორთან და 2 მოწმესთან ერთად.", "06. გავაფორმებთ აპოსტილს და ნოტარიულ თარგმანს.", "07. მიიღებთ მზა პაკეტს პირადად ან საერთაშორისო კურიერით."] },
+        { "id": "budget", "heading": "ხარჯების 4 კატეგორია", "items": ["პაკეტში შედის: ხელშეკრულებით გათვალისწინებული ყველა მომსახურება და ბაჟი.", "გარე ხარჯები: ავიაბილეთები, სასტუმრო და მიმღები ქვეყნის გადასახადები.", "სიტუაციური ხარჯები: განქორწინების თარგმანი, სასწრაფო აპოსტილი (150 €), მეორე ეგზემპლარი (120 €), საკონსულო ლეგალიზაცია (250 €).", "სურვილისამებრ: ცერემონია, ფლორისტიკა, სტილისტი, დრონი, ტრანსფერები."] },
+        { "id": "checklist", "heading": "შეთავაზებების შედარების ჩეკ-ლისტი", "items": ["შედის თუ არა 2 ოფიციალური მოწმე და კოორდინატორი?", "შედის თუ არა პასპორტების და მოწმობის ნოტარიული თარგმანი?", "მითითებულია თუ არა აპოსტილის ზუსტი ვადა?", "დაფიქსირებულია თუ არა საბოლოო ფასი ხელშეკრულებაში?"] }
+      ],
+      "he": [
+        { "id": "steps", "heading": "7 שלבים מפנייה ראשונה ועד תעודה עם אפוסטיל", "items": ["01. קבלת רשימת מסמכים אישית ותוכנית פעולה.", "02. אימות מסמכי מקור ובדיקת פערים לפני טיסה.", "03. בחירת עיר (טביליסי מ-800 €, קוטאיסי מ-850 €, בטומי מ-900 €) וחתימה על מחיר קבוע.", "04. תיאום תאריכי טיסות ולוח זמנים בגאורגיה.", "05. רישום נישואין רשמי בליווי רכזת ו-2 עדים רשמיים.", "06. הנפקת אפוסטיל או לגליזציה קונסולרית ותרגומים נוטריוניים.", "07. קבלת התיק המוכן לפני החזרה או במשלוח שליחים בינלאומי."] },
+        { "id": "budget", "heading": "4 קטגוריות תקציב לתכנון הוגן", "items": ["כלול בחבילה הקבועה: שירותים, אגרות ותרגומים המפורטים בחוזה.", "הוצאות חיצוניות: טיסות, מלון ואגרות במדינת היעד.", "תלוי במצב הזוג: תרגום גירושין, אפוסטיל מהיר (150 €), עותק שני (120 €), לגליזציה קונסולרית (250 €).", "תוספות לפי בחירה: עיצוב טקס, איפור ושיער, שעת צילום נוספת, רחפן והסעות."] },
+        { "id": "checklist", "heading": "רשימת בדיקה להשוואת הצעות", "items": ["האם 2 עדים רשמיים ורכזת מקומית כלולים במחיר?", "האם תרגום נוטריוני של דרכונים ותעודת הנישואין כלול?", "האם זמן הכנת האפוסטיל מוגדר בבירור?", "האם המחיר הסופי קבוע בחוזה ללא תוספות נסתרות?"] }
+      ],
+      "ar": [
+        { "id": "steps", "heading": "7 خطوات من الاستفسار الأول حتى الشهادة المصدّقة", "items": ["01. استلام قائمة المستندات الشخصية وخطة العمل.", "02. التحقق من الأصول المتوفرة وتحديد أي نواقص مسبقاً.", "03. اختيار المدينة (تبليسي من 800 €، كوتايسي من 850 €، باتومي من 900 €) وتثبيت السعر في العقد.", "04. تنسيق مواعيد الرحلات وبرنامج الإقامة.", "05. إتمام تسجيل الزواج الرسمي بمرافقة المنسق وشاهدين رسميين.", "06. إنجاز الأبوستيل أو التصديق القنصلي والترجمات الموثقة.", "07. استلام الملف الكامل قبل المغادرة أو عبر البريد السريع الدولي."] },
+        { "id": "budget", "heading": "4 فئات للميزانية لتخطيط شفاف", "items": ["مشمول في الباقة الثابتة: الخدمات والرسوم والترجمات المنصوص عليها في العقد.", "التكاليف الخارجية: الطيران والفندق ورسوم الجهات في بلد الإقامة.", "حسب وضع الزوجين: ترجمة وثائق الطلاق، أبوستيل مستعجل (150 €)، نسخة ثانية (120 €)، تصديق قنصلي (250 €).", "إضافات اختيارية: قوس زهور، تجميل العروس، ساعة تصوير إضافية، درون، تنقلات."] },
+        { "id": "checklist", "heading": "قائمة مقارنة العروض", "items": ["هل يشمل السعر شاهدين رسميين ومنسقاً محلياً؟", "هل تشمل الباقة الترجمة الموثقة للجوازات وشهادة الزواج؟", "هل مدة إصدار الأبوستيل محددة بوضوح؟", "هل السعر الإجمالي ثابت بالعقد دون رسوم خفية؟"] }
+      ]
+    },
+    "seo_title": {
+      "ru": "Памятка перед регистрацией брака в Грузии: 7 шагов и бюджет | Lady Neli",
+      "en": "Georgia Marriage Guide: Documents, 7 Steps & Budget | Lady Neli",
+      "de": "Leitfaden Heiraten in Georgien: Dokumente, 7 Schritte & Budget | Lady Neli",
+      "tr": "Gürcistan'da Evlilik Rehberi: Belgeler, 7 Adım ve Bütçe | Lady Neli",
+      "ka": "გზამკვლევი ქორწინებისთვის საქართველოში: 7 ნაბიჯი და ბიუჯეტი | Lady Neli",
+      "he": "מדריך נישואין בגאורגיה: מסמכים, 7 שלבים ותקציב | Lady Neli",
+      "ar": "دليل الزواج في جورجيا: المستندات، 7 خطوات والميزانية | Lady Neli"
+    },
+    "seo_description": {
+      "ru": "Подробная памятка от Lady Neli LLC: какие сведения подготовить, 7 шагов регистрации брака в Грузии, 4 категории расходов и чек-лист сравнения предложений.",
+      "en": "Complete preparation guide by Lady Neli LLC: what facts to gather, 7 marriage steps in Georgia, 4 budget categories, and an offer comparison checklist.",
+      "de": "Übersichtlicher Leitfaden von Lady Neli LLC: 7 Schritte zur Eheschließung in Georgien, 4 Kostenkategorien und Checkliste zum Angebotsvergleich.",
+      "tr": "Lady Neli LLC hazırlık rehberi: 7 adımda Gürcistan'da resmi nikah, 4 bütçe kategorisi ve şeffaf karşılaştırma listesi.",
+      "ka": "Lady Neli LLC-ის გზამკვლევი: 7 ნაბიჯი საქართველოში ქორწინებისთვის, ხარჯების 4 კატეგორია და შედარების ჩეკ-ლისტი.",
+      "he": "המדריך המלא של Lady Neli LLC: 7 שלבים לנישואין בגאורגיה, 4 קטגוריות תקציב ורשימת בדיקה להשוואת הצעות.",
+      "ar": "الدليل الشامل من Lady Neli LLC: 7 خطوات لتسجيل الزواج في جورجيا، 4 فئات للميزانية وقائمة مقارنة شفافة."
+    }
+  },
+  {
+    "slug": "documents-overview",
+    "template": "documents",
+    "is_published": true,
+    "title": {
+      "ru": "Документы для регистрации брака в Грузии",
+      "en": "Documents Required for Marriage Registration in Georgia",
+      "de": "Dokumente für die Eheschließung in Georgien",
+      "tr": "Gürcistan'da Resmi Nikah İçin Gerekli Belgeler",
+      "ka": "დოკუმენტები საქართველოში ქორწინების რეგისტრაციისთვის",
+      "he": "מסמכים נדרשים לרישום נישואין בגאורגיה",
+      "ar": "المستندات المطلوبة لتسجيل الزواج في جورجيا"
+    },
+    "subtitle": {
+      "ru": "Начните с заграничных паспортов обоих партнёров и обстоятельств, которые влияют на индивидуальный перечень. Персональную проверку лучше пройти до покупки билетов.",
+      "en": "Start with both partners' passports and the personal circumstances that shape your exact checklist. Complete an individual document check before booking flights.",
+      "de": "Beginnen Sie mit den Reisepässen beider Partner und den individuellen Umständen. Eine Vorabprüfung vor der Flugbuchung vermeidet Verzögerungen.",
+      "tr": "Her iki eşin pasaportu ve kişisel durumuyla başlayın. Uçuş rezervasyonu öncesinde bireysel belge kontrolü yaptırın.",
+      "ka": "დაიწყეთ ორივე პარტნიორის პასპორტებითა და ინდივიდუალური გარემოებებით. ბილეთების შეძენამდე გაიარეთ წინასწარი შემოწმება.",
+      "he": "התחילו בדרכוני שני בני הזוג ובנסיבות האישיות שמשפיעות על הרשימה. מומלץ לבצע בדיקה אישית לפני הזמנת הטיסות.",
+      "ar": "ابدؤوا بجوازي سفر الشريكين والظروف الشخصية التي تحدد القائمة الدقيقة. يُنصح بالفحص المسبق قبل حجز التذاكر."
+    },
+    "body": {
+      "ru": "<p>Хотя официальная процедура в Доме Юстиции Грузии значительно проще, чем во многих странах Европы, универсального списка на все случаи не существует. Требования зависят от гражданства каждого партнёра, страны выдачи документов, наличия предыдущих браков и страны, где свидетельство о браке будет использоваться после церемонии.</p><p>В базовом случае (первый брак, действующие заграничные паспорта без расхождений в написании) достаточно паспортов обоих партнёров — их нотариальный перевод на грузинский язык мы выполняем на месте в Грузии и включаем во все пакеты Lady Neli.</p>",
+      "en": "<p>Although marriage registration at Georgia's Public Service Hall is far more streamlined than in many European countries, no single checklist fits every couple. Requirements depend on each partner's citizenship, prior marriages, document origin, and the country where the certificate will be submitted afterward.</p><p>In straightforward first-marriage cases with valid passports and consistent spellings, both partners' valid passports are the core requirement — and notarized Georgian translations are included in every Lady Neli package.</p>",
+      "de": "<p>Obwohl die Eheschließung im georgischen Public Service Hall deutlich unkomplizierter ist als in vielen EU-Ländern, gibt es keine Einheitsliste für jedes Paar. Entscheidend sind Staatsangehörigkeit, Vorehen, Herkunftsland der Urkunden und das Zielland der Anerkennung.</p><p>Bei Erst-Ehen ohne Abweichungen genügen in der Regel gültige Reisepässe — deren notarielle georgische Übersetzung ist in jedem Lady Neli Paket enthalten.</p>",
+      "tr": "<p>Gürcistan Adalet Evi'ndeki nikah süreci birçok Avrupa ülkesine göre çok daha sade olsa da her çift için tek bir liste geçerli değildir. Gereksinimler vatandaşlık, önceki evlilikler ve belgenin kullanılacağı ülkeye göre değişir.</p><p>İlk evliliklerde ve tutarlı pasaport bilgilerinde temel gereksinim geçerli pasaportlardır; Gürcüce noter tercümeleri tüm Lady Neli paketlerine dahildir.</p>",
+      "ka": "<p>მიუხედავად იმისა, რომ საქართველოს იუსტიციის სახლში რეგისტრაცია გაცილებით მარტივია, უნივერსალური სია ყველა წყვილისთვის არ არსებობს. მოთხოვნები დამოკიდებულია მოქალაქეობაზე, წინა ქორწინებებზე და შემდგომი წარდგენის ქვეყანაზე.</p><p>პირველი ქორწინების შემთხვევაში ძირითადი დოკუმენტი მოქმედი პასპორტებია, რომელთა ნოტარიული თარგმანი უკვე შედის Lady Neli-ს ყველა პაკეტში.</p>",
+      "he": "<p>למרות שההליך בגאורגיה פשוט בהרבה מאשר במדינות רבות אחרות, אין רשימה אחידה המתאימה לכל זוג. הדרישות תלויות באזרחות, בנישואין קודמים ובמדינה שבה תוצג התעודה לאחר הטקס.</p><p>במקרים של נישואין ראשונים עם דרכונים תקינים, הדרכונים הם הבסיס — ותרגומם הנוטריוני לגאורגית כלול בכל חבילות Lady Neli.</p>",
+      "ar": "<p>رغم أن إجراءات دار العدل في جورجيا أبسط بكثير من دول عديدة، لا توجد قائمة واحدة تنطبق على جميع الأزواج. تختلف المتطلبات باختلاف الجنسية والزيجات السابقة والبلد الذي ستُستخدم فيه الشهادة.</p><p>في حالات الزواج الأول بجوازات سفر سارية، تكفي جوازات السفر أساساً، وتشمل جميع باقات Lady Neli ترجمتها الموثقة إلى الجورجية.</p>"
+    },
+    "sections_json": {
+      "ru": [
+        { "id": "passports", "heading": "1. Заграничные паспорта обоих партнёров", "items": ["Действующие паспорта со сроком действия, достаточным для въезда и пребывания в Грузии.", "Проверка совпадения латинской транслитерации имён и фамилий во всех документах.", "Законный въезд и пребывание на территории Грузии."] },
+        { "id": "previous-marriage", "heading": "2. Документы о прекращении предыдущего брака (если применимо)", "items": ["Оригинал свидетельства о разводе, решения суда (с отметкой о вступлении в законную силу) или свидетельства о смерти предыдущего супруга.", "Апостиль или консульская легализация на документе о разводе — проверяется индивидуально по стране выдачи.", "Документ о смене фамилии или имени, если данные отличаются от паспорта."] },
+        { "id": "translations", "heading": "3. Перевод и нотариальное заверение", "items": ["Все иностранные документы подаются в Дом Юстиции с нотариальным переводом на грузинский язык.", "Переводы на грузинский язык лучше оформлять в Грузии через проверенного нотариуса — это исключает отказ из-за несоответствия формы.", "До оплаты переводов за рубежом обязательно согласуйте перечень с нашим специалистом."] }
+      ],
+      "en": [
+        { "id": "passports", "heading": "1. Valid Passports of Both Partners", "items": ["Valid international passports covering your entry and stay in Georgia.", "Check Latin spelling consistency across passports and civil records.", "Lawful entry and stay in Georgia."] },
+        { "id": "previous-marriage", "heading": "2. Proof of Termination of Any Prior Marriage", "items": ["Original divorce certificate, final court decree, or former spouse's death certificate.", "Apostille or legalization on the divorce record — verified individually by issuing country.", "Name change certificate if your surname differs from your passport."] },
+        { "id": "translations", "heading": "3. Translations & Notarization", "items": ["Foreign documents must be submitted with notarized Georgian translations.", "Georgian translations are best completed locally in Georgia to guarantee acceptance by the Public Service Hall.", "Consult our specialist before paying for translations abroad."] }
+      ],
+      "de": [
+        { "id": "passports", "heading": "1. Gültige Reisepässe beider Partner", "items": ["Gültige Reisepässe für Einreise und Aufenthalt in Georgien.", "Abgleich der Schreibweisen in allen Dokumenten.", "Rechtmäßiger Aufenthalt in Georgien."] },
+        { "id": "previous-marriage", "heading": "2. Nachweis über die Beendigung von Vorehen", "items": ["Scheidungsurkunde, rechtskräftiges Gerichtsurteil oder Sterbeurkunde im Original.", "Apostille/Legalisation wird je nach Ausstellungsland vorab geprüft.", "Nachweis bei Namensänderungen."] },
+        { "id": "translations", "heading": "3. Übersetzung & Beglaubigung", "items": ["Einreichung beim Public Service Hall erfolgt mit notarieller georgischer Übersetzung.", "Übersetzungen ins Georgische werden zuverlässig direkt in Georgien erstellt.", "Bitte prüfen Sie den Umfang vorab mit unserem Team."] }
+      ],
+      "tr": [
+        { "id": "passports", "heading": "1. Her İki Eşin Geçerli Pasaportları", "items": ["Gürcistan'a giriş ve kalış için geçerli pasaportlar.", "Tüm belgelerde isim ve soyisim yazım tutarlılığının kontrolü.", "Gürcistan'da yasal ikamet/giriş."] },
+        { "id": "previous-marriage", "heading": "2. Önceki Evliliğin Sona Erdiğine Dair Belgeler", "items": ["Boşanma belgesi, kesinleşmiş mahkeme kararı veya vefat belgesi aslı.", "Belgenin verildiği ülkeye göre apostil/tasdik kontrolü.", "Soyadı değişikliği varsa ilgili resmi kayıt."] },
+        { "id": "translations", "heading": "3. Tercüme ve Noter Onayı", "items": ["Yabancı belgeler Gürcüce noter onaylı tercüme ile sunulur.", "Tercümelerin Gürcistan'da yapılması kabul riskini ortadan kaldırır.", "Yurt dışında tercüme yaptırmadan önce uzmanımıza danışın."] }
+      ],
+      "ka": [
+        { "id": "passports", "heading": "1. ორივე პარტნიორის მოქმედი პასპორტები", "items": ["მოქმედი საზღვარგარეთის პასპორტები.", "სახელებისა და გვარების მართლწერის სიზუსტის შემოწმება.", "საქართველოში კანონიერი ყოფნა."] },
+        { "id": "previous-marriage", "heading": "2. წინა ქორწინების შეწყვეტის დოკუმენტები", "items": ["განქორწინების მოწმობა, სასამართლოს კანონიერ ძალაში შესული გადაწყვეტილება ან გარდაცვალების მოწმობა.", "აპოსტილის საჭიროება მოწმდება გამცემი ქვეყნის მიხედვით.", "გვარის შეცვლის დამადასტურებელი დოკუმენტი."] },
+        { "id": "translations", "heading": "3. თარგმანი და ნოტარიული დამოწმება", "items": ["უცხოური დოკუმენტები წარედგინება ქართული ნოტარიული თარგმანით.", "თარგმანების შესრულება საქართველოში გამორიცხავს ფორმალურ უარს."] }
+      ],
+      "he": [
+        { "id": "passports", "heading": "1. דרכונים בתוקף של שני בני הזוג", "items": ["דרכונים בתוקף לכניסה ולשהייה בגאורגיה.", "בדיקת התאמה באיות השמות בין כל המסמכים.", "שהייה חוקית בגאורגיה."] },
+        { "id": "previous-marriage", "heading": "2. מסמכי סיום נישואין קודמים (במידת הצורך)", "items": ["תעודת גירושין מקורית, פסק דין חלוט או תעודת פטירה.", "בדיקת צורך באפוסטיל לפי מדינת ההנפקה.", "מסמך שינוי שם אם קיים שוני מהדרכון."] },
+        { "id": "translations", "heading": "3. תרגום ואישור נוטריוני", "items": ["מסמכים זרים מוגשים עם תרגום נוטריוני לגאורגית.", "את התרגומים לגאורגית מומלץ לבצע בגאורגיה כדי למנוע עיכובים."] }
+      ],
+      "ar": [
+        { "id": "passports", "heading": "1. جوازا سفر ساريان لكلا الشريكين", "items": ["جوازا سفر ساريان للدخول والإقامة في جورجيا.", "التحقق من تطابق تهجئة الأسماء في جميع المستندات.", "دخول وإقامة قانونية في جورجيا."] },
+        { "id": "previous-marriage", "heading": "2. مستندات إنهاء أي زواج سابق (إن وجد)", "items": ["أصل شهادة الطلاق أو حكم المحكمة النهائي أو شهادة الوفاة.", "التحقق من متطلب الأبوستيل أو التصديق حسب بلد الإصدار.", "وثيقة تغيير الاسم في حال وجود اختلاف."] },
+        { "id": "translations", "heading": "3. الترجمة والتوثيق", "items": ["تُقدّم المستندات الأجنبية مع ترجمة موثقة إلى الجورجية.", "يُفضل إجراء الترجمة إلى الجورجية داخل جورجيا لضمان قبولها في دار العدل."] }
+      ]
+    },
+    "seo_title": {
+      "ru": "Документы для регистрации брака в Грузии | Lady Neli",
+      "en": "Documents for Marriage Registration in Georgia | Lady Neli",
+      "de": "Dokumente zum Heiraten in Georgien | Lady Neli",
+      "tr": "Gürcistan'da Nikah İçin Gerekli Belgeler | Lady Neli",
+      "ka": "დოკუმენტები საქართველოში ქორწინებისთვის | Lady Neli",
+      "he": "מסמכים לרישום נישואין בגאורגיה | Lady Neli",
+      "ar": "المستندات المطلوبة للزواج في جورجيا | Lady Neli"
+    },
+    "seo_description": {
+      "ru": "Какие документы нужны иностранцам для регистрации брака в Грузии: паспорта, подтверждение развода, переводы и предварительная проверка с Lady Neli LLC.",
+      "en": "Learn which documents foreigners need to marry in Georgia: passports, divorce decrees, notarized translations, and pre-flight verification with Lady Neli LLC.",
+      "de": "Welche Dokumente Ausländer zum Heiraten in Georgien benötigen: Reisepässe, Scheidungsnachweise, Übersetzungen und Vorabprüfung mit Lady Neli LLC.",
+      "tr": "Yabancıların Gürcistan'da evlenmesi için gereken belgeler: pasaportlar, boşanma kararları, noter tercümeleri ve Lady Neli LLC ön kontrolü.",
+      "ka": "რა დოკუმენტები სჭირდებათ უცხოელებს საქართველოში ქორწინებისთვის: პასპორტები, განქორწინების მოწმობა, თარგმანები და წინასწარი შემოწმება.",
+      "he": "אילו מסמכים נדרשים לזוגות בינלאומיים לנישואין בגאורגיה: דרכונים, מסמכי גירושין, תרגומים נוטריוניים ובדיקה מוקדמת עם Lady Neli LLC.",
+      "ar": "تعرف على المستندات المطلوبة للأجانب للزواج في جورجيا: جوازات السفر، وثائق الطلاق، الترجمة الموثقة والفحص المسبق مع Lady Neli LLC."
+    }
+  },
+  {
+    "slug": "apostille-translation",
+    "template": "apostille",
+    "is_published": true,
+    "title": {
+      "ru": "Апостиль и перевод свидетельства о браке в Грузии",
+      "en": "Apostille & Translation of a Georgian Marriage Certificate",
+      "de": "Apostille & Übersetzung der georgischen Heiratsurkunde",
+      "tr": "Gürcistan Evlilik Belgesi Apostil ve Tercüme İşlemleri",
+      "ka": "ქორწინების მოწმობის აპოსტილი და თარგმანი საქართველოში",
+      "he": "אפוסטיל ותרגום תעודת נישואין מגאורגיה",
+      "ar": "الأبوستيل وترجمة شهادة الزواج في جورجيا"
+    },
+    "subtitle": {
+      "ru": "Подберите формат легализации и перевода под вашу страну и принимающий орган — включая особенности подачи для Германии и Израиля.",
+      "en": "Match legalization and translation format to your destination country and authority — including dedicated guidance for Germany and Israel.",
+      "de": "Passende Legalisierung und Übersetzung für Ihr Zielland — inklusive konkreter Hinweise für Deutschland (Standesamt) und Israel.",
+      "tr": "Hedef ülkenize ve ilgili kuruma uygun tasdik ve tercüme formatını seçin — Almanya ve İsrail için özel rehber dahil.",
+      "ka": "შეარჩიეთ ლეგალიზაციისა და თარგმანის ფორმატი თქვენი ქვეყნისთვის — გერმანიისა და ისრაელის სპეციფიკის ჩათვლით.",
+      "he": "התאימו את פורמט הלגליזציה והתרגום למדינה ולרשות המקבלת — כולל הנחיות ייעודיות לישראל ולגרמניה.",
+      "ar": "اختر صيغة التصديق والترجمة المناسبة لبلدك والجهة المستقبلة — بما يشمل إرشادات خاصة لألمانيا وإسرائيل."
+    },
+    "body": {
+      "ru": "<p>Свидетельство о браке, выданное Домом Юстиции Грузии, имеет полную юридическую силу в Грузии, но для признания за границей требует международной легализации (апостиля для стран Гаагской конвенции или консульской легализации для стран вне конвенции) и корректного перевода.</p><p>Стандартное оформление апостиля и нотариального перевода занимает от 1 до 4 рабочих дней (срочный апостиль за 1 рабочий день доступен как допуслуга за 150 €). Если вы улетаете раньше готовности комплекта, мы завершим оформление по доверенности и отправим документы отслеживаемым международным курьером.</p>",
+      "en": "<p>A marriage certificate issued by Georgia's Public Service Hall is immediately valid in Georgia, while recognition abroad requires international legalization (an apostille for Hague Convention states, or consular legalization for non-Hague states) plus properly formatted translation.</p><p>Standard apostille and notarized translation take 1 to 4 business days (1-business-day urgent apostille is available for 150 €). If you fly home earlier, we finalize everything under power of attorney and dispatch it via tracked international courier.</p>",
+      "de": "<p>Die vom georgischen Public Service Hall ausgestellte Heiratsurkunde benötigt für die internationale Anerkennung eine Apostille (für Haager Vertragsstaaten wie Deutschland und Israel) oder eine konsularische Legalisation sowie eine passende Übersetzung.</p><p>Die Bearbeitung dauert je nach Tarif 1 bis 4 Werktage (Eil-Apostille in 1 Werktag optional für 150 €). Bei früherer Abreise übernehmen wir die Fertigstellung per Vollmacht und versenden per Kurier.</p>",
+      "tr": "<p>Gürcistan Adalet Evi tarafından düzenlenen evlilik belgesinin yurt dışında tanınması için uluslararası tasdik (Lahey ülkeleri için apostil, diğer ülkeler için konsolosluk tasdiki) ve uygun tercüme gerekir.</p><p>Hazırlık süresi 1 ila 4 iş günüdür (1 iş gününde acil apostil 150 €). Erken dönerseniz vekaletle tamamlayıp takipli kuryeyle gönderiyoruz.</p>",
+      "ka": "<p>საქართველოს იუსტიციის სახლის მიერ გაცემული ქორწინების მოწმობის საზღვარგარეთ აღიარებისთვის საჭიროა აპოსტილი (ჰააგის კონვენციის ქვეყნებისთვის) ან საკონსულო ლეგალიზაცია და სათანადო თარგმანი.</p><p>ვადა შეადგენს 1-დან 4 სამუშაო დღემდე (სასწრაფო აპოსტილი 1 დღეში — 150 €). გამგზავრების შემთხვევაში დოკუმენტებს კურიერით გამოგიგზავნით.</p>",
+      "he": "<p>תעודת נישואין מבית המשפט הציבורי בגאורגיה תקפה מידית בגאורגיה, אך לצורך הכרה בחו״ל נדרשים אפוסטיל (למדינות אמנת האג כמו ישראל וגרמניה) או לגליזציה קונסולרית ותרגום מתאים.</p><p>זמן ההכנה הוא 1 עד 4 ימי עסקים (אפוסטיל מהיר ביום עסקים אחד זמין ב-150 €). אם אתם טסים חזרה מוקדם יותר, נשלים את ההליך בייפוי כוח ונשלח אליכם עם שליח בינלאומי.</p>",
+      "ar": "<p>للاعتراف بشهادة الزواج الجورجية في الخارج يلزم تصديق دولي (أبوستيل لدول اتفاقية لاهاي أو تصديق قنصلي للدول الأخرى) بالإضافة إلى ترجمة مناسبة.</p><p>يستغرق التجهيز من 1 إلى 4 أيام عمل (الأبوستيل المستعجل خلال يوم عمل واحد متاح مقابل 150 €). وإذا غادرتم مبكراً نستكمل الإجراءات بالتوكيل ونرسلها بالبريد السريع."
+    },
+    "sections_json": {
+      "ru": [
+        { "id": "general", "heading": "Что важно уточнить заранее", "items": ["Назовите конкретную страну и принимающую организацию, куда вы планируете подавать свидетельство.", "Проверьте, нужен ли один или два экземпляра свидетельства с отдельными апостилями (второй экземпляр — 120 €).", "Для стран вне Гаагской конвенции (ОАЭ, Катар и др.) оформляется консульская легализация (250 €).", "Согласуйте заранее способ передачи: лично в Грузии до вылета или курьерской доставкой."] },
+        { "id": "for-germany", "heading": "Что учесть при использовании свидетельства в Германии", "items": ["Уточните в вашем Standesamt или Ausländerbehörde, достаточно ли одинарного апостиля на оригинале и требуется ли присяжный перевод в Германии (beeidigter Übersetzer) по стандарту ISO.", "Проверьте написание имён и фамилий во всех документах обоих партнёров до подачи заявления в Грузии.", "Разделяйте бюджет регистрации в Грузии и последующие действия в Германии — мы обеспечиваем безупречный грузинский оригинал с апостилем, а окончательные решения по визе воссоединения принимает консульство Германии."] },
+        { "id": "for-israel", "heading": "Что учесть при использовании свидетельства в Израиле", "items": ["Для регистрации брака в МВД Израиля (Управление народонаселения и иммиграции / процедура СТУПРО) требуется подлинное свидетельство о браке с апостилем.", "Заранее уточните, нужен ли перевод на английский или иврит и требуется ли нотариальное заверение перевода в Израиле.", "Если у партнёра был предыдущий брак или смена фамилии, согласуйте весь комплект до покупки билетов — мы поможем подготовить грузинскую часть безупречно."] }
+      ],
+      "en": [
+        { "id": "general", "heading": "What to Confirm in Advance", "items": ["Name the exact destination country and receiving authority.", "Decide whether you need a second apostilled certificate (120 €) for parallel filings.", "Non-Hague countries (e.g., UAE, Qatar) require consular legalization (250 €).", "Choose between in-person pickup before departure or tracked courier delivery."] },
+        { "id": "for-germany", "heading": "Using Your Certificate in Germany (Standesamt)", "items": ["Confirm with your local Standesamt or Ausländerbehörde whether a sworn translation in Germany (beeidigter Übersetzer) is preferred on top of the apostilled Georgian original.", "Verify Latin name transliteration across all documents before filing in Georgia.", "Lady Neli LLC guarantees a flawless apostilled Georgian certificate; visa and registration decisions rest with German authorities."] },
+        { "id": "for-israel", "heading": "Using Your Certificate in Israel (Population Authority / STUPRO)", "items": ["Israeli authorities require an original Georgian marriage certificate bearing a Hague apostille.", "Confirm in advance whether English or Hebrew translation is required and whether notarization in Israel is preferred.", "Coordinate prior divorce records and travel dates before purchasing flights."] }
+      ],
+      "de": [
+        { "id": "general", "heading": "Was vorab geklärt werden sollte", "items": ["Nennen Sie Zielland und zuständige Behörde.", "Prüfen Sie, ob ein zweites apostilliertes Exemplar (120 €) sinnvoll ist.", "Für Nicht-Haager-Staaten (z. B. VAE, Katar) gilt die konsularische Legalisation (250 €).", "Persönliche Übergabe vor Rückflug oder Kurierversand vorab vereinbaren."] },
+        { "id": "for-germany", "heading": "Verwendung der Urkunde in Deutschland", "items": ["Klären Sie mit Ihrem Standesamt bzw. der Ausländerbehörde, ob neben dem apostillierten Original eine Übersetzung durch einen in Deutschland beeidigten Übersetzer gewünscht ist.", "Prüfen Sie vorab die exakte Schreibweise aller Namen.", "Lady Neli LLC garantiert die fehlerfreie georgische Urkunde samt Apostille; über Visa entscheidet das zuständige Konsulat."] },
+        { "id": "for-israel", "heading": "Verwendung der Urkunde in Israel", "items": ["Für das israelische Innenministerium / STUPRO wird das apostillierte Original benötigt.", "Sprache und Beglaubigungsform der Übersetzung vorab abstimmen.", "Bei Vorehen die Unterlagen unbedingt vor der Flugbuchung prüfen lassen."] }
+      ],
+      "tr": [
+        { "id": "general", "heading": "Önceden Netleştirilmesi Gerekenler", "items": ["Belgenin sunulacağı ülkeyi ve kurumu belirtin.", "İkinci apostilli nüshaya (120 €) ihtiyacınız olup olmadığını değerlendirin.", "Lahey dışı ülkeler (BAE, Katar vb.) için konsolosluk tasdiki (250 €) yapılır.", "Elden teslim veya kurye seçeneğini önceden planlayın."] },
+        { "id": "for-germany", "heading": "Almanya'da Kullanım İçin Dikkat Edilecekler", "items": ["Standesamt'ın apostilli asıl belge yanında Almanya'da yeminli tercüman isteyip istemediğini teyit edin.", "İsim yazımlarını başvuru öncesi doğrulayın.", "Vize kararları yalnızca Alman makamlarına aittir."] },
+        { "id": "for-israel", "heading": "İsrail'de Kullanım İçin Dikkat Edilecekler", "items": ["İsrail Nüfus İdaresi / STUPRO için apostilli orijinal evlilik belgesi gerekir.", "İngilizce veya İbranice tercüme formatını önceden teyit edin."] }
+      ],
+      "ka": [
+        { "id": "general", "heading": "რა უნდა დაზუსტდეს წინასწარ", "items": ["დაასახელეთ ქვეყანა და მიმღები ორგანო.", "გაითვალისწინეთ მეორე აპოსტილირებული ეგზემპლარის საჭიროება (120 €).", "არაჰააგის ქვეყნებისთვის ფორმდება საკონსულო ლეგალიზაცია (250 €)."] },
+        { "id": "for-germany", "heading": "გამოყენება გერმანიაში", "items": ["დააზუსტეთ Standesamt-ში გერმანიაში ნაფიცი თარჯიმნის მოთხოვნა.", "წინასწარ შეამოწმეთ სახელების მართლწერა."] },
+        { "id": "for-israel", "heading": "გამოყენება ისრაელში", "items": ["ისრაელის შსს-სთვის (STUPRO) საჭიროა აპოსტილირებული ორიგინალი მოწმობა.", "წინასწარ შეათანხმეთ თარგმანის ენა და ფორმატი."] }
+      ],
+      "he": [
+        { "id": "general", "heading": "מה חשוב לברר מראש", "items": ["ציינו את מדינת היעד והרשות שאליה תוגש התעודה.", "בדקו אם נדרש עותק שני עם אפוסטיל נפרד (120 €).", "עבור מדינות מחוץ לאמנת האג נדרשת לגליזציה קונסולרית (250 €).", "תאמו מראש איסוף אישי לפני הטיסה או משלוח שליחים."] },
+        { "id": "for-germany", "heading": "שימוש בתעודה בגרמניה (Standesamt)", "items": ["בררו מול ה-Standesamt אם נדרש תרגום של מתרגם מושבע בגרמניה בנוסף למקור עם האפוסטיל.", "בדקו מראש התאמת איות שמות בכל הדרכונים."] },
+        { "id": "for-israel", "heading": "שימוש בתעודה בישראל (רשות האוכלוסין / סטופרו)", "items": ["להגשה במשרד הפנים בישראל ובהליך המדורג נדרשת תעודת נישואין מקורית עם חותמת אפוסטיל.", "וודאו מראש את דרישת שפת התרגום (אנגלית או עברית) ואופן האימות הנוטריוני בישראל.", "במקרה של נישואין קודמים, בצעו בדיקת מסמכים לפני רכישת כרטיסים."] }
+      ],
+      "ar": [
+        { "id": "general", "heading": "ما يجب تأكيده مسبقاً", "items": ["حدّد البلد والجهة الرسمية التي ستُقدّم إليها الشهادة.", "تحقق من الحاجة إلى نسخة ثانية بأبوستيل مستقل (120 €).", "الدول خارج اتفاقية لاهاي تتطلب تصديقاً قنصلياً (250 €)."] },
+        { "id": "for-germany", "heading": "استخدام الشهادة في ألمانيا (Standesamt)", "items": ["استفسر من مكتب Standesamt عمّا إذا كان يطلب ترجمة محلفة داخل ألمانيا إلى جانب الأصل المصدق بالأبوستيل.", "طابق تهجئة الأسماء اللاتينية قبل التقديم في جورجيا."] },
+        { "id": "for-israel", "heading": "استخدام الشهادة في إسرائيل", "items": ["يلزم تقديم شهادة الزواج الأصلية مصدّقة بختم الأبوستيل.", "تأكد مسبقاً من لغة الترجمة المطلوبة وصيغة التوثيق."] }
+      ]
+    },
+    "seo_title": {
+      "ru": "Апостиль и перевод свидетельства о браке в Грузии | Lady Neli",
+      "en": "Apostille & Translation of Georgian Marriage Certificate | Lady Neli",
+      "de": "Apostille & Übersetzung der Heiratsurkunde in Georgien | Lady Neli",
+      "tr": "Gürcistan Evlilik Belgesi Apostil ve Tercüme | Lady Neli",
+      "ka": "ქორწინების მოწმობის აპოსტილი და თარგმანი | Lady Neli",
+      "he": "אפוסטיל ותרגום תעודת נישואין מגאורגיה | Lady Neli",
+      "ar": "الأبوستيل وترجمة شهادة الزواج في جورجيا | Lady Neli"
+    },
+    "seo_description": {
+      "ru": "Как оформить апостиль, консульскую легализацию и нотариальный перевод свидетельства о браке в Грузии для Германии, Израиля, ЕС и других стран.",
+      "en": "How to arrange apostille, consular legalization, and notarized translation of a Georgian marriage certificate for Germany, Israel, EU, and worldwide.",
+      "de": "So erhalten Sie Apostille, konsularische Legalisation und Übersetzung Ihrer georgischen Heiratsurkunde für Deutschland, Israel und die EU.",
+      "tr": "Almanya, İsrail, AB ve diğer ülkeler için Gürcistan evlilik belgesi apostil, konsolosluk tasdiki ve noter tercümesi rehberi.",
+      "ka": "როგორ გააფორმოთ აპოსტილი, საკონსულო ლეგალიზაცია და ნოტარიული თარგმანი გერმანიის, ისრაელისა და ევროკავშირისთვის.",
+      "he": "איך להנפיק אפוסטיל, לגליזציה קונסולרית ותרגום נוטריוני לתעודת נישואין מגאורגיה לישראל, גרמניה והאיחוד האירופי.",
+      "ar": "كيفية استخراج الأبوستيل والتصديق القنصلي والترجمة الموثقة لشهادة الزواج الجورجية لألمانيا وإسرائيل والاتحاد الأوروبي."
+    }
+  },
+  {
+    "slug": "privacy",
+    "template": "legal",
+    "is_published": true,
+    "title": {
+      "ru": "Политика конфиденциальности и защита персональных данных",
+      "en": "Privacy Policy & Data Protection",
+      "de": "Datenschutzerklärung & Schutz personenbezogener Daten",
+      "tr": "Gizlilik Politikası ve Kişisel Verilerin Korunması",
+      "ka": "კონფიდენციალურობის პოლიტიკა და პერსონალურ მონაცემთა დაცვა",
+      "he": "מדיניות פרטיות והגנה על מידע אישי",
+      "ar": "سياسة الخصوصية وحماية البيانات الشخصية"
+    },
+    "subtitle": {
+      "ru": "Как Lady Neli LLC обрабатывает, хранит и защищает данные пар в соответствии с законодательством Грузии, принципами GDPR и Google Consent Mode v2.",
+      "en": "How Lady Neli LLC collects, stores, and protects couple data under Georgian law, GDPR principles, and Google Consent Mode v2.",
+      "de": "Wie Lady Neli LLC personenbezogene Daten gemäß georgischem Recht, DSGVO-Grundsätzen und Google Consent Mode v2 verarbeitet und schützt.",
+      "tr": "Lady Neli LLC'nin Gürcistan yasaları, GDPR ilkeleri ve Google Consent Mode v2 kapsamında kişisel verileri nasıl işlediği ve koruduğu.",
+      "ka": "როგორ ამუშავებს და იცავს Lady Neli LLC პერსონალურ მონაცემებს საქართველოს კანონმდებლობის, GDPR-ისა და Google Consent Mode v2-ის შესაბამისად.",
+      "he": "כיצד Lady Neli LLC מעבדת, שומרת ומגנה על מידע אישי בהתאם לחוק הגאורגי, עקרונות GDPR ו-Google Consent Mode v2.",
+      "ar": "كيف تعالج شركة Lady Neli LLC البيانات الشخصية وتحميها وفق القانون الجورجي ومبادئ GDPR وGoogle Consent Mode v2."
+    },
+    "body": {
+      "ru": "<p>Оператором персональных данных является грузинское юридическое лицо <strong>Lady Neli LLC</strong> (Тбилиси, Грузия). Мы обрабатываем только те сведения, которые вы добровольно передаёте через формы консультации, анкеты или официальные каналы связи для проверки требований к документам и организации регистрации брака.</p><p>Мы применяем режим согласия <strong>Google Consent Mode v2</strong>: аналитические и рекламные cookies активируются исключительно после вашего явного согласия и могут быть отозваны в любой момент. Мы никогда не продаём персональные данные третьим лицам и передаём сведения государственным органам (Дому Юстиции, нотариусам, переводчикам) исключительно в объёме, необходимом для исполнения вашего договора.</p>",
+      "en": "<p>The data controller is <strong>Lady Neli LLC</strong> (Tbilisi, Georgia). We process only the personal information you voluntarily provide via our consultation forms or official communication channels to review document eligibility and coordinate your marriage registration.</p><p>We implement <strong>Google Consent Mode v2</strong>: analytics and marketing cookies activate only after your explicit consent and can be revoked at any time. We never sell personal data and share information with public registries, notaries, or translators solely to fulfill your agreed service.</p>",
+      "de": "<p>Verantwortlicher im Sinne der Datenschutzgesetze ist <strong>Lady Neli LLC</strong> (Tiflis, Georgien). Wir verarbeiten ausschließlich Daten, die Sie uns freiwillig über Formulare oder offizielle Kontaktkanäle zur Dokumentenprüfung und Organisation Ihrer Eheschließung übermitteln.</p><p>Wir setzen <strong>Google Consent Mode v2</strong> ein: Analyse- und Marketing-Cookies werden erst nach Ihrer ausdrücklichen Einwilligung aktiviert und können jederzeit widerrufen werden. Ihre Daten werden niemals verkauft.</p>",
+      "tr": "<p>Veri sorumlusu <strong>Lady Neli LLC</strong>'dir (Tiflis, Gürcistan). Yalnızca belge kontrolü ve nikah organizasyonu amacıyla formlar veya resmi iletişim kanalları üzerinden gönüllü olarak paylaştığınız verileri işliyoruz.</p><p><strong>Google Consent Mode v2</strong> uyguluyoruz: analiz ve pazarlama çerezleri yalnızca açık onayınızla etkinleşir ve her zaman geri çekilebilir. Kişisel verileriniz asla üçüncü taraflara satılmaz.</p>",
+      "ka": "<p>პერსონალურ მონაცემთა დამმუშავებელია <strong>Lady Neli LLC</strong> (თბილისი, საქართველო). ჩვენ ვამუშავებთ მხოლოდ იმ ინფორმაციას, რომელსაც ნებაყოფლობით გადმოგვცემთ კონსულტაციისა და ქორწინების რეგისტრაციის ორგანიზების მიზნით.</p><p>საიტზე მოქმედებს <strong>Google Consent Mode v2</strong>: ანალიტიკური და სარეკლამო ქუქი-ფაილები ირთვება მხოლოდ თქვენი მკაფიო თანხმობის შემდეგ.</p>",
+      "he": "<p>בעלת השליטה במידע היא <strong>Lady Neli LLC</strong> (טביליסי, גאורגיה). אנו מעבדים רק מידע שמסרתם מרצונכם בטפסי הייעוץ או בערוצי הקשר הרשמיים לצורך בדיקת מסמכים ותיאום רישום הנישואין.</p><p>אנו מפעילים <strong>Google Consent Mode v2</strong>: עוגיות אנליטיקה ושיווק מופעלות רק לאחר הסכמתכם המפורשת וניתנות לביטול בכל עת. איננו מוכרים מידע אישי לצדדים שלישיים.</p>",
+      "ar": "<p>الجهة المسؤولة عن معالجة البيانات هي <strong>Lady Neli LLC</strong> (تبليسي، جورجيا). نعالج فقط البيانات التي تقدمونها طوعاً عبر نماذج الاستشارة أو قنوات التواصل الرسمية لفحص المستندات وتنسيق تسجيل الزواج.</p><p>نطبّق <strong>Google Consent Mode v2</strong>: لا تُفعّل ملفات تعريف الارتباط التحليلية والتسويقية إلا بعد موافقتكم الصريحة ويمكن سحبها في أي وقت. ولا نبيع البيانات الشخصية لأي طرف ثالث.</p>"
+    },
+    "sections_json": {
+      "ru": [
+        { "id": "scope", "heading": "Какие данные мы обрабатываем", "items": ["Контактные данные (имя, предпочитаемый канал связи, телефон или email).", "Сведения для подготовки перечня документов (гражданство, страна проживания, желаемый город и даты).", "Технические метаданные согласия на cookies и атрибуции обращений (только при наличии согласия)."] },
+        { "id": "rights", "heading": "Ваши права (GDPR и законодательство Грузии)", "items": ["Право на доступ к своим данным и получение копии.", "Право на исправление неточных данных или удаление данных по завершении обращения.", "Право отозвать согласие на аналитические/маркетинговые cookies в любой момент.", "Запросы направляются на официальный email Lady Neli LLC."] }
+      ],
+      "en": [
+        { "id": "scope", "heading": "Data We Process", "items": ["Contact details (name, preferred channel, phone or email).", "Eligibility details (citizenships, country of residence, preferred city and dates).", "Consent status and attribution metadata (only with your explicit consent)."] },
+        { "id": "rights", "heading": "Your Rights (GDPR & Georgian Law)", "items": ["Right to access and obtain a copy of your data.", "Right to rectify inaccurate data or request erasure.", "Right to withdraw analytics/marketing consent at any time.", "Submit requests to Lady Neli LLC's official email."] }
+      ],
+      "de": [
+        { "id": "scope", "heading": "Verarbeitete Daten", "items": ["Kontaktdaten (Name, bevorzugter Kanal, Telefon oder E-Mail).", "Angaben zur Dokumentenprüfung (Staatsangehörigkeit, Wohnsitzland, Wunschstadt und Zeitraum).", "Einwilligungsstatus für Cookies (nur bei ausdrücklicher Zustimmung)."] },
+        { "id": "rights", "heading": "Ihre Rechte (DSGVO & georgisches Recht)", "items": ["Auskunft, Berichtigung und Löschung Ihrer Daten.", "Jederzeitiger Widerruf der Cookie-Einwilligung.", "Anfragen an die offizielle E-Mail-Adresse von Lady Neli LLC."] }
+      ],
+      "tr": [
+        { "id": "scope", "heading": "İşlenen Veriler", "items": ["İletişim bilgileri (ad, tercih edilen kanal, telefon veya e-posta).", "Belge kontrol bilgileri (vatandaşlık, ikamet ülkesi, şehir ve tarih tercihleri).", "Çerez onay durumu (yalnızca açık rıza ile)."] },
+        { "id": "rights", "heading": "Haklarınız (GDPR ve Gürcistan Yasaları)", "items": ["Verilerinize erişim, düzeltme ve silme hakkı.", "Analitik/pazarlama onayını dilediğiniz zaman geri çekme hakkı."] }
+      ],
+      "ka": [
+        { "id": "scope", "heading": "რა მონაცემებს ვამუშავებთ", "items": ["საკონტაქტო ინფორმაცია (სახელი, ტელეფონი ან ელფოსტა).", "დოკუმენტების შემოწმებისთვის საჭირო მონაცემები (მოქალაქეობა, სასურველი ქალაქი და თარიღები).", "ქუქი-ფაილების თანხმობის სტატუსი."] },
+        { "id": "rights", "heading": "თქვენი უფლებები", "items": ["მონაცემებზე წვდომის, შესწორებისა და წაშლის უფლება.", "თანხმობის ნებისმიერ დროს გაუქმების უფლება."] }
+      ],
+      "he": [
+        { "id": "scope", "heading": "איזה מידע אנו מעבדים", "items": ["פרטי קשר (שם, ערוץ קשר מועדף, טלפון או אימייל).", "פרטים להכנת רשימת מסמכים (אזרחות, ארץ מגורים, עיר ותאריכים).", "העדפות הסכמה לעוגיות (בכפוף להסכמה מפורשת בלבד)."] },
+        { "id": "rights", "heading": "הזכויות שלכם (GDPR והחוק הגאורגי)", "items": ["זכות לעיין במידע, לתקן אותו או לבקש את מחיקתו.", "זכות לבטל הסכמה לעוגיות אנליטיקה ושיווק בכל עת."] }
+      ],
+      "ar": [
+        { "id": "scope", "heading": "البيانات التي نعالجها", "items": ["بيانات التواصل (الاسم، القناة المفضلة، الهاتف أو البريد الإلكتروني).", "معلومات إعداد قائمة المستندات (الجنسية، بلد الإقامة، المدينة والتواريخ).", "حالة الموافقة على ملفات تعريف الارتباط (فقط بموافقة صريحة)."] },
+        { "id": "rights", "heading": "حقوقكم (GDPR والقانون الجورجي)", "items": ["الحق في الوصول إلى بياناتكم وتصحيحها أو طلب حذفها.", "الحق في سحب الموافقة على ملفات التحليلات والتسويق في أي وقت."] }
+      ]
+    },
+    "seo_title": {
+      "ru": "Политика конфиденциальности | Lady Neli LLC",
+      "en": "Privacy Policy | Lady Neli LLC",
+      "de": "Datenschutzerklärung | Lady Neli LLC",
+      "tr": "Gizlilik Politikası | Lady Neli LLC",
+      "ka": "კონფიდენციალურობის პოლიტიკა | Lady Neli LLC",
+      "he": "מדיניות פרטיות | Lady Neli LLC",
+      "ar": "سياسة الخصوصية | Lady Neli LLC"
+    },
+    "seo_description": {
+      "ru": "Политика конфиденциальности Lady Neli LLC: обработка персональных данных, соответствие GDPR и Google Consent Mode v2.",
+      "en": "Lady Neli LLC Privacy Policy: personal data protection, GDPR principles, and Google Consent Mode v2 controls.",
+      "de": "Datenschutzerklärung von Lady Neli LLC: Schutz personenbezogener Daten, DSGVO und Google Consent Mode v2.",
+      "tr": "Lady Neli LLC Gizlilik Politikası: kişisel verilerin korunması, GDPR ve Google Consent Mode v2.",
+      "ka": "Lady Neli LLC-ის კონფიდენციალურობის პოლიტიკა: პერსონალურ მონაცემთა დაცვა, GDPR და Google Consent Mode v2.",
+      "he": "מדיניות הפרטיות של Lady Neli LLC: הגנה על מידע אישי, GDPR ו-Google Consent Mode v2.",
+      "ar": "سياسة الخصوصية لشركة Lady Neli LLC: حماية البيانات الشخصية ومبادئ GDPR وGoogle Consent Mode v2."
+    }
+  },
+  {
+    "slug": "terms",
+    "template": "legal",
+    "is_published": true,
+    "title": {
+      "ru": "Правовая информация и импрессум Lady Neli LLC",
+      "en": "Legal Notice & Terms — Lady Neli LLC",
+      "de": "Impressum & Rechtliche Hinweise — Lady Neli LLC",
+      "tr": "Yasal Bilgilendirme ve Künye — Lady Neli LLC",
+      "ka": "სამართლებრივი ინფორმაცია — Lady Neli LLC",
+      "he": "מידע משפטי ותנאי שימוש — Lady Neli LLC",
+      "ar": "المعلومات القانونية والشروط — Lady Neli LLC"
+    },
+    "subtitle": {
+      "ru": "Официальные юридические сведения, границы ответственности и принципы договорных отношений Lady Neli LLC.",
+      "en": "Official corporate details, scope of responsibility, and transparent contractual principles of Lady Neli LLC.",
+      "de": "Offizielle Unternehmensangaben, Haftungsgrenzen und transparente Vertragsgrundsätze der Lady Neli LLC.",
+      "tr": "Lady Neli LLC resmi şirket bilgileri, sorumluluk sınırları ve şeffaf sözleşme ilkeleri.",
+      "ka": "Lady Neli LLC-ის ოფიციალური იურიდიული რეკვიზიტები, პასუხისმგებლობის საზღვრები და ხელშეკრულების პრინციპები.",
+      "he": "פרטי חברה רשמיים, גבולות אחריות ועקרונות התקשרות שקופים של Lady Neli LLC.",
+      "ar": "البيانات القانونية الرسمية وحدود المسؤولية ومبادئ التعاقد الشفافة لشركة Lady Neli LLC."
+    },
+    "body": {
+      "ru": "<p><strong>Юридическое лицо:</strong> Lady Neli LLC (зарегистрировано в Доме Юстиции Грузии в соответствии с законодательством Грузии). <strong>Бренд:</strong> Lady Neli.</p><p><strong>Принцип правовой честности:</strong> материалы сайта носят информационный характер и помогают подготовиться к персональной консультации. Окончательный состав услуг, точные сроки и фиксированная стоимость закрепляются в письменном договоре между парой и Lady Neli LLC до внесения предоплаты.</p><p>Lady Neli LLC обеспечивает юридическую корректность официальной регистрации брака в Грузии, выдачи свидетельства о браке, апостиля и нотариальных переводов, но не может гарантировать решения суверенных государственных органов, консульств и миграционных служб третьих стран.</p>",
+      "en": "<p><strong>Legal Entity:</strong> Lady Neli LLC (registered with the Public Service Hall of Georgia under Georgian law). <strong>Brand:</strong> Lady Neli.</p><p><strong>Legal Honesty Principle:</strong> website materials are informational and help you prepare for a personalized consultation. Exact service scope, turnaround times, and fixed pricing are confirmed in a written contract between the couple and Lady Neli LLC prior to prepayment.</p><p>Lady Neli LLC ensures legally accurate marriage registration in Georgia, certificate issuance, apostille, and notarized translations, but cannot guarantee decisions made by sovereign foreign authorities, consulates, or immigration services.</p>",
+      "de": "<p><strong>Unternehmen:</strong> Lady Neli LLC (registriert im Public Service Hall Georgiens nach georgischem Recht). <strong>Marke:</strong> Lady Neli.</p><p><strong>Rechtliche Ehrlichkeit:</strong> Inhalte dieser Website dienen der Orientierung. Verbindlicher Leistungsumfang, Fristen und Festpreise werden vor jeder Anzahlung schriftlich vertraglich vereinbart.</p><p>Lady Neli LLC gewährleistet die rechtssichere Eheschließung in Georgien, Apostille und Übersetzung, kann jedoch keine Entscheidungen souveräner Behörden oder Konsulate anderer Länder garantieren.</p>",
+      "tr": "<p><strong>Tüzel Kişilik:</strong> Lady Neli LLC (Gürcistan yasalarına göre Gürcistan Adalet Evi'nde tescillidir). <strong>Marka:</strong> Lady Neli.</p><p><strong>Hukuki Şeffaflık:</strong> Web sitesindeki bilgiler bilgilendirme amaçlıdır. Kesin hizmet kapsamı, süreler ve sabit fiyat ön ödeme öncesinde yazılı sözleşmede belirlenir.</p><p>Lady Neli LLC Gürcistan'daki nikah, apostil ve tercümelerin doğruluğunu garanti eder ancak yabancı konsolosluk veya göçmenlik makamlarının kararlarını garanti edemez.</p>",
+      "ka": "<p><strong>იურიდიული პირი:</strong> Lady Neli LLC (რეგისტრირებულია საქართველოს იუსტიციის სახლში). <strong>ბრენდი:</strong> Lady Neli.</p><p><strong>სამართლებრივი გულწრფელობა:</strong> საიტის მასალები საინფორმაციოა. მომსახურების ზუსტი შემადგენლობა, ვადები და ფიქსირებული ღირებულება ფიქსირდება წერილობით ხელშეკრულებაში წინასწარ.</p><p>Lady Neli LLC უზრუნველყოფს საქართველოში რეგისტრაციის, აპოსტილისა და თარგმანების სიზუსტეს, თუმცა ვერ იძლევა მესამე ქვეყნების საკონსულოების გადაწყვეტილებების გარანტიას.</p>",
+      "he": "<p><strong>ישות משפטית:</strong> Lady Neli LLC (רשומה בבית המשפט הציבורי של גאורגיה). <strong>מותג:</strong> Lady Neli.</p><p><strong>עקרון השקיפות המשפטית:</strong> התכנים באתר הם למידע כללי בלבד. היקף השירותים המדויק, לוחות הזמנים והמחיר הקבוע נקבעים בחוזה כתוב לפני תשלום מקדמה.</p><p>Lady Neli LLC מבטיחה דיוק מלא ברישום הנישואין בגאורגיה, באפוסטיל ובתרגומים, אך אינה יכולה להבטיח החלטות של רשויות או קונסוליות זרות.</p>",
+      "ar": "<p><strong>الكيان القانوني:</strong> Lady Neli LLC (مسجلة في دار العدل في جورجيا وفق القانون الجورجي). <strong>العلامة التجارية:</strong> Lady Neli.</p><p><strong>مبدأ الشفافية القانونية:</strong> محتوى الموقع تعريفي ويُثبت نطاق الخدمات الدقيق والمواعيد والسعر الثابت في عقد مكتوب قبل الدفع المسبق.</p><p>تضمن Lady Neli LLC دقة تسجيل الزواج والأبوستيل والترجمات في جورجيا، ولا يمكنها ضمان قرارات القنصليات أو دوائر الهجرة في دول أخرى."
+    },
+    "sections_json": {
+      "ru": [
+        { "id": "requisites", "heading": "Реквизиты и юрисдикция", "items": ["Наименование: Lady Neli LLC", "Юрисдикция: Грузия (Дом Юстиции Грузии)", "Сфера деятельности: организация официальной регистрации брака и свадебное сопровождение в Тбилиси, Батуми и Кутаиси", "Контур доверия: опыт основателя Ильи Билецкого (10+ лет в Дании и Грузии) указывается отдельно от даты регистрации Lady Neli LLC."] },
+        { "id": "contracts", "heading": "Условия оказания услуг", "items": ["Фиксированная стоимость пакетов в евро (EUR) закрепляется в договоре без скрытых доплат.", "Сроки оформления документов отсчитываются с момента получения полного проверенного комплекта.", "Изменения дат и дополнительных услуг согласуются письменно."] }
+      ],
+      "en": [
+        { "id": "requisites", "heading": "Corporate Details & Jurisdiction", "items": ["Legal Name: Lady Neli LLC", "Jurisdiction: Georgia (Public Service Hall of Georgia)", "Activity: Official international marriage registration and wedding planning in Tbilisi, Batumi, and Kutaisi", "Trust contour: founder Ilya Biletsky's 10+ years of practice (Denmark & Georgia) are presented separately from Lady Neli LLC's registration date."] },
+        { "id": "contracts", "heading": "Service Terms", "items": ["Fixed package prices in EUR are locked in a written contract with zero hidden fees.", "Document processing timelines begin once the complete verified set is received.", "Any date or add-on changes are confirmed in writing."] }
+      ],
+      "de": [
+        { "id": "requisites", "heading": "Unternehmensangaben", "items": ["Firma: Lady Neli LLC", "Gerichtsstand: Georgien (Public Service Hall Georgiens)", "Tätigkeit: Organisation offizieller Eheschließungen und Hochzeiten in Tiflis, Batumi und Kutaissi"] },
+        { "id": "contracts", "heading": "Vertragsgrundsätze", "items": ["Festpreise in EUR werden schriftlich vereinbart.", "Bearbeitungsfristen starten nach vollständiger Dokumentenprüfung."] }
+      ],
+      "tr": [
+        { "id": "requisites", "heading": "Şirket Bilgileri", "items": ["Ünvan: Lady Neli LLC", "Yetki Alanı: Gürcistan (Adalet Evi)", "Faaliyet: Tiflis, Batum ve Kutaisi'de resmi nikah ve düğün organizasyonu"] },
+        { "id": "contracts", "heading": "Hizmet Koşulları", "items": ["EUR cinsinden sabit paket fiyatları yazılı sözleşmeyle güvence altına alınır.", "İşlem süreleri eksiksiz belgelerin teslimiyle başlar."] }
+      ],
+      "ka": [
+        { "id": "requisites", "heading": "იურიდიული რეკვიზიტები", "items": ["დასახელება: Lady Neli LLC", "იურისდიქცია: საქართველო (იუსტიციის სახლი)", "საქმიანობა: ქორწინების რეგისტრაცია და საქორწილო ორგანიზება თბილისში, ბათუმსა და ქუთაისში"] },
+        { "id": "contracts", "heading": "მომსახურების პირობები", "items": ["პაკეტების ფიქსირებული ღირებულება EUR-ში აისახება ხელშეკრულებაში.", "ვადების ათვლა იწყება სრული შემოწმებული დოკუმენტების მიღებიდან."] }
+      ],
+      "he": [
+        { "id": "requisites", "heading": "פרטי חברה וסמכות שיפוט", "items": ["שם משפטי: Lady Neli LLC", "סמכות שיפוט: גאורגיה (בית המשפט הציבורי של גאורגיה)", "תחום פעילות: רישום נישואין רשמי ותיאום חתונות בטביליסי, בטומי וקוטאיסי"] },
+        { "id": "contracts", "heading": "תנאי שירות", "items": ["מחירי החבילות הקבועים ב-EUR מעוגנים בחוזה כתוב ללא תוספות נסתרות.", "זמני הטיפול נספרים מרגע קבלת מלוא המסמכים המאומתים."] }
+      ],
+      "ar": [
+        { "id": "requisites", "heading": "بيانات الشركة والاختصاص القضائي", "items": ["الاسم القانوني: Lady Neli LLC", "الاختصاص: جورجيا (دار العدل الجورجية)", "النشاط: تنظيم تسجيل الزواج الرسمي وحفلات الزفاف في تبليسي وباتومي وكوتايسي"] },
+        { "id": "contracts", "heading": "شروط تقديم الخدمة", "items": ["تُثبت أسعار الباقات باليورو (EUR) في عقد مكتوب دون رسوم خفية.", "تبدأ مدد التنفيذ فور استلام كامل المستندات المفحوصة."] }
+      ]
+    },
+    "seo_title": {
+      "ru": "Правовая информация и импрессум | Lady Neli LLC",
+      "en": "Legal Notice & Terms | Lady Neli LLC",
+      "de": "Impressum & Rechtliches | Lady Neli LLC",
+      "tr": "Yasal Bilgilendirme | Lady Neli LLC",
+      "ka": "სამართლებრივი ინფორმაცია | Lady Neli LLC",
+      "he": "מידע משפטי ותנאי שימוש | Lady Neli LLC",
+      "ar": "المعلومات القانونية والشروط | Lady Neli LLC"
+    },
+    "seo_description": {
+      "ru": "Правовая информация, реквизиты и условия оказания услуг грузинской компании Lady Neli LLC.",
+      "en": "Official legal notice, corporate details, and service terms of Georgian company Lady Neli LLC.",
+      "de": "Impressum, Unternehmensangaben und rechtliche Hinweise der georgischen Gesellschaft Lady Neli LLC.",
+      "tr": "Gürcistan şirketi Lady Neli LLC yasal bilgilendirme, künye ve hizmet koşulları.",
+      "ka": "ქართული კომპანია Lady Neli LLC-ის სამართლებრივი ინფორმაცია და მომსახურების პირობები.",
+      "he": "מידע משפטי, פרטי חברה ותנאי השירות של החברה הגאורגית Lady Neli LLC.",
+      "ar": "المعلومات القانونية الرسمية وبيانات وشروط الخدمة لشركة Lady Neli LLC الجورجية."
+    }
+  }
+]

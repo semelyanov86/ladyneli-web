@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "documents",
+    "sort_order": 10,
+    "name": {
+      "ru": "Документы",
+      "en": "Documents",
+      "de": "Dokumente",
+      "tr": "Belgeler",
+      "ka": "დოკუმენტები",
+      "he": "מסמכים",
+      "ar": "المستندات"
+    },
+    "description": {
+      "ru": "Перечни документов, повторные браки, восстановление оригиналов, расхождения в именах и требования к переводам.",
+      "en": "Document checklists, second marriages, missing originals, name discrepancies, and notarized translation rules.",
+      "de": "Dokumentenlisten, Zweitehen, fehlende Originale, Namensabweichungen und Anforderungen an Übersetzungen.",
+      "tr": "Belge listeleri, ikinci evlilikler, eksik asıllar, isim farklılıkları ve noter onaylı tercüme kuralları.",
+      "ka": "დოკუმენტების სიები, განმეორებითი ქორწინება, ორიგინალების აღდგენა და თარგმანების მოთხოვნები.",
+      "he": "רשימות מסמכים, נישואין שניים, חוסר במסמך מקורי, אי-התאמות בשמות ודרישות לתרגום נוטריוני.",
+      "ar": "قوائم المستندات، الزواج الثاني، فقدان الأصول، اختلافات الأسماء وشروط الترجمة الموثقة."
+    }
+  },
+  {
+    "slug": "preparation",
+    "sort_order": 20,
+    "name": {
+      "ru": "Подготовка",
+      "en": "Preparation",
+      "de": "Vorbereitung",
+      "tr": "Hazırlık",
+      "ka": "მომზადება",
+      "he": "הכנה לנסיעה",
+      "ar": "التحضير والسفر"
+    },
+    "description": {
+      "ru": "Планирование поездки и сроков, брак для граждан разных стран и сравнение самостоятельной подготовки с сопровождением.",
+      "en": "Trip timing, binational couples from different countries, and comparing DIY registration versus agency support.",
+      "de": "Reiseplanung und Fristen, binationale Paare sowie Vergleich zwischen Selbstorganisation und Agenturbegleitung.",
+      "tr": "Seyahat planlaması, farklı ülkelerden çiftler ve bireysel başvuru ile ajans desteğinin karşılaştırması.",
+      "ka": "მოგზაურობის დაგეგმვა, საერთაშორისო წყვილები და დამოუკიდებელი რეგისტრაციის შედარება თანხლებასთან.",
+      "he": "תכנון הנסיעה והזמנים, נישואין לזוגות ממדינות שונות והשוואה בין ארגון עצמי לליווי מקצועי.",
+      "ar": "تخطيط الرحلة والمواعيد، الزواج للجنسيات المختلفة، ومقارنة التنظيم الذاتي بالمرافقة المتخصصة."
+    }
+  },
+  {
+    "slug": "israel",
+    "sort_order": 30,
+    "name": {
+      "ru": "Израиль и легализация",
+      "en": "Israel & Legalization",
+      "de": "Israel & Anerkennung",
+      "tr": "İsrail ve Tasdik",
+      "ka": "ისრაელი და ლეგალიზაცია",
+      "he": "ישראל והכרה בנישואין",
+      "ar": "إسرائيل والتصديق الدولي"
+    },
+    "description": {
+      "ru": "Признание грузинского свидетельства о браке в Израиле, апостиль и подготовка комплекта для МВД и процедуры СТУПРО.",
+      "en": "Recognition of Georgian marriage certificates in Israel, apostille legalization, and preparing documents for Israeli authorities.",
+      "de": "Anerkennung georgischer Heiratsurkunden in Israel, Apostille und Vorbereitung für Behörden.",
+      "tr": "Gürcistan evlilik belgesinin İsrail'de tanınması, apostil ve resmi başvuru hazırlığı.",
+      "ka": "საქართველოში გაცემული ქორწინების მოწმობის აღიარება ისრაელში, აპოსტილი და ლეგალიზაცია.",
+      "he": "הכרה בתעודת נישואין מגאורגיה בישראל, אפוסטיל והכנת מסמכים למשרד הפנים ולהליך המדורג.",
+      "ar": "الاعتراف بشهادة الزواج الجورجية في إسرائيل، الأبوستيل وتجهيز ملفات الجهات الرسمية."
+    }
+  },
+  {
+    "slug": "pricing",
+    "sort_order": 40,
+    "name": {
+      "ru": "Стоимость",
+      "en": "Budget & Pricing",
+      "de": "Kosten & Budget",
+      "tr": "Maliyet ve Bütçe",
+      "ka": "ღირებულება",
+      "he": "עלויות ותקציב",
+      "ar": "التكلفة والميزانية"
+    },
+    "description": {
+      "ru": "Прозрачный расчёт полного бюджета регистрации брака, поездки и свадебного дня без скрытых доплат.",
+      "en": "Transparent breakdown of the full marriage registration, travel, and wedding day budget with zero hidden fees.",
+      "de": "Transparente Kalkulation des Gesamtbudgets für Trauung, Reise und Hochzeitstag ohne versteckte Kosten.",
+      "tr": "Gizli ücretler olmadan resmi nikah, seyahat ve düğün günü bütçesinin şeffaf hesaplaması.",
+      "ka": "ქორწინების რეგისტრაციის, მოგზაურობისა და საქორწილო დღის ბიუჯეტის გამჭვირვალე გაანგარიშება.",
+      "he": "חישוב שקוף של התקציב המלא לרישום הנישואין, הנסיעה ויום החתונה ללא עלויות נסתרות.",
+      "ar": "حساب شفاف للميزانية الكاملة لتسجيل الزواج والسفر ويوم الزفاف دون رسوم خفية."
+    }
+  },
+  {
+    "slug": "format",
+    "sort_order": 50,
+    "name": {
+      "ru": "Формат и церемония",
+      "en": "Format & Ceremony",
+      "de": "Format & Zeremonie",
+      "tr": "Format ve Tören",
+      "ka": "ფორმატი და ცერემონია",
+      "he": "פורמט וטקס",
+      "ar": "الصيغة والحفل"
+    },
+    "description": {
+      "ru": "Выбор между быстрой регистрацией и свадебной церемонией, языковое сопровождение, фото, образ и работа координатора.",
+      "en": "Choosing between civil registration and ceremony, ceremony languages, photography, bridal styling, and day-of coordination.",
+      "de": "Wahl zwischen Trauung und Zeremonie, Sprache, Fotografie, Styling und Koordination am Hochzeitstag.",
+      "tr": "Resmi nikah ve tören seçimi, dil desteği, fotoğrafçılık, gelin stili ve düğün günü koordinasyonu.",
+      "ka": "არჩევანი რეგისტრაციასა და ცერემონიას შორის, ენა, ფოტოგრაფია, სტილი და კოორდინაცია.",
+      "he": "בחירה בין רישום רשמי לטקס, שפת הטקס, צילום, סטיילינג ותפקיד הרכזת ביום החתונה.",
+      "ar": "الاختيار بين التسجيل المدني والحفل، لغة المراسم، التصوير، الإطلالة ودور منسق يوم الزفاف."
+    }
+  },
+  {
+    "slug": "cities",
+    "sort_order": 60,
+    "name": {
+      "ru": "Города",
+      "en": "Cities",
+      "de": "Städte",
+      "tr": "Şehirler",
+      "ka": "ქალაქები",
+      "he": "ערים",
+      "ar": "المدن"
+    },
+    "description": {
+      "ru": "Сравнение Тбилиси, Батуми и Кутаиси по логистике перелётов, срокам легализации, атмосфере и стартовым пакетам.",
+      "en": "Comparing Tbilisi, Batumi, and Kutaisi across flights, legalization speed, atmosphere, and starting packages.",
+      "de": "Vergleich von Tiflis, Batumi und Kutaissi nach Flugverbindungen, Fristen, Atmosphäre und Paketpreisen.",
+      "tr": "Tiflis, Batum ve Kutaisi'nin uçuş kolaylığı, tasdik süresi, atmosfer ve paket fiyatları açısından karşılaştırması.",
+      "ka": "თბილისის, ბათუმისა და ქუთაისის შედარება ლოგისტიკის, ვადების, ატმოსფეროსა და ფასების მიხედვით.",
+      "he": "השוואה בין טביליסי, בטומי וקוטאיסי לפי טיסות, לוחות זמנים, אווירה וחבילות בסיס.",
+      "ar": "مقارنة تبليسي وباتومي وكوتايسي من حيث الرحلات وسرعة التصديق والأجواء والباقات الأساسية."
+    }
+  }
+]

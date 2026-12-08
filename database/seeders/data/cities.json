@@ -1,0 +1,371 @@
+[
+  {
+    "slug": "tbilisi",
+    "crm_code": "Tbilisi",
+    "hero_image": "/images/content/catalog-tbilisi.webp",
+    "sort_order": 10,
+    "is_active": true,
+    "name": {
+      "ru": "Тбилиси",
+      "en": "Tbilisi",
+      "de": "Tiflis",
+      "tr": "Tiflis",
+      "ka": "თბილისი",
+      "he": "טביליסי",
+      "ar": "تبليسي"
+    },
+    "locative": {
+      "ru": "в Тбилиси",
+      "en": "in Tbilisi",
+      "de": "in Tiflis",
+      "tr": "Tiflis'te",
+      "ka": "თბილისში",
+      "he": "בטביליסי",
+      "ar": "في تبليسي"
+    },
+    "region": {
+      "ru": "Столица · главный флагман · долина Куры",
+      "en": "Capital · Brand Flagship · Kura Valley",
+      "de": "Hauptstadt · Flaggschiff · Kura-Tal",
+      "tr": "Başkent · Ana Merkez · Kura Vadisi",
+      "ka": "დედაქალაქი · მთავარი ფლაგმანი · მტკვრის ხეობა",
+      "he": "עיר הבירה · מרכז הדגל · עמק הקורה",
+      "ar": "العاصمة · الوجهة الرئيسية · وادي كورا"
+    },
+    "tagline": {
+      "ru": "Главный флагман бренда · от 800 €",
+      "en": "Brand flagship destination · from 800 €",
+      "de": "Flaggschiff-Destination · ab 800 €",
+      "tr": "Markanın ana merkezi · 800 €'dan başlayan",
+      "ka": "ბრენდის მთავარი ფლაგმანი · 800 €-დან",
+      "he": "יעד הדגל שלנו · החל מ-800 €",
+      "ar": "الوجهة الرئيسية · ابتداءً من 800 €"
+    },
+    "intro": {
+      "ru": "Тбилиси — столица Грузии и главный центр международных регистраций брака. Здесь расположен крупнейший Дом Юстиции, нотариальные бюро, центральные службы апостилирования, а также колоритный Старый город, панорамные террасы Мтацминды и винные усадьбы Кахетии в пределах удобного трансфера.",
+      "en": "Tbilisi is Georgia's capital and primary hub for international marriage registrations. It concentrates the main Public Service Hall, notarial offices, central apostille services, picturesque Old Town streets, Mtatsminda panoramic terraces, and Kakheti wine estates within easy reach.",
+      "de": "Tiflis ist die Hauptstadt Georgiens und das wichtigste Zentrum für internationale Eheschließungen. Hier befinden sich das zentrale Public Service Hall, Notariate und Apostille-Stellen sowie die malerische Altstadt, Panoramaterrassen auf dem Mtazminda und Weingüter in Kachetien.",
+      "tr": "Tiflis, Gürcistan'ın başkenti ve uluslararası nikah tescillerinin ana merkezidir. Ana Adalet Evi, noterlikler, merkezi apostil birimleri, tarihi Eski Şehir sokakları, Mtatsminda panoramik terasları ve Kaheti bağ evleri kolay erişim mesafesindedir.",
+      "ka": "თბილისი საქართველოს დედაქალაქი და საერთაშორისო ქორწინებების მთავარი ცენტრია. აქ მდებარეობს ცენტრალური იუსტიციის სახლი, სანოტარო ბიუროები, აპოსტილის სამსახურები, კოლორიტული ძველი ქალაქი, მთაწმინდის ტერასები და კახეთის მარნები.",
+      "he": "טביליסי היא בירת גאורגיה והמרכז הראשי לרישום נישואין בינלאומיים. כאן מרוכזים בית המשפט הציבורי הראשי, משרדי נוטריון ושירותי אפוסטיל מהירים, לצד העיר העתיקה הציורית, מרפסות התצפית של מטצמינדה ואחוזות היין של קאחתי.",
+      "ar": "تبليسي هي عاصمة جورجيا والمركز الرئيسي لتسجيل الزواج الدولي. تضم دار العدل الرئيسية ومكاتب التوثيق وخدمات الأبوستيل المركزية، إلى جانب المدينة القديمة العريقة وتراسات متاتسميندا البانورامية ومزارع النبيذ في كاخيتي."
+    },
+    "route_advice": {
+      "ru": "Оптимальный маршрут — прилёт в Международный аэропорт Тбилиси (TBS) с запасом 2–4 рабочих дня для регистрации, нотариального перевода и апостиля до обратного вылета (либо вылет сразу после регистрации с курьерской доставкой готового комплекта).",
+      "en": "Optimal itinerary: fly into Tbilisi International Airport (TBS) allowing 2–4 business days for registration, notarized translation, and apostille before departure — or depart immediately after registration with courier delivery of the finalized package.",
+      "de": "Optimaler Reiseplan: Ankunft am internationalen Flughafen Tiflis (TBS) mit 2–4 Werktagen Zeit für Trauung, notarielle Übersetzung und Apostille vor dem Rückflug — oder Abreise direkt nach der Trauung mit Kurierzustellung der Unterlagen.",
+      "tr": "İdeal rota: Tiflis Uluslararası Havalimanı'na (TBS) iniş ve nikah, noter tercümesi ile apostil için 2–4 iş günü ayırmak; dilerseniz nikah sonrası dönüp belgeleri kurye ile teslim alabilirsiniz.",
+      "ka": "ოპტიმალური მარშრუტი: ჩაფრენა თბილისის საერთაშორისო აეროპორტში (TBS) და 2–4 სამუშაო დღის დაგეგმვა რეგისტრაციის, თარგმანისა და აპოსტილისთვის (ან გამგზავრება რეგისტრაციისთანავე და კურიერით მიწოდება).",
+      "he": "מסלול מומלץ: נחיתה בנמל התעופה הבינלאומי של טביליסי (TBS) עם 2–4 ימי עסקים לרישום, תרגום נוטריוני ואפוסטיל לפני החזרה — או חזרה מיד לאחר הטקס וקבלת המסמכים במשלוח שליחים.",
+      "ar": "المسار الأمثل: الوصول إلى مطار تبليسي الدولي (TBS) وتخصيص 2–4 أيام عمل للتسجيل والترجمة الموثقة والأبوستيل قبل المغادرة، أو السفر بعد التسجيل مع توصيل المستندات بالبريد السريع."
+    },
+    "places_json": {
+      "ru": [
+        { "title": "Дом Юстиции Тбилиси", "description": "Современное центральное ведомство для официальной регистрации и срочного апостиля." },
+        { "title": "Старый Тбилиси и резные балконы", "description": "Аутентичные улочки Сололаки, Абанотубани и крепость Нарикала для живой фотосессии." },
+        { "title": "Панорамные террасы Мтацминды", "description": "Камерные церемонии с захватывающим видом на столицу и горы." },
+        { "title": "Винные усадьбы Кахетии и Мцхета", "description": "Загородные шато и исторические поместья для торжеств и премиум-свадеб." }
+      ],
+      "en": [
+        { "title": "Tbilisi Public Service Hall", "description": "Central civic registry for official marriage filings and urgent apostille processing." },
+        { "title": "Old Tbilisi & Carved Balconies", "description": "Authentic streets of Sololaki, Abanotubani, and Narikala for candid wedding photography." },
+        { "title": "Mtatsminda Panoramic Terraces", "description": "Intimate ceremonies overlooking the capital skyline and surrounding ridges." },
+        { "title": "Kakheti Wine Estates & Mtskheta", "description": "Countryside chateaus and historic estates for intimate and turnkey celebrations." }
+      ],
+      "de": [
+        { "title": "Public Service Hall Tiflis", "description": "Zentrale Behörde für offizielle Eheschließungen und Eil-Apostillen." },
+        { "title": "Altstadt Tiflis & Holz-Balkone", "description": "Authentische Gassen in Sololaki, Abanotubani und Narikala für lebendige Fotos." },
+        { "title": "Panoramaterrassen auf dem Mtazminda", "description": "Intime Zeremonien mit weitem Blick über die Hauptstadt." },
+        { "title": "Weingüter in Kachetien & Mzcheta", "description": "Schlösser und Weingüter für intime Feiern und Premium-Hochzeiten." }
+      ],
+      "tr": [
+        { "title": "Tiflis Adalet Evi", "description": "Resmi nikah başvuruları ve acil apostil işlemleri için merkezi kurum." },
+        { "title": "Eski Tiflis ve Ahşap Balkonlar", "description": "Doğal düğün fotoğrafları için Sololaki, Abanotubani ve Narikala sokakları." },
+        { "title": "Mtatsminda Panoramik Terasları", "description": "Başkent manzaralı samimi tören alanları." },
+        { "title": "Kaheti Bağ Evleri ve Mtsheta", "description": "Samimi kutlamalar ve premium düğünler için şatolar ve bağ evleri." }
+      ],
+      "ka": [
+        { "title": "თბილისის იუსტიციის სახლი", "description": "ცენტრალური უწყება ოფიციალური რეგისტრაციისა და დაჩქარებული აპოსტილისთვის." },
+        { "title": "ძველი თბილისი და ხის აივნები", "description": "სოლოლაკის, აბანოთუბნისა და ნარიყალას ავთენტური ქუჩები ფოტოსესიისთვის." },
+        { "title": "მთაწმინდის პანორამული ტერასები", "description": "კამერული ცერემონიები ქალაქის შთამბეჭდავი ხედებით." },
+        { "title": "კახეთის მარნები და მცხეთა", "description": "შატოები და ისტორიული მამულები საზეიმო და პრემიუმ ქორწილებისთვის." }
+      ],
+      "he": [
+        { "title": "בית המשפט הציבורי בטביליסי", "description": "המרכז הראשי לרישום נישואין רשמי והנפקת אפוסטיל מהיר." },
+        { "title": "טביליסי העתיקה והמרפסות המגולפות", "description": "סמטאות אותנטיות בסולולאקי, אבנותובאני ונריקאלה לצילומים טבעיים." },
+        { "title": "מרפסות התצפית של מטצמינדה", "description": "טקסים אינטימיים עם נוף פנורמי של העיר." },
+        { "title": "יקבי קאחתי ומצחתה", "description": "אחוזות יין וטירות היסטוריות לחתונות בוטיק ואירועי פרימיום." }
+      ],
+      "ar": [
+        { "title": "دار العدل في تبليسي", "description": "الجهة المركزية للتسجيل الرسمي للزواج وإصدار الأبوستيل المستعجل." },
+        { "title": "تبليسي القديمة والشرفات الخشبية", "description": "أزقة سولولاكي وأبانوتوباني وناريكالا لجلسات التصوير الأصيلة." },
+        { "title": "تراسات متاتسميندا البانورامية", "description": "حفلات حميمة بإطلالة خلابة على العاصمة." },
+        { "title": "مزارع كاخيتي ومتسخيتا", "description": "قصور وضياع نبيذ تاريخية للاحتفالات الحميمة وحفلات الزفاف الفاخرة." }
+      ]
+    },
+    "seo_title": {
+      "ru": "Регистрация брака и свадьба в Тбилиси от 800 € | Lady Neli",
+      "en": "Marriage Registration & Weddings in Tbilisi from 800 € | Lady Neli",
+      "de": "Heiraten und Hochzeit in Tiflis ab 800 € | Lady Neli",
+      "tr": "Tiflis'te Resmi Nikah ve Düğün 800 €'dan Başlayan | Lady Neli",
+      "ka": "ქორწინების რეგისტრაცია და ქორწილი თბილისში 800 €-დან | Lady Neli",
+      "he": "רישום נישואין וחתונה בטביליסי החל מ-800 € | Lady Neli",
+      "ar": "تسجيل الزواج والزفاف في تبليسي ابتداءً من 800 € | Lady Neli"
+    },
+    "seo_description": {
+      "ru": "Официальная регистрация брака в Тбилиси от 800 €: Дом Юстиции, 2 свидетеля, нотариальные переводы, апостиль и камерные церемонии под ключ с Lady Neli LLC.",
+      "en": "Official marriage registration in Tbilisi from 800 €: Public Service Hall, 2 witnesses, notarized translations, apostille, and intimate ceremonies with Lady Neli LLC.",
+      "de": "Offizielle Eheschließung in Tiflis ab 800 €: Public Service Hall, 2 Trauzeugen, notarielle Übersetzungen, Apostille und intime Zeremonien mit Lady Neli LLC.",
+      "tr": "Tiflis'te 800 €'dan başlayan resmi nikah: Adalet Evi, 2 şahit, noter tercümeleri, apostil ve Lady Neli LLC ile samimi törenler.",
+      "ka": "ოფიციალური ქორწინების რეგისტრაცია თბილისში 800 €-დან: იუსტიციის სახლი, 2 მოწმე, ნოტარიული თარგმანი, აპოსტილი და კამერული ცერემონიები Lady Neli LLC-სთან.",
+      "he": "רישום נישואין רשמי בטביליסי החל מ-800 €: בית המשפט הציבורי, 2 עדים, תרגומים נוטריוניים, אפוסטיל וטקסים אינטימיים עם Lady Neli LLC.",
+      "ar": "تسجيل الزواج الرسمي في تبليسي ابتداءً من 800 €: دار العدل، شاهدان، ترجمات موثقة، أبوستيل وحفلات حميمة مع Lady Neli LLC."
+    }
+  },
+  {
+    "slug": "batumi",
+    "crm_code": "Batumi",
+    "hero_image": "/images/content/catalog-batumi.webp",
+    "sort_order": 20,
+    "is_active": true,
+    "name": {
+      "ru": "Батуми",
+      "en": "Batumi",
+      "de": "Batumi",
+      "tr": "Batum",
+      "ka": "ბათუმი",
+      "he": "בטומי",
+      "ar": "باتومي"
+    },
+    "locative": {
+      "ru": "в Батуми",
+      "en": "in Batumi",
+      "de": "in Batumi",
+      "tr": "Batum'da",
+      "ka": "ბათუმში",
+      "he": "בבטומי",
+      "ar": "في باتومي"
+    },
+    "region": {
+      "ru": "Аджария · побережье Чёрного моря",
+      "en": "Adjara · Black Sea Coast",
+      "de": "Adscharien · Schwarzmeerküste",
+      "tr": "Acara · Karadeniz Kıyısı",
+      "ka": "აჭარა · შავი ზღვის სანაპირო",
+      "he": "אג׳ריה · חוף הים השחור",
+      "ar": "أجاريا · ساحل البحر الأسود"
+    },
+    "tagline": {
+      "ru": "Морское побережье · от 900 €",
+      "en": "Black Sea coastline · from 900 €",
+      "de": "Schwarzmeerküste · ab 900 €",
+      "tr": "Karadeniz kıyısı · 900 €'dan başlayan",
+      "ka": "შავი ზღვის სანაპირო · 900 €-დან",
+      "he": "חוף הים השחור · החל מ-900 €",
+      "ar": "ساحل البحر الأسود · ابتداءً من 900 €"
+    },
+    "intro": {
+      "ru": "Батуми позволяет совместить официальную регистрацию брака с отдыхом у Чёрного моря. Субтропический Ботанический сад, футуристическая набережная, морские закаты и камерные прибрежные террасы создают идеальную атмосферу для свадьбы вдвоём или с близкими.",
+      "en": "Batumi blends official marriage registration with a Black Sea coastal getaway. Its subtropical Botanical Garden, modern seaside boulevard, ocean sunsets, and intimate coastal terraces set the stage for an unforgettable elopement or small celebration.",
+      "de": "Batumi verbindet die offizielle Eheschließung mit Urlaub am Schwarzen Meer. Der subtropische Botanische Garten, die moderne Uferpromenade, Sonnenuntergänge am Meer und intime Küstenterrassen bieten die ideale Kulisse.",
+      "tr": "Batum, resmi nikahı Karadeniz kıyısında keyifli bir tatille birleştirir. Subtropikal Botanik Bahçesi, modern sahil bulvarı, gün batımları ve samimi kıyı terasları unutulmaz bir kutlama sunar.",
+      "ka": "ბათუმი აერთიანებს ოფიციალურ რეგისტრაციასა და დასვენებას შავი ზღვის სანაპიროზე. სუბტროპიკული ბოტანიკური ბაღი, თანამედროვე ბულვარი და ზღვის ხედები ქმნის იდეალურ ატმოსფეროს.",
+      "he": "בטומי משלבת רישום נישואין רשמי עם חופשה על חוף הים השחור. הגן הבוטני הסובטרופי, הטיילת המודרנית, שקיעות הים ומרפסות החוף האינטימיות יוצרים אווירה מושלמת.",
+      "ar": "تجمع باتومي بين تسجيل الزواج الرسمي وعطلة على ساحل البحر الأسود. تمنح الحديقة النباتية شبه الاستوائية والكورنيش العصري وغروب الشمس أجواءً مثالية لحفل زفاف حميم."
+    },
+    "route_advice": {
+      "ru": "Удобный прилёт напрямую в аэропорт Батуми (BUS) или трансфер из Кутаиси / Тбилиси. При планировании открытой церемонии у моря мы всегда заранее согласуем запасной вариант на случай прибрежной погоды.",
+      "en": "Convenient direct flights into Batumi Airport (BUS) or private transfer from Kutaisi or Tbilisi. For seaside outdoor ceremonies, we always confirm a weather backup plan in advance.",
+      "de": "Bequeme Direktflüge zum Flughafen Batumi (BUS) oder privater Transfer ab Kutaissi bzw. Tiflis. Für Zeremonien am Meer vereinbaren wir stets vorab einen Schlechtwetter-Plan.",
+      "tr": "Batum Havalimanı'na (BUS) direkt uçuş veya Kutaisi/Tiflis'ten özel transfer imkanı. Sahildeki açık hava törenleri için hava durumuna karşı yedek planı her zaman önceden netleştiriyoruz.",
+      "ka": "მოსახერხებელი ფრენა ბათუმის აეროპორტში (BUS) ან ტრანსფერი ქუთაისიდან / თბილისიდან. ზღვისპირა გასვლითი ცერემონიისთვის ყოველთვის წინასწარ ვგეგმავთ ამინდის სარეზერვო ვარიანტს.",
+      "he": "טיסה ישירה נוחה לשדה התעופה של בטומי (BUS) או העברה פרטית מקוטאיסי או טביליסי. לטקסי חוץ מול הים אנו תמיד מתאמים מראש תוכנית גיבוי למזג האוויר.",
+      "ar": "وصول مريح عبر مطار باتومي (BUS) أو نقل خاص من كوتايسي أو تبليسي. وللحفلات الخارجية على الساحل، نضع دائماً خطة بديلة مسبقة للطقس."
+    },
+    "places_json": {
+      "ru": [
+        { "title": "Дом Юстиции Батуми", "description": "Официальная регистрация брака с полным сопровождением координатора." },
+        { "title": "Батумский ботанический сад", "description": "Субтропические сады над морем — одна из самых живописных локаций Грузии." },
+        { "title": "Набережная Чёрного моря", "description": "Современная архитектура, закатные прогулки и панорамные фотосессии." },
+        { "title": "Прибрежные террасы и винодельни Аджарии", "description": "Уютные площадки для камерных ужинов и выездных церемоний." }
+      ],
+      "en": [
+        { "title": "Batumi Public Service Hall", "description": "Official marriage registration with full on-site coordinator support." },
+        { "title": "Batumi Botanical Garden", "description": "Subtropical gardens overlooking the Black Sea — an iconic ceremony backdrop." },
+        { "title": "Black Sea Promenade", "description": "Modern coastal architecture, sunset walks, and panoramic photography." },
+        { "title": "Coastal Terraces & Adjara Wineries", "description": "Intimate venues for seaside ceremonies and celebration dinners." }
+      ],
+      "de": [
+        { "title": "Public Service Hall Batumi", "description": "Offizielle Eheschließung mit voller Begleitung durch unsere Koordinatorin." },
+        { "title": "Botanischer Garten Batumi", "description": "Subtropische Gärten über dem Meer — eine der schönsten Kulissen Georgiens." },
+        { "title": "Schwarzmeer-Promenade", "description": "Moderne Architektur, Spaziergänge bei Sonnenuntergang und Panoramafotos." },
+        { "title": "Küstenterrassen & Weingüter Adschariens", "description": "Stimmungsvolle Locations für intime Abendessen und Zeremonien." }
+      ],
+      "tr": [
+        { "title": "Batum Adalet Evi", "description": "Yerel koordinatör eşliğinde resmi nikah tescili." },
+        { "title": "Batum Botanik Bahçesi", "description": "Karadeniz'e bakan subtropikal bahçelerde büyüleyici tören atmosferi." },
+        { "title": "Karadeniz Sahil Bulvarı", "description": "Modern mimari, gün batımı yürüyüşleri ve panoramik fotoğraf çekimleri." },
+        { "title": "Acara Kıyı Terasları ve Bağ Evleri", "description": "Samimi akşam yemekleri ve açık hava törenleri için seçkin mekanlar." }
+      ],
+      "ka": [
+        { "title": "ბათუმის იუსტიციის სახლი", "description": "ოფიციალური რეგისტრაცია კოორდინატორის სრული თანხლებით." },
+        { "title": "ბათუმის ბოტანიკური ბაღი", "description": "სუბტროპიკული ბაღები ზღვის ხედით — ერთ-ერთი ულამაზესი ლოკაცია." },
+        { "title": "შავი ზღვის ბულვარი", "description": "თანამედროვე არქიტექტურა და დაუვიწყარი ფოტოსესიები მზის ჩასვლისას." },
+        { "title": "აჭარის სანაპირო ტერასები და მარნები", "description": "მყუდრო სივრცეები გასვლითი ცერემონიებისა და ვახშმისთვის." }
+      ],
+      "he": [
+        { "title": "בית המשפט הציבורי בבטומי", "description": "רישום נישואין רשמי בליווי מלא של רכזת מקומית." },
+        { "title": "הגן הבוטני של בטומי", "description": "גנים סובטרופיים מעל הים — מהלוקיישנים היפים בגאורגיה." },
+        { "title": "טיילת הים השחור", "description": "אדריכלות מודרנית, הליכות שקיעה וצילומי פנורמה." },
+        { "title": "מרפסות חוף ויקבי אג׳ריה", "description": "מקומות אינטימיים לטקסי חוץ וארוחות חגיגיות." }
+      ],
+      "ar": [
+        { "title": "دار العدل في باتومي", "description": "تسجيل الزواج الرسمي بمرافقة كاملة من المنسق المحلي." },
+        { "title": "الحديقة النباتية في باتومي", "description": "حدائق شبه استوائية مطلة على البحر من أجمل مواقع جورجيا." },
+        { "title": "كورنيش البحر الأسود", "description": "عمارة عصرية ونزهات غروب الشمس وجلسات تصوير بانورامية." },
+        { "title": "تراسات الساحل ومزارع أجاريا", "description": "أماكن حميمة لحفلات العشاء والاحتفالات الخارجية." }
+      ]
+    },
+    "seo_title": {
+      "ru": "Регистрация брака и свадьба в Батуми от 900 € | Lady Neli",
+      "en": "Marriage Registration & Weddings in Batumi from 900 € | Lady Neli",
+      "de": "Heiraten und Hochzeit in Batumi ab 900 € | Lady Neli",
+      "tr": "Batum'da Resmi Nikah ve Düğün 900 €'dan Başlayan | Lady Neli",
+      "ka": "ქორწინების რეგისტრაცია და ქორწილი ბათუმში 900 €-დან | Lady Neli",
+      "he": "רישום נישואין וחתונה בבטומי החל מ-900 € | Lady Neli",
+      "ar": "تسجيل الزواج والزفاف في باتومي ابتداءً من 900 € | Lady Neli"
+    },
+    "seo_description": {
+      "ru": "Официальная регистрация брака и свадебные церемонии у Чёрного моря в Батуми от 900 €: Дом Юстиции, Ботанический сад, апостиль и сопровождение Lady Neli LLC.",
+      "en": "Official marriage registration and Black Sea ceremonies in Batumi from 900 €: Public Service Hall, Botanical Garden, apostille, and full support by Lady Neli LLC.",
+      "de": "Offizielle Eheschließung und Zeremonien am Schwarzen Meer in Batumi ab 900 €: Public Service Hall, Botanischer Garten, Apostille und Begleitung durch Lady Neli LLC.",
+      "tr": "Batum'da 900 €'dan başlayan resmi nikah ve Karadeniz törenleri: Adalet Evi, Botanik Bahçesi, apostil ve Lady Neli LLC koordinasyonu.",
+      "ka": "ოფიციალური ქორწინების რეგისტრაცია და ცერემონიები ბათუმში 900 €-დან: იუსტიციის სახლი, ბოტანიკური ბაღი, აპოსტილი და Lady Neli LLC-ის თანხლება.",
+      "he": "רישום נישואין רשמי וטקסים מול הים השחור בבטומי החל מ-900 €: בית המשפט הציבורי, הגן הבוטני, אפוסטיל וליווי מלא של Lady Neli LLC.",
+      "ar": "تسجيل الزواج الرسمي وحفلات الزفاف على البحر الأسود في باتومي ابتداءً من 900 €: دار العدل والحديقة النباتية والأبوستيل بمرافقة Lady Neli LLC."
+    }
+  },
+  {
+    "slug": "kutaisi",
+    "crm_code": "Kutaisi",
+    "hero_image": "/images/content/catalog-kutaisi.webp",
+    "sort_order": 30,
+    "is_active": true,
+    "name": {
+      "ru": "Кутаиси",
+      "en": "Kutaisi",
+      "de": "Kutaissi",
+      "tr": "Kutaisi",
+      "ka": "ქუთაისი",
+      "he": "קוטאיסי",
+      "ar": "كوتايسي"
+    },
+    "locative": {
+      "ru": "в Кутаиси",
+      "en": "in Kutaisi",
+      "de": "in Kutaissi",
+      "tr": "Kutaisi'de",
+      "ka": "ქუთაისში",
+      "he": "בקוטאיסי",
+      "ar": "في كوتايسي"
+    },
+    "region": {
+      "ru": "Имеретия · исторический центр · авиахаб WizzAir",
+      "en": "Imereti · Historic Center · WizzAir Hub",
+      "de": "Imeretien · Historisches Zentrum · WizzAir-Drehkreuz",
+      "tr": "İmereti · Tarihi Merkez · WizzAir Merkezi",
+      "ka": "იმერეთი · ისტორიული ცენტრი · WizzAir ავიაჰაბი",
+      "he": "אימרתי · מרכז היסטורי · מוקד טיסות WizzAir",
+      "ar": "إيميريتي · المركز التاريخي · محور طيران WizzAir"
+    },
+    "tagline": {
+      "ru": "Исторический центр Имеретии · от 850 €",
+      "en": "Historic heart of Imereti · from 850 €",
+      "de": "Historisches Zentrum Imeretiens · ab 850 €",
+      "tr": "İmereti'nin tarihi merkezi · 850 €'dan başlayan",
+      "ka": "იმერეთის ისტორიული ცენტრი · 850 €-დან",
+      "he": "הלב ההיסטורי של אימרתי · החל מ-850 €",
+      "ar": "القلب التاريخي لإيميريتي · ابتداءً من 850 €"
+    },
+    "intro": {
+      "ru": "Кутаиси — уютный исторический центр Имеретии и удобнейший авиахаб WizzAir для коротких поездок из Европы. Спокойный ритм города, собор Баграта, каньоны Окаце и Мартвили и быстрый процесс официальной регистрации без столичной суеты.",
+      "en": "Kutaisi is the charming historic center of Imereti and a convenient WizzAir hub for short trips from Europe. Enjoy a relaxed pace, Bagrati Cathedral, Okatse and Martvili Canyons, and smooth official registration without big-city rush.",
+      "de": "Kutaissi ist das charmante historische Zentrum Imeretiens und ein bequemes WizzAir-Drehkreuz für Kurzreisen aus Europa. Ruhige Atmosphäre, Bagrati-Kathedrale, Okatse- und Martvili-Canyons sowie unkomplizierte Trauung ohne Großstadttrubel.",
+      "tr": "Kutaisi, İmereti'nin tarihi merkezi ve Avrupa'dan kısa seyahatler için ideal bir WizzAir uçuş merkezidir. Sakin atmosferi, Bagrati Katedrali, Okatse ve Martvili kanyonları ile zahmetsiz resmi nikah imkanı sunar.",
+      "ka": "ქუთაისი იმერეთის მყუდრო ისტორიული ცენტრი და ევროპიდან მოკლე მოგზაურობებისთვის მოსახერხებელი WizzAir-ის ავიაჰაბია. მშვიდი რიტმი, ბაგრატის ტაძარი, ოკაცესა და მარტვილის კანიონები და კომფორტული რეგისტრაცია.",
+      "he": "קוטאיסי היא המרכז ההיסטורי הקסום של אימרתי ומוקד טיסות WizzAir נוח לנסיעות קצרות מאירופה. קצב רגוע, קתדרלת בגראטי, קניוני אוקצה ומרטווילי ורישום נישואין רשמי ונוח.",
+      "ar": "كوتايسي هي المركز التاريخي الهادئ لإيميريتي ومحور طيران WizzAir المريح للرحلات القصيرة من أوروبا. إيقاع هادئ وكاتدرائية باغراتي وأودية أوكاتسي ومارتفيلي مع تسجيل رسمي سلس."
+    },
+    "route_advice": {
+      "ru": "Идеально для короткого маршрута из городов Европы через международный аэропорт Кутаиси (KUT) — от терминала до центра всего 25–30 минут. Готовый комплект документов с апостилем можно получить лично или курьером.",
+      "en": "Ideal for short European flights into Kutaisi International Airport (KUT) — just 25–30 minutes from the city center. Apostilled documents can be collected in person or sent by courier.",
+      "de": "Ideal für Kurzreisen aus Europa über den Flughafen Kutaissi (KUT) — nur 25–30 Minuten bis ins Zentrum. Die apostillierten Urkunden werden persönlich übergeben oder per Kurier zugestellt.",
+      "tr": "Avrupa'dan Kutaisi Uluslararası Havalimanı'na (KUT) kısa uçuşlar için ideal — şehir merkezine sadece 25–30 dakika. Apostilli belgeler elden veya kurye ile teslim edilebilir.",
+      "ka": "იდეალურია ევროპიდან ქუთაისის საერთაშორისო აეროპორტში (KUT) მოკლე ფრენებისთვის — ცენტრამდე მხოლოდ 25–30 წუთია. აპოსტილირებული დოკუმენტები გადმოგეცემათ პირადად ან კურიერით.",
+      "he": "אידיאלי לטיסות קצרות מאירופה לשדה התעופה של קוטאיסי (KUT) — רק 25–30 דקות ממרכז העיר. את המסמכים עם האפוסטיל ניתן לקבל אישית או במשלוח שליחים.",
+      "ar": "مثالية للرحلات القصيرة من أوروبا عبر مطار كوتايسي الدولي (KUT) على بُعد 25–30 دقيقة فقط من وسط المدينة. يمكن استلام المستندات المصدّقة شخصياً أو بالبريد السريع."
+    },
+    "places_json": {
+      "ru": [
+        { "title": "Дом Юстиции Кутаиси", "description": "Спокойная официальная регистрация брака без очередей и суеты." },
+        { "title": "Исторический центр и собор Баграта", "description": "Виды на реку Риони, старинные улочки и тёплая атмосфера Имеретии." },
+        { "title": "Каньоны Окаце и Мартвили", "description": "Изумрудная вода, водопады и скалы для выразительной свадебной фотосессии." },
+        { "title": "Удобный авиахаб WizzAir (KUT)", "description": "Прямые рейсы из десятков городов Европы для короткой свадебной поездки." }
+      ],
+      "en": [
+        { "title": "Kutaisi Public Service Hall", "description": "Calm, unhurried official marriage registration with coordinator support." },
+        { "title": "Historic Center & Bagrati Cathedral", "description": "Views over the Rioni River, heritage streets, and Imeretian hospitality." },
+        { "title": "Okatse & Martvili Canyons", "description": "Emerald waters, waterfalls, and dramatic cliffs for memorable photography." },
+        { "title": "WizzAir Hub Airport (KUT)", "description": "Direct European routes making short marriage trips effortless." }
+      ],
+      "de": [
+        { "title": "Public Service Hall Kutaissi", "description": "Ruhige offizielle Trauung ohne Großstadthektik." },
+        { "title": "Altstadt & Bagrati-Kathedrale", "description": "Blick über den Fluss Rioni, historische Gassen und imeretische Gastfreundschaft." },
+        { "title": "Okatse- & Martvili-Canyons", "description": "Smaragdgrünes Wasser, Wasserfälle und Felsen für ausdrucksstarke Hochzeitsfotos." },
+        { "title": "WizzAir-Flughafen Kutaissi (KUT)", "description": "Direktflüge aus vielen europäischen Städten für kurze Hochzeitsreisen." }
+      ],
+      "tr": [
+        { "title": "Kutaisi Adalet Evi", "description": "Sakin ve kalabalıktan uzak resmi nikah tescili." },
+        { "title": "Tarihi Merkez ve Bagrati Katedrali", "description": "Rioni Nehri manzarası, tarihi sokaklar ve İmereti misafirperverliği." },
+        { "title": "Okatse ve Martvili Kanyonları", "description": "Zümrüt sular, şelaleler ve etkileyici düğün fotoğrafları." },
+        { "title": "WizzAir Uçuş Merkezi (KUT)", "description": "Avrupa'nın birçok şehrinden doğrudan uçuş kolaylığı." }
+      ],
+      "ka": [
+        { "title": "ქუთაისის იუსტიციის სახლი", "description": "მშვიდი ოფიციალური რეგისტრაცია ზედმეტი აურზაურის გარეშე." },
+        { "title": "ისტორიული ცენტრი და ბაგრატის ტაძარი", "description": "რიონის ხედები, ძველი ქუჩები და იმერული სტუმართმოყვარეობა." },
+        { "title": "ოკაცესა და მარტვილის კანიონები", "description": "ზურმუხტისფერი წყლები და კლდეები შთამბეჭდავი ფოტოსესიისთვის." },
+        { "title": "WizzAir-ის ავიაჰაბი (KUT)", "description": "პირდაპირი რეისები ევროპის ათობით ქალაქიდან." }
+      ],
+      "he": [
+        { "title": "בית המשפט הציבורי בקוטאיסי", "description": "רישום נישואין רשמי ורגוע ללא עומס." },
+        { "title": "המרכז ההיסטורי וקתדרלת בגראטי", "description": "נוף לנהר ריוני, סמטאות עתיקות ואירוח אימרתי חם." },
+        { "title": "קניוני אוקצה ומרטווילי", "description": "מי טורקיז, מפלים וצוקים לצילומי חתונה מרהיבים." },
+        { "title": "שדה התעופה WizzAir (KUT)", "description": "טיסות ישירות מעשרות ערים באירופה לנסיעה קצרה ונוחה." }
+      ],
+      "ar": [
+        { "title": "دار العدل في كوتايسي", "description": "تسجيل زواج رسمي هادئ دون ازدحام." },
+        { "title": "المركز التاريخي وكاتدرائية باغراتي", "description": "إطلالات على نهر ريوني وأزقة تاريخية وكرم ضيافة إيميريتي." },
+        { "title": "أودية أوكاتسي ومارتفيلي", "description": "مياه زمردية وشلالات وصخور لجلسات تصوير مميزة." },
+        { "title": "محور مطار WizzAir (KUT)", "description": "رحلات مباشرة من عشرات المدن الأوروبية لرحلة زواج قصيرة ومريحة." }
+      ]
+    },
+    "seo_title": {
+      "ru": "Регистрация брака и свадьба в Кутаиси от 850 € | Lady Neli",
+      "en": "Marriage Registration & Weddings in Kutaisi from 850 € | Lady Neli",
+      "de": "Heiraten und Hochzeit in Kutaissi ab 850 € | Lady Neli",
+      "tr": "Kutaisi'de Resmi Nikah ve Düğün 850 €'dan Başlayan | Lady Neli",
+      "ka": "ქორწინების რეგისტრაცია და ქორწილი ქუთაისში 850 €-დან | Lady Neli",
+      "he": "רישום נישואין וחתונה בקוטאיסי החל מ-850 € | Lady Neli",
+      "ar": "تسجيل الزواج والزفاف في كوتايسي ابتداءً من 850 € | Lady Neli"
+    },
+    "seo_description": {
+      "ru": "Официальная регистрация брака в Кутаиси от 850 €: Дом Юстиции, удобный авиахаб WizzAir, каньоны Имеретии, апостиль и полное сопровождение Lady Neli LLC.",
+      "en": "Official marriage registration in Kutaisi from 850 €: Public Service Hall, WizzAir hub convenience, Imereti canyons, apostille, and full support by Lady Neli LLC.",
+      "de": "Offizielle Eheschließung in Kutaissi ab 850 €: Public Service Hall, WizzAir-Anbindung, Canyons Imeretiens, Apostille und Begleitung durch Lady Neli LLC.",
+      "tr": "Kutaisi'de 850 €'dan başlayan resmi nikah: Adalet Evi, WizzAir ulaşım kolaylığı, İmereti kanyonları, apostil ve Lady Neli LLC desteği.",
+      "ka": "ოფიციალური ქორწინების რეგისტრაცია ქუთაისში 850 €-დან: იუსტიციის სახლი, WizzAir ავიაჰაბი, იმერეთის კანიონები, აპოსტილი და Lady Neli LLC.",
+      "he": "רישום נישואין רשמי בקוטאיסי החל מ-850 €: בית המשפט הציבורי, נגישות WizzAir, קניוני אימרתי, אפוסטיל וליווי מלא של Lady Neli LLC.",
+      "ar": "تسجيل الزواج الرسمي في كوتايسي ابتداءً من 850 €: دار العدل، سهولة الوصول عبر WizzAir، أودية إيميريتي، الأبوستيل ومرافقة Lady Neli LLC."
+    }
+  }
+]

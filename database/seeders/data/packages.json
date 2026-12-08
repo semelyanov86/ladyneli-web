@@ -1,0 +1,1009 @@
+[
+  {
+    "city_slug": "tbilisi",
+    "crm_code": "PKG-TBILISI-MIN",
+    "slug": "tbilisi-legal-minimum",
+    "tier": "legal_minimum",
+    "format": "registration",
+    "price_eur": 800,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 10,
+    "title": {
+      "ru": "Юридический минимум",
+      "en": "Legal Minimum",
+      "de": "Rechtliches Minimum",
+      "tr": "Yasal Minimum",
+      "ka": "იურიდიული მინიმუმი",
+      "he": "מינימום משפטי",
+      "ar": "الحد الأدنى القانوني"
+    },
+    "pitch": {
+      "ru": "Для пар, ценящих быстроту, конфиденциальность и официальный правовой статус без торжеств.",
+      "en": "For couples valuing speed, privacy, and official legal status without a formal celebration.",
+      "de": "Für Paare, die Schnelligkeit, Diskretion und offiziellen Rechtsstatus ohne Feier schätzen.",
+      "tr": "Tören olmadan hız, gizlilik ve resmi hukuki statü arayan çiftler için.",
+      "ka": "წყვილებისთვის, რომლებიც აფასებენ სისწრაფეს, კონფიდენციალურობას და ოფიციალურ სტატუსს.",
+      "he": "לזוגות המעריכים מהירות, פרטיות ומעמד משפטי רשמי ללא אירוע חגיגי.",
+      "ar": "للأزواج الذين يقدّرون السرعة والخصوصية والوضع القانوني الرسمي دون احتفال."
+    },
+    "description": {
+      "ru": "Предварительная проверка документов специалистом, нотариальный перевод паспортов на грузинский язык, подача заявления в Дом Юстиции Тбилиси, предоставление 2 официальных свидетелей, сопровождение на регистрации, получение свидетельства с одинарным апостилем и нотариальным переводом на английский или русский язык.",
+      "en": "Advance specialist document review, notarized Georgian passport translations, filing at the Tbilisi Public Service Hall, 2 official witnesses, on-site registration support, marriage certificate with single apostille, and notarized English or Russian translation.",
+      "de": "Vorabprüfung der Unterlagen durch Experten, notarielle georgische Passübersetzungen, Antragstellung im Public Service Hall Tiflis, 2 offizielle Trauzeugen, persönliche Begleitung, Heiratsurkunde mit Apostille sowie notarieller Übersetzung auf Englisch oder Russisch.",
+      "tr": "Uzman ön belge kontrolü, pasaportların Gürcüce noter onaylı tercümesi, Tiflis Adalet Evi başvurusu, 2 resmi şahit, nikah refakati, tek apostilli evlilik belgesi ve İngilizce/Rusça noter onaylı tercüme.",
+      "ka": "დოკუმენტების წინასწარი შემოწმება, პასპორტების ნოტარიული თარგმანი ქართულად, თბილისის იუსტიციის სახლში განაცხადის შეტანა, 2 ოფიციალური მოწმე, თანხლება რეგისტრაციაზე, მოწმობა აპოსტილით და ნოტარიული თარგმანით.",
+      "he": "בדיקת מסמכים מוקדמת, תרגום נוטריוני של הדרכונים לגאורגית, הגשת בקשה בבית המשפט הציבורי בטביליסי, 2 עדים רשמיים, ליווי ברישום, תעודת נישואין עם אפוסטיל ותרגום נוטריוני לאנגלית או רוסית.",
+      "ar": "فحص مسبق للمستندات، ترجمة موثقة لجوازات السفر إلى الجورجية، تقديم الطلب في دار العدل بتبليسي، شاهدان رسميان، مرافقة أثناء التسجيل، شهادة زواج بأبوستيل وترجمة موثقة إلى الإنجليزية أو الروسية."
+    },
+    "includes": {
+      "ru": [
+        "Предварительная проверка документов специалистом",
+        "Нотариальный перевод паспортов на грузинский язык",
+        "Подача заявления и запись в Дом Юстиции Тбилиси",
+        "Предоставление 2 официальных свидетелей",
+        "Личное сопровождение на регистрации брака",
+        "Свидетельство о браке с одинарным апостилем",
+        "Нотариальный перевод свидетельства на английский или русский язык"
+      ],
+      "en": [
+        "Specialist pre-arrival document review",
+        "Notarized passport translations into Georgian",
+        "Filing and scheduling at Tbilisi Public Service Hall",
+        "Two official witnesses provided",
+        "On-site coordinator during marriage registration",
+        "Official marriage certificate with single apostille",
+        "Notarized translation into English or Russian"
+      ],
+      "de": [
+        "Vorabprüfung aller Dokumente durch Fachberater",
+        "Notarielle Übersetzung der Reisepässe ins Georgische",
+        "Antragstellung im Public Service Hall Tiflis",
+        "Stellung von 2 offiziellen Trauzeugen",
+        "Persönliche Begleitung bei der Eheschließung",
+        "Heiratsurkunde mit einfacher Apostille",
+        "Notarielle Übersetzung ins Englische oder Russische"
+      ],
+      "tr": [
+        "Uzman ön belge incelemesi",
+        "Pasaportların Gürcüce noter onaylı tercümesi",
+        "Tiflis Adalet Evi başvuru ve randevu organizasyonu",
+        "2 resmi şahit temini",
+        "Nikah sırasında birebir refakat",
+        "Tek apostilli resmi evlilik belgesi",
+        "İngilizce veya Rusça noter onaylı tercüme"
+      ],
+      "ka": [
+        "დოკუმენტების წინასწარი შემოწმება სპეციალისტის მიერ",
+        "პასპორტების ნოტარიული თარგმანი ქართულ ენაზე",
+        "განაცხადის შეტანა თბილისის იუსტიციის სახლში",
+        "2 ოფიციალური მოწმის უზრუნველყოფა",
+        "პირადი თანხლება ქორწინების რეგისტრაციაზე",
+        "ქორწინების მოწმობა ერთჯერადი აპოსტილით",
+        "ნოტარიული თარგმანი ინგლისურ ან რუსულ ენაზე"
+      ],
+      "he": [
+        "בדיקת מסמכים מוקדמת על ידי מומחה",
+        "תרגום נוטריוני של דרכונים לגאורגית",
+        "הגשת בקשה ותיאום בבית המשפט הציבורי בטביליסי",
+        "אספקת 2 עדים רשמיים",
+        "ליווי אישי במעמד הרישום",
+        "תעודת נישואין רשמית עם אפוסטיל",
+        "תרגום נוטריוני לאנגלית או רוסית"
+      ],
+      "ar": [
+        "فحص مسبق للمستندات من قبل مختص",
+        "ترجمة موثقة لجوازات السفر إلى الجورجية",
+        "تقديم الطلب وحجز الموعد في دار العدل بتبليسي",
+        "توفير شاهدين رسميين",
+        "مرافقة شخصية أثناء التسجيل",
+        "شهادة زواج رسمية بأبوستيل",
+        "ترجمة موثقة إلى الإنجليزية أو الروسية"
+      ]
+    },
+    "note": {
+      "ru": "Фиксированная стоимость по договору без скрытых доплат. Срочный апостиль за 1 рабочий день доступен как допуслуга (150 €).",
+      "en": "Fixed contract pricing with zero hidden fees. 1-business-day urgent apostille is available as an add-on (150 €).",
+      "de": "Vertraglich fixierter Festpreis ohne versteckte Gebühren. Eil-Apostille (1 Werktag) optional für 150 € buchbar.",
+      "tr": "Sözleşmede sabit fiyat, gizli ücret yok. 1 iş gününde acil apostil ek hizmet olarak sunulur (150 €).",
+      "ka": "ფიქსირებული ფასი ხელშეკრულებით, ფარული ხარჯების გარეშე. დაჩქარებული აპოსტილი (1 დღე) — 150 €.",
+      "he": "מחיר קבוע בחוזה ללא עלויות נסתרות. אפוסטיל מהיר ביום עסקים אחד זמין כתוספת (150 €).",
+      "ar": "سعر ثابت في العقد دون رسوم خفية. يتوفر الأبوستيل المستعجل خلال يوم عمل واحد كخدمة إضافية (150 €)."
+    }
+  },
+  {
+    "city_slug": "tbilisi",
+    "crm_code": "PKG-TBILISI-CLASSIC",
+    "slug": "tbilisi-classic-for-two",
+    "tier": "classic_for_two",
+    "format": "ceremony",
+    "price_eur": 1450,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 20,
+    "title": {
+      "ru": "Классика для двоих",
+      "en": "Classic for Two",
+      "de": "Klassik zu zweit",
+      "tr": "İki Kişilik Klasik",
+      "ka": "კლასიკა ორისთვის",
+      "he": "קלאסיקה לשניים",
+      "ar": "كلاسيك لشخصين"
+    },
+    "pitch": {
+      "ru": "Для пар, желающих сохранить красоту и романтику дня росписи только для себя.",
+      "en": "For couples who want to keep the beauty and romance of their wedding day just for the two of them.",
+      "de": "Für Paare, die Schönheit und Romantik ihres Hochzeitstags ganz privat zu zweit erleben möchten.",
+      "tr": "Nikah gününün güzelliğini ve romantizmini yalnızca ikisi için yaşamak isteyen çiftler için.",
+      "ka": "წყვილებისთვის, რომლებსაც სურთ ქორწინების დღის რომანტიკა და სილამაზე მხოლოდ ორისთვის შეინახონ.",
+      "he": "לזוגות שרוצים לשמור את היופי והרומנטיקה של יום הנישואין רק לעצמם.",
+      "ar": "للأزواج الراغبين في الاستمتاع بجمال ورومانسية يوم الزفاف لهما فقط."
+    },
+    "description": {
+      "ru": "Всё из пакета «Юридический минимум» + персональный свадебный координатор на весь день, профессиональная фотосессия (2 часа по живописным локациям Старого Тбилиси), букет невесты и бутоньерка из свежих цветов, трансфер на комфортном седане.",
+      "en": "Everything in Legal Minimum plus a dedicated full-day wedding coordinator, 2-hour professional photo shoot in scenic Old Tbilisi locations, fresh bridal bouquet and boutonniere, and comfortable sedan transfers.",
+      "de": "Alles aus „Rechtliches Minimum“ plus persönliche Hochzeitskoordinatorin für den ganzen Tag, 2 Stunden professionelles Fotoshooting in der Altstadt von Tiflis, frischer Brautstrauß mit Anstecker sowie komfortabler Limousinen-Transfer.",
+      "tr": "Yasal Minimum paketindeki her şey + tam gün kişisel düğün koordinatörü, Eski Tiflis'te 2 saatlik profesyonel fotoğraf çekimi, taze gelin buketi ve yaka çiçeği, konforlu sedan transferi.",
+      "ka": "ყველაფერი „იურიდიული მინიმუმიდან“ + პერსონალური კოორდინატორი მთელი დღით, 2-საათიანი პროფესიონალური ფოტოსესია ძველ თბილისში, ცოცხალი ყვავილების თაიგული და კომფორტული სედანით ტრანსფერი.",
+      "he": "כל מה שבחבילת מינימום משפטי + רכזת חתונה אישית לכל היום, צילומי זוגיות מקצועיים (שעתיים בלוקיישנים של טביליסי העתיקה), זר כלה ודש מפרחים טריים והסעה ברכב סדאן נוח.",
+      "ar": "كل ما في باقة الحد الأدنى القانوني + منسق زفاف شخصي طوال اليوم، جلسة تصوير احترافية لمدة ساعتين في تبليسي القديمة، باقة عروس وبوتونير من الزهور الطبيعية ونقل بسيارة سيدان مريحة."
+    },
+    "includes": {
+      "ru": [
+        "Полный юридический блок пакета «Юридический минимум» (апостиль, переводы, 2 свидетеля)",
+        "Персональный свадебный координатор на весь день",
+        "Профессиональная фотосессия (2 часа по локациям Старого Тбилиси)",
+        "Букет невесты и бутоньерка из свежих сезонных цветов",
+        "Трансфер по маршруту дня на комфортном седане"
+      ],
+      "en": [
+        "Full Legal Minimum package (registration, 2 witnesses, apostille, notarized translation)",
+        "Dedicated personal wedding coordinator for the whole day",
+        "2-hour professional photo session across scenic Old Tbilisi",
+        "Fresh seasonal bridal bouquet and matching boutonniere",
+        "Comfortable sedan transfers throughout the wedding day"
+      ],
+      "de": [
+        "Kompletter Rechtsteil aus „Rechtliches Minimum“ (Trauung, 2 Zeugen, Apostille, Übersetzung)",
+        "Persönliche Hochzeitskoordinatorin für den gesamten Tag",
+        "2 Stunden professionelles Fotoshooting in der Altstadt von Tiflis",
+        "Brautstrauß und Anstecker aus frischen saisonalen Blumen",
+        "Komfortabler Limousinen-Transfer während des Tages"
+      ],
+      "tr": [
+        "Yasal Minimum paketinin tüm resmi işlemleri (nikah, 2 şahit, apostil, tercüme)",
+        "Tüm gün kişisel düğün koordinatörü",
+        "Eski Tiflis'in en güzel noktalarında 2 saatlik profesyonel fotoğraf çekimi",
+        "Taze mevsim çiçeklerinden gelin buketi ve yaka çiçeği",
+        "Gün boyu konforlu sedan araç transferi"
+      ],
+      "ka": [
+        "„იურიდიული მინიმუმის“ სრული პაკეტი (რეგისტრაცია, 2 მოწმე, აპოსტილი, თარგმანი)",
+        "პერსონალური საქორწილო კოორდინატორი მთელი დღით",
+        "2-საათიანი პროფესიონალური ფოტოსესია ძველ თბილისში",
+        "პატარძლის თაიგული და ბუტონიერი ცოცხალი ყვავილებით",
+        "ტრანსფერი კომფორტული სედანით"
+      ],
+      "he": [
+        "כל השירותים המשפטיים של מינימום משפטי (רישום, 2 עדים, אפוסטיל, תרגום)",
+        "רכזת חתונה אישית לכל היום",
+        "צילום מקצועי של שעתיים בטביליסי העתיקה",
+        "זר כלה ודש מפרחים עונתיים טריים",
+        "הסעות ברכב סדאן נוח לאורך היום"
+      ],
+      "ar": [
+        "الحزمة القانونية الكاملة من الحد الأدنى القانوني (التسجيل، شاهدان، أبوستيل، ترجمة)",
+        "منسق زفاف شخصي طوال اليوم",
+        "جلسة تصوير احترافية لمدة ساعتين في تبليسي القديمة",
+        "باقة عروس وبوتونير من الزهور الطبيعية الطازجة",
+        "نقل مريح بسيارة سيدان خلال يوم الزفاف"
+      ]
+    },
+    "note": {
+      "ru": "Самый популярный выбор для камерных свадеб вдвоём. Можно дополнить стилистом, дроном или ужином.",
+      "en": "Our most popular choice for intimate elopements. Easily enhanced with hair/makeup styling, drone footage, or dinner.",
+      "de": "Unsere beliebteste Wahl für romantische Trauungen zu zweit. Flexibel erweiterbar um Styling, Drohne oder Abendessen.",
+      "tr": "İki kişilik samimi düğünler için en çok tercih edilen paket. Saç-makyaj, drone veya akşam yemeği eklenebilir.",
+      "ka": "ყველაზე პოპულარული არჩევანი ორისთვის. შესაძლებელია სტილისტის, დრონის ან ვახშმის დამატება.",
+      "he": "הבחירה הפופולרית ביותר לחתונה אינטימית לשניים. ניתן להוסיף איפור ושיער, צילום רחפן או ארוחה חגיגית.",
+      "ar": "الخيار الأكثر شعبية لحفلات الزفاف الحميمة لشخصين. يمكن إضافة التجميل أو التصوير بالدرون أو عشاء احتفالي."
+    }
+  },
+  {
+    "city_slug": "tbilisi",
+    "crm_code": "PKG-TBILISI-INTIMATE",
+    "slug": "tbilisi-intimate-celebration",
+    "tier": "intimate_celebration",
+    "format": "wedding_day",
+    "price_eur": 2800,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 30,
+    "title": {
+      "ru": "Торжество в кругу близких",
+      "en": "Intimate Celebration",
+      "de": "Feier im engsten Kreis",
+      "tr": "Yakın Çevre Kutlaması",
+      "ka": "ზეიმი ახლობლების წრეში",
+      "he": "חגיגה בחיק המשפחה והחברים",
+      "ar": "احتفال حميم مع الأحبّة"
+    },
+    "pitch": {
+      "ru": "Для камерных свадеб с семьёй и близкими друзьями до 10–12 человек.",
+      "en": "For intimate weddings with family and closest friends (up to 10–12 guests).",
+      "de": "Für intime Hochzeiten mit Familie und engsten Freunden bis 10–12 Personen.",
+      "tr": "Aile ve en yakın dostlarla 10–12 kişiye kadar samimi düğünler için.",
+      "ka": "კამერული ქორწილებისთვის ოჯახთან და უახლოეს მეგობრებთან ერთად (10–12 სტუმრამდე).",
+      "he": "לחתונות אינטימיות עם משפחה וחברים קרובים עד 10–12 אורחים.",
+      "ar": "لحفلات الزفاف الحميمة مع العائلة والأصدقاء المقربين حتى 10–12 ضيفاً."
+    },
+    "description": {
+      "ru": "Полный юридический пакет, выездная церемония регистрации в загородном шато или историческом особняке, выездной регистратор, декор церемониальной арки живой флористикой, фото- и видеосъёмка (4 часа), свадебный координатор для пары и гостей, праздничный торт, трансфер для пары и гостей (до 10 человек).",
+      "en": "Full legal package, outdoor ceremony at a countryside chateau or historic mansion, on-site officiant, ceremony arch styled with fresh florals, 4 hours of photo and video coverage, coordinator for couple and guests, celebration cake, and transfers for up to 10 guests.",
+      "de": "Komplettes Rechtspaket, freie/mobile Trauung in einem Landschloss oder historischen Herrenhaus, mobiler Standesbeamter, Traubogen mit frischer Floristik, 4 Stunden Foto- und Videobegleitung, Koordinatorin für Paar & Gäste, Hochzeitstorte und Transfer für bis zu 10 Personen.",
+      "tr": "Tam yasal paket, bağ evinde veya tarihi konakta açık hava töreni, dış mekan nikah memuru, canlı çiçekli tören kemeri, 4 saatlik fotoğraf ve video çekimi, çift ve misafir koordinatörü, düğün pastası, 10 kişiye kadar transfer.",
+      "ka": "სრული იურიდიული პაკეტი, გასვლითი ცერემონია შატოში ან ისტორიულ სასახლეში, გასვლითი რეგისტრატორი, ცოცხალი ყვავილების თაღი, 4-საათიანი ფოტო და ვიდეო, კოორდინატორი, ტორტი და ტრანსფერი 10 სტუმრამდე.",
+      "he": "חבילה משפטית מלאה, טקס חוץ בשאטו או אחוזה היסטורית, עורך טקס חוץ, עיצוב חופה מפרחים חיים, 4 שעות צילום סטילס ווידאו, רכזת לזוג ולאורחים, עוגת חגיגה והסעות לעד 10 משתתפים.",
+      "ar": "الحزمة القانونية الكاملة، حفل خارجي في قصر ريفي أو فيلا تاريخية، مأذون خارجي، قوس زهور طبيعية، 4 ساعات تصوير فوتوغرافي وفيديو، منسق للزوجين والضيوف، كعكة زفاف ونقل حتى 10 أشخاص."
+    },
+    "includes": {
+      "ru": [
+        "Полный юридический цикл с апостилем и нотариальным переводом",
+        "Выездная церемония регистрации в загородном шато или историческом особняке",
+        "Выездной официальный регистратор",
+        "Декор церемониальной арки живой флористикой",
+        "Фото- и видеосъёмка (4 часа)",
+        "Свадебный координатор для пары и гостей",
+        "Праздничный свадебный торт",
+        "Трансфер для пары и гостей (до 10 человек)"
+      ],
+      "en": [
+        "Complete legal package with apostille and notarized translation",
+        "Outdoor ceremony at a countryside chateau or historic mansion",
+        "On-site official registrar",
+        "Ceremonial arch decorated with fresh florals",
+        "4 hours of professional photography and videography",
+        "Wedding coordinator managing both couple and guests",
+        "Artisan celebration wedding cake",
+        "Organized transfer for couple and up to 10 guests"
+      ],
+      "de": [
+        "Vollständiges Rechtspaket inkl. Apostille und notarieller Übersetzung",
+        "Außenzeremonie in einem Landschloss oder historischen Herrenhaus",
+        "Mobiler offizieller Standesbeamter",
+        "Traubogen mit frischer Blumendekoration",
+        "4 Stunden Foto- und Videobegleitung",
+        "Hochzeitskoordinatorin für Paar und Gäste",
+        "Festliche Hochzeitstorte",
+        "Transfer für Paar und Gäste (bis 10 Personen)"
+      ],
+      "tr": [
+        "Apostil ve noter tercümesi dahil tam yasal paket",
+        "Şatoda veya tarihi konakta açık hava töreni",
+        "Dış mekan resmi nikah memuru",
+        "Canlı çiçeklerle süslenmiş tören kemeri",
+        "4 saatlik profesyonel fotoğraf ve video çekimi",
+        "Çift ve misafirler için düğün koordinatörü",
+        "Kutlama pastası",
+        "Çift ve konuklar için transfer (10 kişiye kadar)"
+      ],
+      "ka": [
+        "სრული იურიდიული ციკლი აპოსტილით და ნოტარიული თარგმანით",
+        "გასვლითი ცერემონია შატოში ან ისტორიულ სასახლეში",
+        "გასვლითი რეგისტრატორი",
+        "ცერემონიის თაღის დეკორი ცოცხალი ყვავილებით",
+        "ფოტო და ვიდეოგადაღება (4 საათი)",
+        "საქორწილო კოორდინატორი წყვილისა და სტუმრებისთვის",
+        "საზეიმო საქორწილო ტორტი",
+        "ტრანსფერი წყვილისა და სტუმრებისთვის (10 ადამიანამდე)"
+      ],
+      "he": [
+        "תהליך משפטי מלא כולל אפוסטיל ותרגום נוטריוני",
+        "טקס חוץ באחוזה היסטורית או שאטו",
+        "עורך נישואין רשמי מחוץ למשרד",
+        "עיצוב חופה בפרחים חיים",
+        "4 שעות צילום סטילס ווידאו",
+        "רכזת חתונה לזוג ולאורחים",
+        "עוגת חתונה חגיגית",
+        "הסעה מאורגנת לזוג ולעד 10 אורחים"
+      ],
+      "ar": [
+        "إجراءات قانونية كاملة مع الأبوستيل والترجمة الموثقة",
+        "حفل خارجي في قصر ريفي أو منزل تاريخي",
+        "مسؤول تسجيل رسمي خارجي",
+        "تزيين قوس الحفل بالزهور الطبيعية",
+        "4 ساعات تصوير فوتوغرافي وفيديو",
+        "منسق زفاف للزوجين والضيوف",
+        "كعكة زفاف احتفالية",
+        "نقل منظم للزوجين والضيوف (حتى 10 أشخاص)"
+      ]
+    },
+    "note": {
+      "ru": "Аренда банкетного зала и меню праздничного ужина рассчитываются отдельно по выбранной площадке.",
+      "en": "Banquet dining menu and private restaurant buyout are quoted transparently based on your chosen venue.",
+      "de": "Menü und Gastronomie werden transparent nach gewählter Location abgestimmt.",
+      "tr": "Akşam yemeği menüsü seçilen mekana göre şeffaf şekilde ayrıca hesaplanır.",
+      "ka": "სადღესასწაულო ვახშმის მენიუ ითვლება არჩეული ლოკაციის მიხედვით.",
+      "he": "תפריט הארוחה החגיגית מתומחר בשקיפות בהתאם למקום שנבחר.",
+      "ar": "تُحتسب قائمة العشاء الاحتفالي بشفافية وفق الموقع المختار."
+    }
+  },
+  {
+    "city_slug": "tbilisi",
+    "crm_code": "PKG-TBILISI-PREMIUM",
+    "slug": "tbilisi-premium-turnkey",
+    "tier": "premium_turnkey",
+    "format": "wedding_day",
+    "price_eur": 4900,
+    "weekend_price_eur": null,
+    "price_is_from": true,
+    "processing_days": "1-4 business days",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 40,
+    "title": {
+      "ru": "Премиум под ключ",
+      "en": "Premium Turnkey",
+      "de": "Premium Komplettpaket",
+      "tr": "Premium Anahtar Teslim",
+      "ka": "პრემიუმი გასაღებით",
+      "he": "פרימיום הכל כלול",
+      "ar": "باقة بريميوم المتكاملة"
+    },
+    "pitch": {
+      "ru": "Для масштабных статусных свадеб в Кахетии или Мцхете с индивидуальной концепцией и бескомпромиссным сервисом.",
+      "en": "For bespoke luxury weddings in Kakheti or Mtskheta with custom design and uncompromising service.",
+      "de": "Für exklusive Hochzeiten in Kachetien oder Mzcheta mit individuellem Konzept und höchstem Serviceniveau.",
+      "tr": "Kaheti veya Mtsheta'da kişiye özel konsept ve eksiksiz hizmetle görkemli düğünler için.",
+      "ka": "მასშტაბური სტატუსური ქორწილებისთვის კახეთში ან მცხეთაში ინდივიდუალური კონცეფციით.",
+      "he": "לחתונות יוקרה בקאחתי או מצחתה עם קונספט אישי ושירות ללא פשרות.",
+      "ar": "لحفلات الزفاف الفاخرة في كاخيتي أو متسخيتا بتصميم خاص وخدمة استثنائية."
+    },
+    "description": {
+      "ru": "Индивидуальный дизайн-проект свадьбы (Кахетия / Мцхета), аренда винного поместья или замка, полный юридический цикл со срочным двойным апостилем, ведущий, музыкальное сопровождение (живой ансамбль), банкетная координация, стилист для невесты, полный съёмочный день (фото + дрон + рилсмейкер), премиум трансфер.",
+      "en": "Bespoke wedding design concept in Kakheti or Mtskheta, wine estate or castle venue, full legal cycle with urgent double apostille, master of ceremonies, live music ensemble, banquet coordination, bridal stylist, full-day media team (photo + drone + reels maker), and premium transfers.",
+      "de": "Individuelles Hochzeitsdesign in Kachetien oder Mzcheta, Weingut- oder Schlossmiete, komplettes Rechtspaket mit Eil-Doppelapostille, Moderator, Live-Ensemble, Bankettkoordination, Braut-Styling, ganztägiges Medien-Team (Foto + Drohne + Reels) und Premium-Transfer.",
+      "tr": "Kaheti veya Mtsheta'da kişiye özel düğün tasarımı, bağ evi veya şato kiralama, acil çift apostilli tam yasal süreç, sunucu, canlı müzik grubu, ziyafet koordinasyonu, gelin stilisti, tam gün medya ekibi (fotoğraf + drone + reels) ve premium transfer.",
+      "ka": "ინდივიდუალური დიზაინ-პროექტი (კახეთი / მცხეთა), მარნის ან სასახლის არენდა, სრული იურიდიული ციკლი სასწრაფო ორმაგი აპოსტილით, წამყვანი, ცოცხალი ანსამბლი, ბანკეტის კოორდინაცია, სტილისტი, სრული გადაღება (ფოტო + დრონი + რილსმეიქერი) და პრემიუმ ტრანსფერი.",
+      "he": "קונספט עיצובי אישי (קאחתי / מצחתה), שכירת אחוזת יין או טירה, הליך משפטי מלא עם אפוסטיל כפול מהיר, מנחה, הרכב מוזיקלי חי, תיאום אירוע, סטייליסטית לכלה, יום צילום מלא (סטילס + רחפן + רילס) והסעות פרימיום.",
+      "ar": "تصميم زفاف مخصص في كاخيتي أو متسخيتا، استئجار مزرعة نبيذ أو قلعة، إجراءات قانونية كاملة بأبوستيل مزدوج مستعجل، مقدم حفل، فرقة موسيقية حية، تنسيق المأدبة، مصففة عروس، يوم تصوير كامل (صور + درون + ريلز) ونقل فاخر."
+    },
+    "includes": {
+      "ru": [
+        "Индивидуальный дизайн-проект и концепция свадьбы (Кахетия / Мцхета)",
+        "Подбор и аренда винного поместья или исторического замка",
+        "Полный юридический цикл со срочным двойным апостилем",
+        "Профессиональный ведущий и живое музыкальное сопровождение",
+        "Банкетная координация и управление подрядчиками",
+        "Стилист для невесты (макияж и причёска с репетицией)",
+        "Полный съёмочный день: фотограф, аэросъёмка дроном и рилсмейкер",
+        "Премиум-трансфер для пары"
+      ],
+      "en": [
+        "Custom wedding design concept and styling (Kakheti / Mtskheta)",
+        "Wine estate or historic castle venue reservation",
+        "Complete legal cycle with urgent double apostille",
+        "Bilingual master of ceremonies and live musical ensemble",
+        "Full banquet and vendor production management",
+        "Bridal makeup and hair stylist including rehearsal",
+        "Full-day media coverage: photographer, 4K drone, and reels creator",
+        "Executive premium transfers for the couple"
+      ],
+      "de": [
+        "Individuelles Hochzeitskonzept und Design (Kachetien / Mzcheta)",
+        "Auswahl und Buchung eines Weinguts oder historischen Schlosses",
+        "Komplettes Rechtspaket mit Eil-Doppelapostille",
+        "Professioneller Moderator und Live-Musikensemble",
+        "Vollständige Bankett- und Dienstleisterkoordination",
+        "Braut-Styling (Make-up & Frisur inkl. Probe)",
+        "Ganztägige Medienbegleitung: Fotografie, 4K-Drohne & Reels",
+        "Premium-Transfer für das Brautpaar"
+      ],
+      "tr": [
+        "Kişiye özel düğün konsepti ve tasarımı (Kaheti / Mtsheta)",
+        "Bağ evi veya tarihi şato mekan kiralama",
+        "Acil çift apostilli eksiksiz yasal süreç",
+        "Profesyonel sunucu ve canlı müzik topluluğu",
+        "Tam ziyafet ve tedarikçi koordinasyonu",
+        "Gelin makyaj ve saç stilisti (prova dahil)",
+        "Tam gün çekim: fotoğrafçı, 4K drone ve reels uzmanı",
+        "Çift için VIP araç transferi"
+      ],
+      "ka": [
+        "ინდივიდუალური საქორწილო დიზაინ-პროექტი (კახეთი / მცხეთა)",
+        "ღვინის მამულის ან ისტორიული სასახლის არენდა",
+        "სრული იურიდიული ციკლი სასწრაფო ორმაგი აპოსტილით",
+        "წამყვანი და ცოცხალი მუსიკალური ანსამბლი",
+        "ბანკეტისა და პარტნიორების სრული კოორდინაცია",
+        "პატარძლის სტილისტი (მაკიაჟი და ვარცხნილობა რეპეტიციით)",
+        "სრული გადაღების დღე: ფოტო, 4K დრონი და რილსმეიქერი",
+        "პრემიუმ ტრანსფერი"
+      ],
+      "he": [
+        "עיצוב וקונספט חתונה בהתאמה אישית (קאחתי / מצחתה)",
+        "שכירת אחוזת יין או טירה היסטורית",
+        "הליך משפטי מלא עם אפוסטיל כפול מהיר",
+        "מנחה מקצועי והרכב מוזיקלי חי",
+        "תיאום מלא של הספקים והאירוע",
+        "סטייליסטית לכלה (איפור ושיער כולל ניסיון)",
+        "יום צילום מלא: צלם, רחפן 4K ויוצר רילס",
+        "הסעות פרימיום לזוג"
+      ],
+      "ar": [
+        "تصميم ومفهوم زفاف مخصص (كاخيتي / متسخيتا)",
+        "حجز مزرعة نبيذ أو قلعة تاريخية",
+        "دورة قانونية كاملة مع أبوستيل مزدوج مستعجل",
+        "مقدم حفل محترف وفرقة موسيقية حية",
+        "تنسيق كامل للمأدبة والموردين",
+        "خبيرة تجميل وتصفيف للعروس مع بروفة",
+        "يوم تصوير كامل: مصور ودرون 4K وصانع ريلز",
+        "نقل فاخر للزوجين"
+      ]
+    },
+    "note": {
+      "ru": "Итоговая смета зависит от числа гостей и выбранной усадьбы и фиксируется в договоре до начала подготовки.",
+      "en": "Final budget depends on guest count and estate selection and is fixed in your written contract prior to preparation.",
+      "de": "Das finale Budget richtet sich nach Gästezahl und Location und wird vorab vertraglich fixiert.",
+      "tr": "Nihai bütçe misafir sayısına ve seçilen mekana göre belirlenir ve hazırlık öncesi sözleşmede sabitlenir.",
+      "ka": "საბოლოო ბიუჯეტი დამოკიდებულია სტუმრების რაოდენობაზე და ფიქსირდება ხელშეკრულებაში.",
+      "he": "התקציב הסופי נקבע לפי מספר האורחים והאחוזה ומעוגן מראש בחוזה.",
+      "ar": "تعتمد الميزانية النهائية على عدد الضيوف والموقع وتُثبت كتابياً في العقد قبل البدء."
+    }
+  },
+  {
+    "city_slug": "batumi",
+    "crm_code": "PKG-BATUMI-MIN",
+    "slug": "batumi-legal-minimum",
+    "tier": "legal_minimum",
+    "format": "registration",
+    "price_eur": 900,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 50,
+    "title": {
+      "ru": "Юридический минимум — Батуми",
+      "en": "Legal Minimum — Batumi",
+      "de": "Rechtliches Minimum — Batumi",
+      "tr": "Yasal Minimum — Batum",
+      "ka": "იურიდიული მინიმუმი — ბათუმი",
+      "he": "מינימום משפטי — בטומי",
+      "ar": "الحد الأدنى القانوني — باتومي"
+    },
+    "pitch": {
+      "ru": "Официальная регистрация брака в Доме Юстиции Батуми с полным пакетом легализации.",
+      "en": "Official marriage registration at the Batumi Public Service Hall with full legalization package.",
+      "de": "Offizielle Eheschließung im Public Service Hall Batumi inklusive vollständiger Legalisierung.",
+      "tr": "Batum Adalet Evi'nde eksiksiz tasdik paketiyle resmi nikah tescili.",
+      "ka": "ოფიციალური ქორწინების რეგისტრაცია ბათუმის იუსტიციის სახლში სრული ლეგალიზაციით.",
+      "he": "רישום נישואין רשמי בבית המשפט הציבורי בבטומי עם חבילת לגליזציה מלאה.",
+      "ar": "تسجيل زواج رسمي في دار العدل بباتومي مع حزمة التصديق الكاملة."
+    },
+    "description": {
+      "ru": "Предварительная проверка документов специалистом, нотариальный перевод паспортов на грузинский язык, подача заявления в Дом Юстиции Батуми, предоставление 2 официальных свидетелей, сопровождение на регистрации, получение свидетельства с одинарным апостилем и нотариальным переводом на английский/русский.",
+      "en": "Pre-arrival document check, notarized Georgian passport translations, filing at Batumi Public Service Hall, 2 official witnesses, on-site registration support, marriage certificate with single apostille, and notarized translation into English or Russian.",
+      "de": "Vorabprüfung der Unterlagen, notarielle georgische Passübersetzungen, Einreichung im Public Service Hall Batumi, 2 offizielle Trauzeugen, persönliche Begleitung, Heiratsurkunde mit Apostille und notarieller Übersetzung.",
+      "tr": "Ön belge kontrolü, Gürcüce noter onaylı pasaport tercümesi, Batum Adalet Evi başvurusu, 2 resmi şahit, nikah refakati, apostilli evlilik belgesi ve noter onaylı tercüme.",
+      "ka": "დოკუმენტების წინასწარი შემოწმება, პასპორტების ნოტარიული თარგმანი, განაცხადი ბათუმის იუსტიციის სახლში, 2 მოწმე, თანხლება, მოწმობა აპოსტილით და ნოტარიული თარგმანით.",
+      "he": "בדיקת מסמכים מוקדמת, תרגום נוטריוני של דרכונים לגאורגית, הגשה בבית המשפט הציבורי בבטומי, 2 עדים רשמיים, ליווי ברישום, תעודה עם אפוסטיל ותרגום נוטריוני.",
+      "ar": "فحص مسبق للمستندات، ترجمة موثقة للجوازات، تقديم الطلب في دار العدل بباتومي، شاهدان رسميان، مرافقة أثناء التسجيل، شهادة زواج بأبوستيل وترجمة موثقة."
+    },
+    "includes": {
+      "ru": [
+        "Предварительная проверка документов специалистом",
+        "Нотариальный перевод паспортов на грузинский язык",
+        "Подача заявления в Дом Юстиции Батуми",
+        "Предоставление 2 официальных свидетелей",
+        "Личное сопровождение координатора на регистрации",
+        "Свидетельство о браке с одинарным апостилем",
+        "Нотариальный перевод свидетельства на английский или русский язык"
+      ],
+      "en": [
+        "Specialist pre-arrival document check",
+        "Notarized Georgian passport translations",
+        "Filing at Batumi Public Service Hall",
+        "Two official witnesses included",
+        "Personal coordinator at registration",
+        "Marriage certificate with single apostille",
+        "Notarized translation into English or Russian"
+      ],
+      "de": [
+        "Vorabprüfung aller Dokumente",
+        "Notarielle Passübersetzungen ins Georgische",
+        "Einreichung im Public Service Hall Batumi",
+        "2 offizielle Trauzeugen inklusive",
+        "Persönliche Begleitung am Trauungstag",
+        "Heiratsurkunde mit einfacher Apostille",
+        "Notarielle Übersetzung ins Englische oder Russische"
+      ],
+      "tr": [
+        "Uzman ön belge kontrolü",
+        "Gürcüce noter onaylı pasaport tercümesi",
+        "Batum Adalet Evi başvurusu",
+        "2 resmi şahit dahil",
+        "Kişisel koordinatör eşliği",
+        "Tek apostilli evlilik belgesi",
+        "İngilizce veya Rusça noter onaylı tercüme"
+      ],
+      "ka": [
+        "დოკუმენტების წინასწარი შემოწმება",
+        "პასპორტების ნოტარიული თარგმანი ქართულად",
+        "განაცხადის შეტანა ბათუმის იუსტიციის სახლში",
+        "2 ოფიციალური მოწმე",
+        "კოორდინატორის პირადი თანხლება",
+        "ქორწინების მოწმობა აპოსტილით",
+        "ნოტარიული თარგმანი ინგლისურ ან რუსულ ენაზე"
+      ],
+      "he": [
+        "בדיקת מסמכים מוקדמת",
+        "תרגום נוטריוני של דרכונים לגאורגית",
+        "הגשה בבית המשפט הציבורי בבטומי",
+        "2 עדים רשמיים כלולים",
+        "ליווי אישי של רכזת",
+        "תעודת נישואין עם אפוסטיל",
+        "תרגום נוטריוני לאנגלית או רוסית"
+      ],
+      "ar": [
+        "فحص مسبق للمستندات",
+        "ترجمة موثقة للجوازات إلى الجورجية",
+        "تقديم الطلب في دار العدل بباتومي",
+        "توفير شاهدين رسميين",
+        "مرافقة شخصية من المنسق",
+        "شهادة زواج بأبوستيل",
+        "ترجمة موثقة إلى الإنجليزية أو الروسية"
+      ]
+    },
+    "note": {
+      "ru": "Фиксированная стоимость 900 € в договоре. Удобно совмещать с отдыхом на Чёрном море.",
+      "en": "Fixed 900 € contract price. Ideal to combine with a Black Sea coastal holiday.",
+      "de": "Vertraglich fixierter Preis von 900 €. Ideal kombinierbar mit Urlaub am Schwarzen Meer.",
+      "tr": "Sözleşmede sabit 900 € fiyat. Karadeniz tatiliyle birleştirmek için ideal.",
+      "ka": "ფიქსირებული 900 € ხელშეკრულებით. მოსახერხებელია შავი ზღვის დასვენებასთან შესათავსებლად.",
+      "he": "מחיר קבוע של 900 € בחוזה. אידיאלי לשילוב עם חופשה בים השחור.",
+      "ar": "سعر ثابت 900 € في العقد. مثالي للجمع مع عطلة على البحر الأسود."
+    }
+  },
+  {
+    "city_slug": "batumi",
+    "crm_code": "PKG-BATUMI-CLASSIC",
+    "slug": "batumi-classic-for-two",
+    "tier": "classic_for_two",
+    "format": "ceremony",
+    "price_eur": 1550,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 60,
+    "title": {
+      "ru": "Классика для двоих — Батуми",
+      "en": "Classic for Two — Batumi",
+      "de": "Klassik zu zweit — Batumi",
+      "tr": "İki Kişilik Klasik — Batum",
+      "ka": "კლასიკა ორისთვის — ბათუმი",
+      "he": "קלאסיקה לשניים — בטומי",
+      "ar": "كلاسيك لشخصين — باتومي"
+    },
+    "pitch": {
+      "ru": "Романтический день росписи для двоих у Чёрного моря с фотосессией и букетом.",
+      "en": "A romantic registration day for two by the Black Sea with photo session and fresh florals.",
+      "de": "Romantischer Hochzeitstag zu zweit am Schwarzen Meer mit Fotoshooting und Floristik.",
+      "tr": "Karadeniz kıyısında fotoğraf çekimi ve taze çiçeklerle iki kişilik romantik nikah günü.",
+      "ka": "რომანტიკული ქორწინების დღე ორისთვის შავი ზღვის სანაპიროზე ფოტოსესიით და თაიგულით.",
+      "he": "יום נישואין רומנטי לשניים מול הים השחור עם צילומים ופרחים טריים.",
+      "ar": "يوم زواج رومانسي لشخصين على البحر الأسود مع جلسة تصوير وزهور طبيعية."
+    },
+    "description": {
+      "ru": "Всё из пакета «Юридический минимум — Батуми» + персональный свадебный координатор на весь день, профессиональная фотосессия (2 часа на побережье Чёрного моря, набережной или в Ботаническом саду), букет невесты и бутоньерка из свежих цветов, трансфер на комфортном седане.",
+      "en": "Everything in Legal Minimum — Batumi plus a dedicated full-day wedding coordinator, 2-hour photo session along the Black Sea coast, promenade, or Botanical Garden, fresh bridal bouquet and boutonniere, and comfortable sedan transfers.",
+      "de": "Alles aus „Rechtliches Minimum — Batumi“ plus persönliche Koordinatorin für den ganzen Tag, 2 Stunden Fotoshooting an der Küste, Promenade oder im Botanischen Garten, frischer Brautstrauß mit Anstecker und komfortabler Transfer.",
+      "tr": "Yasal Minimum — Batum kapsamındaki her şey + tam gün koordinatör, Karadeniz kıyısı, bulvar veya Botanik Bahçesi'nde 2 saatlik fotoğraf çekimi, taze gelin buketi ve yaka çiçeği, konforlu sedan transferi.",
+      "ka": "ყველაფერი „იურიდიული მინიმუმი — ბათუმიდან“ + პერსონალური კოორდინატორი, 2-საათიანი ფოტოსესია სანაპიროზე ან ბოტანიკურ ბაღში, ცოცხალი თაიგული და კომფორტული ტრანსფერი.",
+      "he": "כל חבילת מינימום משפטי — בטומי + רכזת אישית לכל היום, צילום של שעתיים בחוף, בטיילת או בגן הבוטני, זר כלה ודש מפרחים טריים והסעה נוחה.",
+      "ar": "كل ما في الحد الأدنى القانوني — باتومي + منسق شخصي طوال اليوم، جلسة تصوير لساعتين على الساحل أو الكورنيش أو الحديقة النباتية، باقة عروس وبوتونير ونقل مريح."
+    },
+    "includes": {
+      "ru": [
+        "Полный юридический блок «Юридический минимум — Батуми»",
+        "Персональный свадебный координатор на весь день",
+        "Профессиональная фотосессия (2 часа: побережье, набережная или Ботанический сад)",
+        "Букет невесты и бутоньерка из свежих цветов",
+        "Трансфер на комфортном седане по маршруту дня"
+      ],
+      "en": [
+        "Full Legal Minimum — Batumi package",
+        "Dedicated personal coordinator for the whole day",
+        "2-hour professional photo session (seaside, promenade, or Botanical Garden)",
+        "Fresh bridal bouquet and boutonniere",
+        "Comfortable sedan transfers throughout the day"
+      ],
+      "de": [
+        "Komplettes Paket „Rechtliches Minimum — Batumi“",
+        "Persönliche Koordinatorin für den gesamten Tag",
+        "2 Stunden Fotoshooting (Küste, Promenade oder Botanischer Garten)",
+        "Frischer Brautstrauß und Anstecker",
+        "Komfortabler Limousinen-Transfer"
+      ],
+      "tr": [
+        "Tam Yasal Minimum — Batum paketi",
+        "Tüm gün kişisel koordinatör",
+        "2 saatlik profesyonel fotoğraf çekimi (sahil, bulvar veya Botanik Bahçesi)",
+        "Taze gelin buketi ve yaka çiçeği",
+        "Gün boyu konforlu sedan transferi"
+      ],
+      "ka": [
+        "„იურიდიული მინიმუმი — ბათუმის“ სრული პაკეტი",
+        "პერსონალური კოორდინატორი მთელი დღით",
+        "2-საათიანი პროფესიონალური ფოტოსესია (სანაპირო ან ბოტანიკური ბაღი)",
+        "ცოცხალი ყვავილების თაიგული და ბუტონიერი",
+        "ტრანსფერი კომფორტული სედანით"
+      ],
+      "he": [
+        "חבילת מינימום משפטי — בטומי המלאה",
+        "רכזת אישית לכל היום",
+        "2 שעות צילום מקצועי (חוף הים, הטיילת או הגן הבוטני)",
+        "זר כלה ודש מפרחים טריים",
+        "הסעות ברכב סדאן נוח"
+      ],
+      "ar": [
+        "حزمة الحد الأدنى القانوني — باتومي الكاملة",
+        "منسق شخصي طوال اليوم",
+        "جلسة تصوير احترافية لساعتين (الساحل أو الكورنيش أو الحديقة النباتية)",
+        "باقة عروس وبوتونير من الزهور الطبيعية",
+        "نقل مريح بسيارة سيدان"
+      ]
+    },
+    "note": {
+      "ru": "Фиксированная стоимость 1 550 €. Легко дополняется аэросъёмкой с дрона (200 €) и стилистом (220 €).",
+      "en": "Fixed 1,550 € price. Easily upgraded with 4K drone video (200 €) or bridal styling (220 €).",
+      "de": "Festpreis 1.550 €. Ideal ergänzbar mit 4K-Drohnenvideo (200 €) oder Braut-Styling (220 €).",
+      "tr": "Sabit 1.550 € fiyat. 4K drone çekimi (200 €) veya gelin saç-makyaj (220 €) ile genişletilebilir.",
+      "ka": "ფიქსირებული 1 550 €. შესაძლებელია დრონით გადაღების (200 €) ან სტილისტის (220 €) დამატება.",
+      "he": "מחיר קבוע 1,550 €. ניתן לשדרג בצילום רחפן 4K (200 €) או איפור ושיער (220 €).",
+      "ar": "سعر ثابت 1,550 €. يمكن ترقيتها بتصوير درون 4K (200 €) أو تجميل العروس (220 €)."
+    }
+  },
+  {
+    "city_slug": "batumi",
+    "crm_code": "PKG-BATUMI-COAST",
+    "slug": "batumi-coastal-ceremony",
+    "tier": "intimate_celebration",
+    "format": "wedding_day",
+    "price_eur": 2800,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 70,
+    "title": {
+      "ru": "Церемония у моря — Батуми",
+      "en": "Coastal Ceremony — Batumi",
+      "de": "Zeremonie am Meer — Batumi",
+      "tr": "Deniz Kenarı Töreni — Batum",
+      "ka": "ცერემონია ზღვასთან — ბათუმი",
+      "he": "טקס מול הים — בטומי",
+      "ar": "حفل على البحر — باتومي"
+    },
+    "pitch": {
+      "ru": "Выездная церемония на побережье Чёрного моря или в Ботаническом саду для пары и близких (до 10 гостей).",
+      "en": "Outdoor ceremony by the Black Sea or in Batumi Botanical Garden for the couple and up to 10 guests.",
+      "de": "Außenzeremonie am Schwarzen Meer oder im Botanischen Garten für das Paar und bis zu 10 Gäste.",
+      "tr": "Karadeniz kıyısında veya Botanik Bahçesi'nde çift ve 10 konuğa kadar açık hava töreni.",
+      "ka": "გასვლითი ცერემონია შავი ზღვის სანაპიროზე ან ბოტანიკურ ბაღში წყვილისა და 10 სტუმრამდე.",
+      "he": "טקס חוץ מול הים השחור או בגן הבוטני בבטומי לזוג ולעד 10 אורחים.",
+      "ar": "حفل خارجي على شاطئ البحر الأسود أو في الحديقة النباتية بباتومي للزوجين وحتى 10 ضيوف."
+    },
+    "description": {
+      "ru": "Полный юридический пакет в Батуми, выездная церемония бракосочетания у Чёрного моря или в субтропическом Ботаническом саду, выездной регистратор, декор церемониальной арки живой флористикой, фото- и видеосъёмка (4 часа), свадебный координатор для пары и гостей, праздничный торт, трансфер для пары и гостей (до 10 человек).",
+      "en": "Full legal package in Batumi, seaside or Botanical Garden outdoor ceremony, on-site officiant, live floral ceremony arch, 4 hours of photo and video coverage, wedding coordinator for couple and guests, celebration cake, and group transfers up to 10 people.",
+      "de": "Komplettes Rechtspaket in Batumi, Zeremonie am Meer oder im Botanischen Garten, mobiler Standesbeamter, frischer Blumenbogen, 4 Stunden Foto- und Videobegleitung, Koordinatorin für Paar und Gäste, Torte und Transfer für bis zu 10 Personen.",
+      "tr": "Batum'da tam yasal paket, deniz kıyısı veya Botanik Bahçesi açık hava töreni, dış mekan memuru, canlı çiçekli kemer, 4 saatlik fotoğraf-video çekimi, koordinatör, kutlama pastası ve 10 kişiye kadar transfer.",
+      "ka": "სრული იურიდიული პაკეტი ბათუმში, გასვლითი ცერემონია ზღვასთან ან ბოტანიკურ ბაღში, რეგისტრატორი, ცოცხალი ყვავილების თაღი, 4-საათიანი ფოტო და ვიდეო, კოორდინატორი, ტორტი და ტრანსფერი 10 სტუმრამდე.",
+      "he": "חבילה משפטית מלאה בבטומי, טקס חוץ מול הים או בגן הבוטני, עורך טקס, חופת פרחים חיים, 4 שעות צילום ווידאו, רכזת לזוג ולאורחים, עוגה חגיגית והסעות לעד 10 משתתפים.",
+      "ar": "الحزمة القانونية الكاملة في باتومي، حفل خارجي على البحر أو في الحديقة النباتية، مأذون خارجي، قوس زهور طبيعية، 4 ساعات تصوير فوتوغرافي وفيديو، منسق، كعكة زفاف ونقل حتى 10 أشخاص."
+    },
+    "includes": {
+      "ru": [
+        "Полный юридический цикл в Батуми с апостилем и переводом",
+        "Выездная церемония у Чёрного моря или в Ботаническом саду",
+        "Выездной официальный регистратор",
+        "Арка с декором из живой сезонной флористики",
+        "Фото- и видеосъёмка (4 часа)",
+        "Свадебный координатор для пары и гостей",
+        "Праздничный торт и трансфер до 10 человек"
+      ],
+      "en": [
+        "Full Batumi legal cycle with apostille and notarized translation",
+        "Outdoor ceremony by the Black Sea or Botanical Garden",
+        "On-site official registrar",
+        "Ceremonial arch with live seasonal florals",
+        "4 hours of photo and video coverage",
+        "Coordinator for couple and guests",
+        "Celebration cake and transfers for up to 10 guests"
+      ],
+      "de": [
+        "Vollständiger Rechtsteil in Batumi inkl. Apostille und Übersetzung",
+        "Zeremonie am Schwarzen Meer oder im Botanischen Garten",
+        "Mobiler Standesbeamter",
+        "Traubogen mit frischer saisonaler Floristik",
+        "4 Stunden Foto- und Videobegleitung",
+        "Koordinatorin für Paar und Gäste",
+        "Hochzeitstorte und Transfer bis 10 Personen"
+      ],
+      "tr": [
+        "Apostil ve tercüme dahil Batum tam yasal süreç",
+        "Karadeniz kıyısında veya Botanik Bahçesi'nde açık hava töreni",
+        "Dış mekan resmi nikah memuru",
+        "Canlı mevsim çiçekleriyle tören kemeri",
+        "4 saatlik fotoğraf ve video çekimi",
+        "Çift ve konuk koordinatörü",
+        "Kutlama pastası ve 10 kişiye kadar transfer"
+      ],
+      "ka": [
+        "სრული იურიდიული ციკლი ბათუმში აპოსტილით და თარგმანით",
+        "გასვლითი ცერემონია ზღვასთან ან ბოტანიკურ ბაღში",
+        "გასვლითი რეგისტრატორი",
+        "ცოცხალი სეზონური ყვავილების თაღი",
+        "ფოტო და ვიდეოგადაღება (4 საათი)",
+        "კოორდინატორი წყვილისა და სტუმრებისთვის",
+        "საზეიმო ტორტი და ტრანსფერი 10 ადამიანამდე"
+      ],
+      "he": [
+        "תהליך משפטי מלא בבטומי כולל אפוסטיל ותרגום",
+        "טקס חוץ מול הים השחור או בגן הבוטני",
+        "עורך נישואין רשמי",
+        "חופה מעוצבת בפרחים עונתיים חיים",
+        "4 שעות צילום סטילס ווידאו",
+        "רכזת לזוג ולאורחים",
+        "עוגה חגיגית והסעות לעד 10 אורחים"
+      ],
+      "ar": [
+        "إجراءات قانونية كاملة في باتومي مع الأبوستيل والترجمة",
+        "حفل خارجي على البحر الأسود أو في الحديقة النباتية",
+        "مأذون رسمي خارجي",
+        "قوس حفل مزين بالزهور الطبيعية الموسمية",
+        "4 ساعات تصوير فوتوغرافي وفيديو",
+        "منسق للزوجين والضيوف",
+        "كعكة احتفالية ونقل حتى 10 أشخاص"
+      ]
+    },
+    "note": {
+      "ru": "Мы всегда заранее согласуем запасную крытую площадку на случай прибрежной погоды.",
+      "en": "We always confirm a covered backup venue in advance in case of coastal weather changes.",
+      "de": "Ein überdachter Schlechtwetter-Plan wird stets im Voraus verbindlich abgestimmt.",
+      "tr": "Kıyı hava koşullarına karşı kapalı yedek mekan planı her zaman önceden belirlenir.",
+      "ka": "სანაპირო ამინდის გათვალისწინებით ყოველთვის წინასწარ თანხმდება დახურული სარეზერვო ლოკაცია.",
+      "he": "אנו מתאמים מראש לוקיישן גיבוי מקורה למקרה של שינוי במזג האוויר החופי.",
+      "ar": "نؤكد دائماً موقعاً بديلاً مغطى مسبقاً تحسباً لتقلبات الطقس الساحلي."
+    }
+  },
+  {
+    "city_slug": "kutaisi",
+    "crm_code": "PKG-KUTAISI-MIN",
+    "slug": "kutaisi-legal-minimum",
+    "tier": "legal_minimum",
+    "format": "registration",
+    "price_eur": 850,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 80,
+    "title": {
+      "ru": "Юридический минимум — Кутаиси",
+      "en": "Legal Minimum — Kutaisi",
+      "de": "Rechtliches Minimum — Kutaissi",
+      "tr": "Yasal Minimum — Kutaisi",
+      "ka": "იურიდიული მინიმუმი — ქუთაისი",
+      "he": "מינימום משפטי — קוטאיסי",
+      "ar": "الحد الأدنى القانوني — كوتايسي"
+    },
+    "pitch": {
+      "ru": "Быстрая и спокойная официальная регистрация в Кутаиси — идеально для короткого перелёта WizzAir.",
+      "en": "Calm, efficient official registration in Kutaisi — ideal for a short WizzAir flight from Europe.",
+      "de": "Ruhige, effiziente Eheschließung in Kutaissi — ideal für kurze WizzAir-Reisen aus Europa.",
+      "tr": "Avrupa'dan kısa WizzAir uçuşları için ideal, sakin ve hızlı Kutaisi resmi nikah paketi.",
+      "ka": "მშვიდი და სწრაფი ოფიციალური რეგისტრაცია ქუთაისში — იდეალურია WizzAir-ის მოკლე ფრენისთვის.",
+      "he": "רישום נישואין רשמי, שקט ויעיל בקוטאיסי — אידיאלי לטיסות WizzAir קצרות מאירופה.",
+      "ar": "تسجيل زواج رسمي هادئ وسريع في كوتايسي — مثالي لرحلات WizzAir القصيرة من أوروبا."
+    },
+    "description": {
+      "ru": "Предварительная проверка документов специалистом, нотариальный перевод паспортов на грузинский язык, подача заявления в Дом Юстиции Кутаиси, предоставление 2 официальных свидетелей, сопровождение на регистрации, получение свидетельства с одинарным апостилем и нотариальным переводом на английский/русский.",
+      "en": "Pre-arrival document check, notarized Georgian passport translations, filing at Kutaisi Public Service Hall, 2 official witnesses, on-site registration support, marriage certificate with single apostille, and notarized translation into English or Russian.",
+      "de": "Vorabprüfung der Dokumente, notarielle georgische Passübersetzungen, Einreichung im Public Service Hall Kutaissi, 2 offizielle Trauzeugen, persönliche Begleitung, Heiratsurkunde mit Apostille und notarieller Übersetzung.",
+      "tr": "Ön belge kontrolü, Gürcüce noter onaylı pasaport tercümesi, Kutaisi Adalet Evi başvurusu, 2 resmi şahit, nikah refakati, apostilli evlilik belgesi ve noter onaylı tercüme.",
+      "ka": "დოკუმენტების წინასწარი შემოწმება, პასპორტების ნოტარიული თარგმანი, განაცხადი ქუთაისის იუსტიციის სახლში, 2 მოწმე, თანხლება, მოწმობა აპოსტილით და ნოტარიული თარგმანით.",
+      "he": "בדיקת מסמכים מוקדמת, תרגום נוטריוני של דרכונים לגאורגית, הגשה בבית המשפט הציבורי בקוטאיסי, 2 עדים רשמיים, ליווי ברישום, תעודה עם אפוסטיל ותרגום נוטריוני.",
+      "ar": "فحص مسبق للمستندات، ترجمة موثقة للجوازات، تقديم الطلب في دار العدل بكوتايسي، شاهدان رسميان، مرافقة أثناء التسجيل، شهادة زواج بأبوستيل وترجمة موثقة."
+    },
+    "includes": {
+      "ru": [
+        "Предварительная проверка документов специалистом",
+        "Нотариальный перевод паспортов на грузинский язык",
+        "Подача заявления в Дом Юстиции Кутаиси",
+        "Предоставление 2 официальных свидетелей",
+        "Личное сопровождение координатора на регистрации",
+        "Свидетельство о браке с одинарным апостилем",
+        "Нотариальный перевод свидетельства на английский или русский язык"
+      ],
+      "en": [
+        "Specialist pre-arrival document check",
+        "Notarized Georgian passport translations",
+        "Filing at Kutaisi Public Service Hall",
+        "Two official witnesses provided",
+        "Personal coordinator at registration",
+        "Marriage certificate with single apostille",
+        "Notarized translation into English or Russian"
+      ],
+      "de": [
+        "Vorabprüfung aller Dokumente",
+        "Notarielle Passübersetzungen ins Georgische",
+        "Antragstellung im Public Service Hall Kutaissi",
+        "2 offizielle Trauzeugen inklusive",
+        "Persönliche Begleitung bei der Trauung",
+        "Heiratsurkunde mit einfacher Apostille",
+        "Notarielle Übersetzung ins Englische oder Russische"
+      ],
+      "tr": [
+        "Uzman ön belge kontrolü",
+        "Gürcüce noter onaylı pasaport tercümesi",
+        "Kutaisi Adalet Evi başvurusu",
+        "2 resmi şahit temini",
+        "Kişisel koordinatör eşliği",
+        "Tek apostilli evlilik belgesi",
+        "İngilizce veya Rusça noter onaylı tercüme"
+      ],
+      "ka": [
+        "დოკუმენტების წინასწარი შემოწმება",
+        "პასპორტების ნოტარიული თარგმანი ქართულად",
+        "განაცხადის შეტანა ქუთაისის იუსტიციის სახლში",
+        "2 ოფიციალური მოწმე",
+        "კოორდინატორის პირადი თანხლება",
+        "ქორწინების მოწმობა აპოსტილით",
+        "ნოტარიული თარგმანი ინგლისურ ან რუსულ ენაზე"
+      ],
+      "he": [
+        "בדיקת מסמכים מוקדמת",
+        "תרגום נוטריוני של דרכונים לגאורגית",
+        "הגשה בבית המשפט הציבורי בקוטאיסי",
+        "2 עדים רשמיים כלולים",
+        "ליווי אישי של רכזת",
+        "תעודת נישואין עם אפוסטיל",
+        "תרגום נוטריוני לאנגלית או רוסית"
+      ],
+      "ar": [
+        "فحص مسبق للمستندات",
+        "ترجمة موثقة للجوازات إلى الجورجية",
+        "تقديم الطلب في دار العدل بكوتايسي",
+        "توفير شاهدين رسميين",
+        "مرافقة شخصية من المنسق",
+        "شهادة زواج بأبوستيل",
+        "ترجمة موثقة إلى الإنجليزية أو الروسية"
+      ]
+    },
+    "note": {
+      "ru": "Фиксированная стоимость 850 €. Возможна курьерская доставка готового комплекта с апостилем после вылета.",
+      "en": "Fixed 850 € price. International courier delivery of your apostilled package is available after departure.",
+      "de": "Festpreis 850 €. Internationaler Kurierversand der apostillierten Urkunden nach Abreise möglich.",
+      "tr": "Sabit 850 € fiyat. Ayrılışınızdan sonra apostilli belgelerin uluslararası kurye ile gönderimi mümkündür.",
+      "ka": "ფიქსირებული 850 €. გამგზავრების შემდეგ შესაძლებელია აპოსტილირებული დოკუმენტების კურიერით გაგზავნა.",
+      "he": "מחיר קבוע 850 €. ניתן לקבל את המסמכים עם האפוסטיל במשלוח בינלאומי לאחר החזרה.",
+      "ar": "سعر ثابت 850 €. يتوفر التوصيل الدولي السريع للمستندات المصدّقة بعد مغادرتكم."
+    }
+  },
+  {
+    "city_slug": "kutaisi",
+    "crm_code": "PKG-KUTAISI-CLASSIC",
+    "slug": "kutaisi-classic-for-two",
+    "tier": "classic_for_two",
+    "format": "ceremony",
+    "price_eur": 1450,
+    "weekend_price_eur": null,
+    "price_is_from": false,
+    "processing_days": "1-4 business days",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 90,
+    "title": {
+      "ru": "Классика для двоих — Кутаиси",
+      "en": "Classic for Two — Kutaisi",
+      "de": "Klassik zu zweit — Kutaissi",
+      "tr": "İki Kişilik Klasik — Kutaisi",
+      "ka": "კლასიკა ორისთვის — ქუთაისი",
+      "he": "קלאסיקה לשניים — קוטאיסי",
+      "ar": "كلاسيك لشخصين — كوتايسي"
+    },
+    "pitch": {
+      "ru": "Регистрация брака и романтическая фотосессия для двоих в исторической Имеретии и каньонах.",
+      "en": "Official registration and a romantic photo shoot for two in historic Imereti and its scenic canyons.",
+      "de": "Offizielle Trauung und romantisches Fotoshooting zu zweit im historischen Imeretien und seinen Canyons.",
+      "tr": "Tarihi İmereti ve kanyonlarda iki kişilik resmi nikah ve romantik fotoğraf çekimi.",
+      "ka": "ქორწინების რეგისტრაცია და რომანტიკული ფოტოსესია ორისთვის ისტორიულ იმერეთსა და კანიონებში.",
+      "he": "רישום נישואין וצילומי זוגיות רומנטיים באימרתי ההיסטורית ובקניונים המרהיבים.",
+      "ar": "تسجيل الزواج وجلسة تصوير رومانسية لشخصين في إيميريتي التاريخية وأوديتها الخلابة."
+    },
+    "description": {
+      "ru": "Всё из пакета «Юридический минимум — Кутаиси» + персональный свадебный координатор на весь день, профессиональная фотосессия (2 часа в историческом центре Имеретии или в живописных каньонах), букет невесты и бутоньерка из свежих цветов, трансфер на комфортном седане.",
+      "en": "Everything in Legal Minimum — Kutaisi plus a full-day personal wedding coordinator, 2-hour professional photo shoot in historic Imereti or the nearby canyons, fresh bridal bouquet and boutonniere, and comfortable sedan transfers.",
+      "de": "Alles aus „Rechtliches Minimum — Kutaissi“ plus persönliche Koordinatorin für den ganzen Tag, 2 Stunden Fotoshooting im historischen Zentrum oder in den Canyons, frischer Brautstrauß mit Anstecker und komfortabler Transfer.",
+      "tr": "Yasal Minimum — Kutaisi kapsamındaki her şey + tam gün koordinatör, İmereti tarihi merkezi veya kanyonlarda 2 saatlik profesyonel fotoğraf çekimi, taze gelin buketi ve yaka çiçeği, konforlu sedan transferi.",
+      "ka": "ყველაფერი „იურიდიული მინიმუმი — ქუთაისიდან“ + პერსონალური კოორდინატორი, 2-საათიანი ფოტოსესია იმერეთის ცენტრში ან კანიონებში, ცოცხალი თაიგული და კომფორტული ტრანსფერი.",
+      "he": "כל חבילת מינימום משפטי — קוטאיסי + רכזת אישית לכל היום, צילום של שעתיים במרכז ההיסטורי או בקניונים, זר כלה ודש מפרחים טריים והסעה ברכב סדאן נוח.",
+      "ar": "كل ما في الحد الأدنى القانوني — كوتايسي + منسق شخصي طوال اليوم، جلسة تصوير لساعتين في المركز التاريخي لإيميريتي أو الأودية، باقة عروس وبوتونير ونقل مريح."
+    },
+    "includes": {
+      "ru": [
+        "Полный юридический блок «Юридический минимум — Кутаиси»",
+        "Персональный свадебный координатор на весь день",
+        "Профессиональная фотосессия (2 часа: исторический центр или каньоны)",
+        "Букет невесты и бутоньерка из свежих цветов",
+        "Трансфер на комфортном седане по маршруту дня"
+      ],
+      "en": [
+        "Full Legal Minimum — Kutaisi package",
+        "Dedicated personal coordinator for the whole day",
+        "2-hour professional photo shoot (historic center or scenic canyons)",
+        "Fresh bridal bouquet and boutonniere",
+        "Comfortable sedan transfers throughout the day"
+      ],
+      "de": [
+        "Komplettes Paket „Rechtliches Minimum — Kutaissi“",
+        "Persönliche Koordinatorin für den gesamten Tag",
+        "2 Stunden Fotoshooting (Altstadt oder Canyons)",
+        "Frischer Brautstrauß und Anstecker",
+        "Komfortabler Limousinen-Transfer"
+      ],
+      "tr": [
+        "Tam Yasal Minimum — Kutaisi paketi",
+        "Tüm gün kişisel koordinatör",
+        "2 saatlik profesyonel fotoğraf çekimi (tarihi merkez veya kanyonlar)",
+        "Taze gelin buketi ve yaka çiçeği",
+        "Gün boyu konforlu sedan transferi"
+      ],
+      "ka": [
+        "„იურიდიული მინიმუმი — ქუთაისის“ სრული პაკეტი",
+        "პერსონალური კოორდინატორი მთელი დღით",
+        "2-საათიანი პროფესიონალური ფოტოსესია (ისტორიული ცენტრი ან კანიონები)",
+        "ცოცხალი ყვავილების თაიგული და ბუტონიერი",
+        "ტრანსფერი კომფორტული სედანით"
+      ],
+      "he": [
+        "חבילת מינימום משפטי — קוטאיסי המלאה",
+        "רכזת אישית לכל היום",
+        "2 שעות צילום מקצועי (מרכז היסטורי או קניונים)",
+        "זר כלה ודש מפרחים טריים",
+        "הסעות ברכב סדאן נוח"
+      ],
+      "ar": [
+        "حزمة الحد الأدنى القانوني — كوتايسي الكاملة",
+        "منسق شخصي طوال اليوم",
+        "جلسة تصوير احترافية لساعتين (المركز التاريخي أو الأودية)",
+        "باقة عروس وبوتونير من الزهور الطبيعية",
+        "نقل مريح بسيارة سيدان"
+      ]
+    },
+    "note": {
+      "ru": "Фиксированная стоимость 1 450 €. Маршрут съёмки в каньонах Окаце или Мартвили согласуем по сезону и времени прилёта.",
+      "en": "Fixed 1,450 € price. Canyon photography timing (Okatse or Martvili) is planned around the season and your flight schedule.",
+      "de": "Festpreis 1.450 €. Die Route zu den Canyons Okatse oder Martvili stimmen wir auf Saison und Flugzeiten ab.",
+      "tr": "Sabit 1.450 € fiyat. Okatse veya Martvili kanyonu çekim rotası sezona ve uçuş saatlerinize göre planlanır.",
+      "ka": "ფიქსირებული 1 450 €. ოკაცეს ან მარტვილის კანიონებში გადაღება იგეგმება სეზონისა და რეისების მიხედვით.",
+      "he": "מחיר קבוע 1,450 €. מסלול הצילום בקניוני אוקצה או מרטווילי מתואם לפי העונה ולוח הטיסות.",
+      "ar": "سعر ثابت 1,450 €. يتم تنسيق مسار التصوير في أودية أوكاتسي أو مارتفيلي وفق الموسم ومواعيد الرحلة."
+    }
+  }
+]

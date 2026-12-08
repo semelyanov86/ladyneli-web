@@ -1,0 +1,68 @@
+[
+  {
+    "photo": null,
+    "is_founder": true,
+    "is_published": true,
+    "sort_order": 10,
+    "name": {
+      "ru": "Илья Билецкий",
+      "en": "Ilya Biletsky",
+      "de": "Ilya Biletsky",
+      "tr": "Ilya Biletsky",
+      "ka": "ილია ბილეცკი",
+      "he": "איליה בילצקי",
+      "ar": "إيليا بيليتسكي"
+    },
+    "role": {
+      "ru": "Основатель Lady Neli LLC · Эксперт по международным бракам (10+ лет практики в Дании и Грузии)",
+      "en": "Founder of Lady Neli LLC · International Marriage Specialist (10+ years in Denmark & Georgia)",
+      "de": "Gründer von Lady Neli LLC · Experte für internationale Eheschließungen (10+ Jahre Praxis in Dänemark & Georgien)",
+      "tr": "Lady Neli LLC Kurucusu · Uluslararası Evlilik Uzmanı (Danimarka ve Gürcistan'da 10+ yıl deneyim)",
+      "ka": "Lady Neli LLC-ის დამფუძნებელი · საერთაშორისო ქორწინების ექსპერტი (10+ წლიანი პრაქტიკა დანიასა და საქართველოში)",
+      "he": "מייסד Lady Neli LLC · מומחה לנישואין בינלאומיים (מעל 10 שנות ניסיון בדנמרק וגאורגיה)",
+      "ar": "مؤسس Lady Neli LLC · خبير الزواج الدولي (أكثر من 10 سنوات خبرة في الدنمارك وجورجيا)"
+    },
+    "bio": {
+      "ru": "Более десяти лет непрерывной практики в сфере международного семейного права и трансграничных бракосочетаний в Дании и Грузии. Глубоко знает требования миграционных служб и ЗАГСов Германии, Израиля, стран ЕС, США, Великобритании и СНГ. Создал грузинскую компанию Lady Neli LLC, чтобы объединить свой многолетний экспертный опыт с профильным сервисом и личным сопровождением на месте в Грузии.",
+      "en": "Over ten years of continuous practice in international family law and cross-border marriage registration in Denmark and Georgia. Deeply familiar with the requirements of immigration authorities and civil registries in Germany, Israel, the EU, the US, the UK, and CIS countries. Founded Lady Neli LLC in Georgia to unite this decade-long international expertise with dedicated on-the-ground service.",
+      "de": "Über zehn Jahre kontinuierliche Praxis im internationalen Familienrecht und bei grenzüberschreitenden Eheschließungen in Dänemark und Georgien. Fundierte Kenntnis der Anforderungen von Standesämtern und Migrationsbehörden in Deutschland, Israel, der EU, den USA, Großbritannien und GUS-Staaten. Gründete Lady Neli LLC in Georgien, um diese mehr als zehnjährige Expertise mit persönlichem Service vor Ort zu verbinden.",
+      "tr": "Danimarka ve Gürcistan'da uluslararası aile hukuku ve sınır ötesi evlilik tescili alanında on yılı aşkın kesintisiz deneyim. Almanya, İsrail, AB, ABD, Birleşik Krallık ve BDT ülkelerinin nüfus ve göçmenlik makamlarının gereksinimlerine hakimdir. On yılı aşan uluslararası uzmanlığını Gürcistan'da yerel koordinasyonla birleştirmek için Lady Neli LLC'yi kurdu.",
+      "ka": "ათ წელზე მეტი უწყვეტი პრაქტიკა საერთაშორისო საოჯახო სამართლისა და ტრანსსასაზღვრო ქორწინების რეგისტრაციის სფეროში დანიასა და საქართველოში. სიღრმისეულად იცნობს გერმანიის, ისრაელის, ევროკავშირის, აშშ-ის, დიდი ბრიტანეთისა და დსთ-ს ქვეყნების მიგრაციული და სამოქალაქო უწყებების მოთხოვნებს. დააფუძნა Lady Neli LLC საქართველოში, რათა მრავალწლიანი ექსპერტიზა ადგილობრივ სერვისთან გააერთიანოს.",
+      "he": "למעלה מעשר שנות ניסיון רצוף בדיני משפחה בינלאומיים וברישום נישואין חוצי גבולות בדנמרק ובגאורגיה. היכרות מעמיקה עם דרישות רשויות ההגירה ומשרד הפנים בישראל, גרמניה, האיחוד האירופי, ארה״ב, בריטניה ומדינות חבר העמים. הקים את Lady Neli LLC בגאורגיה כדי לשלב את הניסיון הבינלאומי עם שירות מקומי אישי ומדויק.",
+      "ar": "أكثر من عشر سنوات من الممارسة المستمرة في قانون الأسرة الدولي وتسجيل الزواج العابر للحدود في الدنمارك وجورجيا. خبرة عميقة بمتطلبات دوائر الهجرة والسجلات المدنية في ألمانيا وإسرائيل والاتحاد الأوروبي والولايات المتحدة والمملكة المتحدة ودول رابطة الدول المستقلة. أسّس شركة Lady Neli LLC في جورجيا لدمج هذه الخبرة الطويلة مع خدمة محلية متخصصة على أرض الواقع."
+    }
+  },
+  {
+    "photo": null,
+    "is_founder": false,
+    "is_published": true,
+    "sort_order": 20,
+    "name": {
+      "ru": "Евгения",
+      "en": "Evgeniya",
+      "de": "Evgeniya",
+      "tr": "Evgeniya",
+      "ka": "ევგენია",
+      "he": "יבגניה",
+      "ar": "يفغينيا"
+    },
+    "role": {
+      "ru": "Координатор местной команды Lady Neli LLC в Тбилиси",
+      "en": "Local Team Coordinator at Lady Neli LLC in Tbilisi",
+      "de": "Koordinatorin des lokalen Teams von Lady Neli LLC in Tiflis",
+      "tr": "Lady Neli LLC Tiflis Yerel Ekip Koordinatörü",
+      "ka": "Lady Neli LLC-ის ადგილობრივი გუნდის კოორდინატორი თბილისში",
+      "he": "רכזת הצוות המקומי של Lady Neli LLC בטביליסי",
+      "ar": "منسقة الفريق المحلي لشركة Lady Neli LLC في تبليسي"
+    },
+    "bio": {
+      "ru": "Руководит организацией и сопровождением пар на месте в Грузии: лично встречает пары, координирует подачу документов в Дом Юстиции, работу нотариусов, переводчиков, свидетелей, площадок и фотографов. Следит за тем, чтобы каждый этап в Тбилиси, Батуми и Кутаиси прошёл точно по согласованному графику — спокойно и без лишней суеты.",
+      "en": "Leads on-the-ground operations and couple coordination in Georgia: personally greets couples, coordinates document filings at the Public Service Hall, oversees notaries, translators, witnesses, venues, and photographers. Ensures every stage in Tbilisi, Batumi, and Kutaisi runs calmly and strictly on schedule.",
+      "de": "Leitet die Organisation und persönliche Begleitung der Paare vor Ort in Georgien: empfängt Paare persönlich, koordiniert Einreichungen im Public Service Hall sowie Notare, Übersetzer, Trauzeugen, Locations und Fotografen. Sorgt dafür, dass jeder Schritt in Tiflis, Batumi und Kutaissi ruhig und termingerecht verläuft.",
+      "tr": "Gürcistan'daki yerel operasyonları ve çift koordinasyonunu yönetir: çiftleri bizzat karşılar, Adalet Evi'ne belge başvurularını, noterleri, tercümanları, şahitleri, mekanları ve fotoğrafçıları koordine eder. Tiflis, Batum ve Kutaisi'deki her adımın planlandığı gibi sakin ve eksiksiz ilerlemesini sağlar.",
+      "ka": "ხელმძღვანელობს წყვილების ორგანიზებასა და თანხლებას ადგილზე საქართველოში: პირადად ხვდება წყვილებს, კოორდინაციას უწევს იუსტიციის სახლში დოკუმენტების წარდგენას, ნოტარიუსებს, თარჯიმნებს, მოწმეებს, ლოკაციებსა და ფოტოგრაფებს. უზრუნველყოფს თბილისში, ბათუმსა და ქუთაისში თითოეული ეტაპის მშვიდ და ზუსტ შესრულებას.",
+      "he": "מובילה את הארגון והליווי בשטח בגאורגיה: מקבלת את פני הזוגות באופן אישי, מתאמת הגשת מסמכים בבית המשפט הציבורי, נוטריונים, מתרגמים, עדים, לוקיישנים וצלמים. דואגת שכל שלב בטביליסי, בבטומי ובקוטאיסי יתנהל ברוגע ובדיוק לפי לוח הזמנים.",
+      "ar": "تدير التنظيم ومرافقة الأزواج على أرض الواقع في جورجيا: تستقبل الأزواج شخصياً، وتنسّق تقديم المستندات في دار العدل وعمل الموثقين والمترجمين والشهود والمواقع والمصورين. تحرص على أن تسير كل مرحلة في تبليسي وباتومي وكوتايسي بهدوء ووفق الجدول المتفق عليه بدقة."
+    }
+  }
+]

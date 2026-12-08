@@ -1,0 +1,45 @@
+{
+  "brand_name": "Lady Neli",
+  "phone": "+995 599 00 00 00",
+  "email": "info@ladyneli.ge",
+  "whatsapp_url": "https://wa.me/995599000000",
+  "telegram_url": "https://t.me/ladyneli_ge",
+  "viber_url": "viber://chat?number=%2B995599000000",
+  "legal_name": "Lady Neli LLC",
+  "legal_registration_number": "Registered with the Public Service Hall of Georgia (LEPL National Agency of Public Registry)",
+  "working_hours": {
+    "ru": "Пн–Пт: 09:00–19:00 (GET, UTC+4), Сб: по предварительной записи",
+    "en": "Mon–Fri: 09:00–19:00 (GET, UTC+4), Sat: by appointment",
+    "de": "Mo–Fr: 09:00–19:00 (GET, UTC+4), Sa: nach Vereinbarung",
+    "tr": "Pzt–Cum: 09:00–19:00 (GET, UTC+4), Cmt: randevu ile",
+    "ka": "ორშ–პარ: 09:00–19:00 (GET, UTC+4), შაბ: წინასწარი ჩაწერით",
+    "he": "שני–שישי: 09:00–19:00 (GET, UTC+4), שבת: בתיאום מראש",
+    "ar": "الاثنين–الجمعة: 09:00–19:00 (GET, UTC+4)، السبت: بموعد مسبق"
+  },
+  "legal_address": {
+    "ru": "Тбилиси, Грузия (офис и приём пар по предварительной записи)",
+    "en": "Tbilisi, Georgia (office and couple consultations by appointment)",
+    "de": "Tiflis, Georgien (Büro und Paarberatung nach Vereinbarung)",
+    "tr": "Tiflis, Gürcistan (ofis ve çift görüşmeleri randevu ile)",
+    "ka": "თბილისი, საქართველო (ოფისი და წყვილების მიღება წინასწარი ჩაწერით)",
+    "he": "טביליסי, גאורגיה (משרד ופגישות ייעוץ בתיאום מראש)",
+    "ar": "تبليسي، جورجيا (المكتب واستشارات الأزواج بموعد مسبق)"
+  },
+  "legal_notice": {
+    "ru": "Lady Neli LLC — официальная грузинская компания, зарегистрированная в Доме Юстиции Грузии. Объединяет более чем 10-летний международный опыт основателя Ильи Билецкого (Дания и Грузия) и работу профильной местной команды в Грузии.",
+    "en": "Lady Neli LLC is an official Georgian company registered with the Public Service Hall of Georgia. It combines founder Ilya Biletsky's 10+ years of international marriage practice (Denmark and Georgia) with a dedicated local team in Georgia.",
+    "de": "Lady Neli LLC ist ein offizielles georgisches Unternehmen, registriert im Public Service Hall Georgiens. Es verbindet über 10 Jahre internationale Eheschließungspraxis des Gründers Ilya Biletsky (Dänemark und Georgien) mit einem engagierten lokalen Team in Georgien.",
+    "tr": "Lady Neli LLC, Gürcistan Adalet Evi'nde tescilli resmi bir Gürcü şirketidir. Kurucu Ilya Biletsky'nin 10 yılı aşkın uluslararası evlilik pratiğini (Danimarka ve Gürcistan) Gürcistan'daki yerel uzman ekiple birleştirir.",
+    "ka": "Lady Neli LLC არის საქართველოს იუსტიციის სახლში რეგისტრირებული ოფიციალური ქართული კომპანია. ის აერთიანებს დამფუძნებელ ილია ბილეცკის 10+ წლიან საერთაშორისო პრაქტიკას (დანია და საქართველო) და საქართველოში მომუშავე ადგილობრივ გუნდს.",
+    "he": "Lady Neli LLC היא חברה גאורגית רשמית הרשומה בבית המשפט הציבורי של גאורגיה. היא משלבת למעלה מ-10 שנות ניסיון בינלאומי של המייסד איליה בילצקי (דנמרק וגאורגיה) עם צוות מקומי ייעודי בגאורגיה.",
+    "ar": "Lady Neli LLC شركة جورجية رسمية مسجلة في دار العدل في جورجيا. تجمع بين أكثر من 10 سنوات من الخبرة الدولية للمؤسس إيليا بيليتسكي (في الدنمارك وجورجيا) وعمل فريق محلي متخصص في جورجيا."
+  },
+  "social_links": {
+    "instagram": "https://www.instagram.com/ladyneli.ge",
+    "facebook": "https://www.facebook.com/ladyneli.ge",
+    "telegram": "https://t.me/ladyneli_ge"
+  },
+  "ga4_measurement_id": null,
+  "gtm_id": null,
+  "google_ads_id": null
+}
