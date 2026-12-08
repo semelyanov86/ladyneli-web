@@ -1,5 +1,6 @@
 <?php
 
+use App\Listeners\ResetLocaleViewState;
 use Laravel\Octane\Contracts\OperationTerminated;
 use Laravel\Octane\Events\OperationReleased;
 use Laravel\Octane\Events\RequestHandled;
@@ -75,7 +76,7 @@ return [
         RequestReceived::class => [
             ...Octane::prepareApplicationForNextOperation(),
             ...Octane::prepareApplicationForNextRequest(),
-            //
+            ResetLocaleViewState::class,
         ],
 
         RequestHandled::class => [

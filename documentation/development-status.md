@@ -15,7 +15,7 @@
 | Этап | Репозиторий | Название | Статус | Дата | Коммит |
 |---|---|---|---|---|---|
 | **0** | `/data/vtiger/ladyneli` | Подготовка CRM: `api_website`, поля/категории и сид `Products`, `Services`, `Faq` | `done` | 2026-12-08 | `43751db` |
-| **1** | `/data/web/ladyneli-web` | Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI | `pending` | — | — |
+| **1** | `/data/web/ladyneli-web` | Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI | `done` | 2026-12-08 | `main` |
 | **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `pending` | — | — |
 | **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `pending` | — | — |
 | **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `pending` | — | — |
@@ -116,6 +116,31 @@
   - В `Faq` API-имена стандартных полей: `faqcategories` (колонка `category`) и `faqstatus` (колонка `status`, фильтровать `faqstatus = 'Published'`).
   - Для получения Access Key на локальном стенде (`ladyneli.test`) или на проде выполнить `php scripts/provision-api-user.php --print-key`.
   - Следующий шаг: запуск **Этапа 1** в `/data/web/ladyneli-web`.
+
+### 2026-12-08 — Этап 1: Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Реализована мультиязычная инфраструктура на 7 языков (Octane-safe): enum `App\Enums\Locale` (`Ru`, `En`, `De`, `Tr`, `Ka`, `He`, `Ar` с `label()`, `nativeLabel()`, `isRtl()`, `direction()`, `hreflang()`, `fontFamily()`, `ogLocale()`), конфиг `config/locales.php`, middleware `App\Http\Middleware\SetLocale` (алиас `set.locale`, шарит `currentLocale` и `isRtl` с Blade), Octane-слушатель `App\Listeners\ResetLocaleViewState` на `RequestReceived` (исключает утечку shared view state между запросами), сервис `App\Services\LocalizedUrlService` (согласование `Accept-Language`, переключение локали с сохранением пути/query, `hreflang` + `x-default`), редирект `/` (`302`) и префиксная группа `/{locale}` в `routes/web.php`.
+  - В `.github/workflows/cd.yml` обновлён healthcheck корня `/` на `curl -L`, чтобы после введения `302`-редиректа проверка продолжала подтверждать `200 OK` на локализованной главной.
+  - Реализованы строго типизированные доменные enum (`PackageTier`, `PackageFormat`, `AddonCategory`, `FaqSource`, `PostTargetForm`, `LeadFormId`, `CrmSyncStatus`) с методами маппинга CRM-значений (`crmValue()` / `fromCrmValue()`) и trait `App\Models\Concerns\HasTranslations` (`getTranslation`, `getTranslationList`, `getTranslationData`, `setTranslation`, `setTranslations`, `getTranslations`, `hasTranslation`) под PHPStan `level: max`.
+  - Созданы 11 миграций с индексами и FK, 11 Eloquent-моделей и 11 фабрик: `SiteSetting`, `City`, `Package`, `AddonService`, `Faq`, `PostCategory`, `Post`, `Page`, `Story`, `TeamMember`, `LeadSubmission`.
+  - Реализованы Octane-safe кэш-слой и сервисы: `App\Support\CacheKeys`, `App\Services\SiteSettingsService` (`get()`, `clearCache()`, типизированные геттеры), `App\Services\CatalogCacheService` (`activeCities`, `activePackages`, `activeAddonServices`, `activeFaqs`, сброс при сохранении/удалении моделей и `forgetAllCatalog()` для синка CRM).
+  - Созданы полные 7-язычные файлы UI-переводов `lang/{ru,en,de,tr,ka,he,ar}/{nav,site,forms,footer}.php` (28 файлов) с полным паритетом ключей, локализованной структурой анкет `F01`–`F06` и строгим соблюдением бренда `Lady Neli` / `Lady Neli LLC` (без упоминаний `Bineli` и демо-меток).
+- **Ключевые файлы и артефакты:**
+  - `app/Enums/{Locale,PackageTier,PackageFormat,AddonCategory,FaqSource,PostTargetForm,LeadFormId,CrmSyncStatus}.php`
+  - `config/locales.php`, `app/Http/Middleware/SetLocale.php`, `app/Listeners/ResetLocaleViewState.php`, `app/Services/{LocalizedUrlService,SiteSettingsService,CatalogCacheService}.php`, `app/Support/CacheKeys.php`
+  - `app/Models/Concerns/HasTranslations.php` и 11 моделей в `app/Models/`
+  - 11 миграций `database/migrations/2026_12_08_155722_*`..`155732_*` и 11 фабрик в `database/factories/`
+  - `lang/{ru,en,de,tr,ka,he,ar}/{nav,site,forms,footer}.php`
+  - `tests/Feature/{LocaleRoutingTest,HasTranslationsTest,DomainModelsAndCacheTest,TranslationParityTest,ExampleTest}.php`
+- **Проверки (тесты, линтеры, сборка):**
+  - `php artisan migrate --force` — 11 миграций применены чисто.
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Laravel Pint (`passed`), PHPLint (`120 files OK`), Composer validate/normalize/audit (`0 advisories`), npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build, Pest (`40 passed`, `5811 assertions`).
+- **Заметки и ограничения для следующей сессии:**
+  - Локаль по умолчанию для сайта берётся из `config('locales.default')` (по умолчанию `ru`, переопределяется через `SITE_DEFAULT_LOCALE` / `SITE_FALLBACK_LOCALE` в `.env`), независимо от `APP_LOCALE` для внутренних нужд Laravel/Filament.
+  - Для переводимых полей в моделях используйте `getTranslation(...)` (строки), `getTranslationList(...)` (списки вроде `Package::includes`) и `getTranslationData(...)` (структурированные JSON-блоки вроде `City::places_json`, `Post::sections_json`, `Page::sections_json`).
+  - В `SiteSetting` юрданные разбиты на `legal_name`, `legal_registration_number`, `legal_address` (JSON 7 языков), `legal_notice` (JSON 7 языков), а `working_hours` — JSON 7 языков.
+  - Следующий шаг: запуск **Этапа 2** в `/data/web/ladyneli-web` (фирменные ассеты бренда + идемпотентные сидеры контента + хук в `deploy/deploy.sh`).
 
 ---
 

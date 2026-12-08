@@ -68,6 +68,6 @@ jobs:
           echo "Healthcheck /up HTTP status: $up_code"
           test "$up_code" -eq 200
 
-          home_code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 "${base_url}/")
-          echo "Healthcheck / HTTP status: $home_code"
+          home_code=$(curl -sS -L -o /dev/null -w "%{http_code}" --max-time 20 "${base_url}/")
+          echo "Healthcheck / HTTP status (after redirect): $home_code"
           test "$home_code" -eq 200
