@@ -7,6 +7,7 @@ namespace App\Services;
 use App\Enums\Locale;
 use App\Models\SiteSetting;
 use App\Support\CacheKeys;
+use App\Support\CacheModelHydrator;
 use Carbon\CarbonInterface;
 use Illuminate\Support\Facades\Cache;
 
@@ -16,14 +17,28 @@ final class SiteSettingsService
 
     public function get(): SiteSetting
     {
-        return Cache::remember(
-            CacheKeys::SITE_SETTINGS,
-            self::TTL_SECONDS,
-            static fn (): SiteSetting => SiteSetting::query()->first() ?? new SiteSetting([
+        $cached = Cache::get(CacheKeys::SITE_SETTINGS);
+
+        if (is_array($cached) && is_array($cached['attributes'] ?? null)) {
+            return CacheModelHydrator::hydrate(SiteSetting::class, $cached);
+        }
+
+        $setting = SiteSetting::query()->first();
+
+        if (! $setting instanceof SiteSetting) {
+            return new SiteSetting([
                 'brand_name' => 'Lady Neli',
                 'legal_name' => 'Lady Neli LLC',
-            ]),
+            ]);
+        }
+
+        Cache::put(
+            CacheKeys::SITE_SETTINGS,
+            CacheModelHydrator::dehydrate($setting),
+            self::TTL_SECONDS,
         );
+
+        return $setting;
     }
 
     public function clearCache(): void

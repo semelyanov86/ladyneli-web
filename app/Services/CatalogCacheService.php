@@ -10,6 +10,7 @@ use App\Models\City;
 use App\Models\Faq;
 use App\Models\Package;
 use App\Support\CacheKeys;
+use App\Support\CacheModelHydrator;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\Cache;
 
@@ -22,11 +23,16 @@ final class CatalogCacheService
      */
     public function activeCities(): Collection
     {
-        return Cache::remember(
-            CacheKeys::CITIES_ACTIVE,
-            self::TTL_SECONDS,
-            static fn (): Collection => City::query()->active()->ordered()->get(),
-        );
+        $cached = Cache::get(CacheKeys::CITIES_ACTIVE);
+
+        if (is_array($cached)) {
+            return CacheModelHydrator::hydrateCollection(City::class, $cached);
+        }
+
+        $cities = City::query()->active()->ordered()->get();
+        Cache::put(CacheKeys::CITIES_ACTIVE, CacheModelHydrator::dehydrateCollection($cities), self::TTL_SECONDS);
+
+        return $cities;
     }
 
     /**
@@ -35,29 +41,49 @@ final class CatalogCacheService
     public function activePackages(?string $citySlug = null): Collection
     {
         if ($citySlug === null || trim($citySlug) === '') {
-            return Cache::remember(
+            $cached = Cache::get(CacheKeys::PACKAGES_ACTIVE);
+
+            if (is_array($cached)) {
+                return CacheModelHydrator::hydrateCollection(Package::class, $cached, ['city' => City::class]);
+            }
+
+            $packages = Package::query()
+                ->with('city')
+                ->active()
+                ->ordered()
+                ->get();
+
+            Cache::put(
                 CacheKeys::PACKAGES_ACTIVE,
+                CacheModelHydrator::dehydrateCollection($packages, ['city']),
                 self::TTL_SECONDS,
-                static fn (): Collection => Package::query()
-                    ->with('city')
-                    ->active()
-                    ->ordered()
-                    ->get(),
             );
+
+            return $packages;
         }
 
         $normalizedSlug = strtolower(trim($citySlug));
+        $cacheKey = CacheKeys::cityPackages($normalizedSlug);
+        $cached = Cache::get($cacheKey);
 
-        return Cache::remember(
-            CacheKeys::cityPackages($normalizedSlug),
+        if (is_array($cached)) {
+            return CacheModelHydrator::hydrateCollection(Package::class, $cached, ['city' => City::class]);
+        }
+
+        $packages = Package::query()
+            ->with('city')
+            ->active()
+            ->whereHas('city', static fn ($query) => $query->where('slug', $normalizedSlug))
+            ->ordered()
+            ->get();
+
+        Cache::put(
+            $cacheKey,
+            CacheModelHydrator::dehydrateCollection($packages, ['city']),
             self::TTL_SECONDS,
-            static fn (): Collection => Package::query()
-                ->with('city')
-                ->active()
-                ->whereHas('city', static fn ($query) => $query->where('slug', $normalizedSlug))
-                ->ordered()
-                ->get(),
         );
+
+        return $packages;
     }
 
     /**
@@ -66,27 +92,47 @@ final class CatalogCacheService
     public function activeAddonServices(?string $citySlug = null): Collection
     {
         if ($citySlug === null || trim($citySlug) === '') {
-            return Cache::remember(
+            $cached = Cache::get(CacheKeys::ADDON_SERVICES_ACTIVE);
+
+            if (is_array($cached)) {
+                return CacheModelHydrator::hydrateCollection(AddonService::class, $cached);
+            }
+
+            $services = AddonService::query()
+                ->active()
+                ->ordered()
+                ->get();
+
+            Cache::put(
                 CacheKeys::ADDON_SERVICES_ACTIVE,
+                CacheModelHydrator::dehydrateCollection($services),
                 self::TTL_SECONDS,
-                static fn (): Collection => AddonService::query()
-                    ->active()
-                    ->ordered()
-                    ->get(),
             );
+
+            return $services;
         }
 
         $normalizedSlug = strtolower(trim($citySlug));
+        $cacheKey = CacheKeys::cityAddons($normalizedSlug);
+        $cached = Cache::get($cacheKey);
 
-        return Cache::remember(
-            CacheKeys::cityAddons($normalizedSlug),
+        if (is_array($cached)) {
+            return CacheModelHydrator::hydrateCollection(AddonService::class, $cached);
+        }
+
+        $services = AddonService::query()
+            ->active()
+            ->forCity($normalizedSlug)
+            ->ordered()
+            ->get();
+
+        Cache::put(
+            $cacheKey,
+            CacheModelHydrator::dehydrateCollection($services),
             self::TTL_SECONDS,
-            static fn (): Collection => AddonService::query()
-                ->active()
-                ->forCity($normalizedSlug)
-                ->ordered()
-                ->get(),
         );
+
+        return $services;
     }
 
     /**
@@ -95,16 +141,22 @@ final class CatalogCacheService
     public function activeFaqs(Locale|string $locale): Collection
     {
         $resolved = $locale instanceof Locale ? $locale : Locale::fromString($locale);
+        $cacheKey = CacheKeys::faqs($resolved);
+        $cached = Cache::get($cacheKey);
 
-        return Cache::remember(
-            CacheKeys::faqs($resolved),
-            self::TTL_SECONDS,
-            static fn (): Collection => Faq::query()
-                ->active()
-                ->forLocale($resolved)
-                ->ordered()
-                ->get(),
-        );
+        if (is_array($cached)) {
+            return CacheModelHydrator::hydrateCollection(Faq::class, $cached);
+        }
+
+        $faqs = Faq::query()
+            ->active()
+            ->forLocale($resolved)
+            ->ordered()
+            ->get();
+
+        Cache::put($cacheKey, CacheModelHydrator::dehydrateCollection($faqs), self::TTL_SECONDS);
+
+        return $faqs;
     }
 
     /**

@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'vtiger' => [
+        'url' => env('VTIGER_URL'),
+    ],
+
 ];

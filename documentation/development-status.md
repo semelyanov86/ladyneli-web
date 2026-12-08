@@ -17,7 +17,7 @@
 | **0** | `/data/vtiger/ladyneli` | Подготовка CRM: `api_website`, поля/категории и сид `Products`, `Services`, `Faq` | `done` | 2026-12-08 | `43751db` |
 | **1** | `/data/web/ladyneli-web` | Ядро приложения, 7 языков (с RTL), схема БД, модели и переводы UI | `done` | 2026-12-08 | `main` |
 | **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `done` | 2026-12-08 | `main` |
-| **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `pending` | — | — |
+| **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `done` | 2026-12-08 | `main` |
 | **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `pending` | — | — |
 | **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `pending` | — | — |
 | **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `pending` | — | — |
@@ -166,6 +166,39 @@
   - Все 16 статей (`B01`–`B16`) и 6 страниц (`about`, `guide`, `documents-overview`, `apostille-translation`, `privacy`, `terms`) имеют 7-язычные `title`, `body`, `sections_json` и SEO-поля; `apostille-translation` содержит секции `for-germany` и `for-israel`.
   - Для изображений в сидерах прописаны пути `/images/content/*.webp` (для каждого файла на диске также есть fallback `/images/content/*.jpg`, что удобно для `<picture>` и OG-метатегов на этапах 5–8).
   - Следующий шаг: запуск **Этапа 3** в `/data/web/ladyneli-web` (админ-панель Filament 5).
+
+### 2026-12-08 — Этап 3: Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки)
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Забрендирован `App\Providers\Filament\AdminPanelProvider`: фирменный цвет терракоты (`Color::hex('#984830')`), тёплая нейтральная палитра `Color::Stone`, логотип `Lady-Neli-Wordmark.svg`, фавикон `favicon.svg`, сворачиваемый сайдбар, 4 упорядоченные русскоязычные группы навигации (`App\Filament\Support\AdminNavigationGroup` с `HasLabel`: `Заявки и CRM`, `Контент`, `Каталог`, `Компания и настройки`), убраны дефолтные `FilamentInfoWidget` и `AccountWidget`.
+  - Реализованы переиспользуемые строительные блоки в `app/Filament/Support/`:
+    - `TranslatableTabs` — строит 7-язычные вкладки (`RU | EN | DE | TR | KA | HE · RTL | AR · RTL`) с бейджами заполненности перевода (`✓` / `N/M`) и автоматическим `dir="rtl"` + `text-align: right` для всех полей (включая `RichEditor`, `Textarea`, `TextInput`, `TagsInput` и вложенные `Repeater`) внутри `he` и `ar`.
+    - `MediaUpload` — `FileUpload` (`disk('public')`, `visibility('public')`, валидация изображений до 5 МБ, редактор) и `ImageColumn` с бесшовной поддержкой как загруженных файлов в `storage/app/public`, так и засеянных статических ассетов `/images/content/*.webp`.
+    - `SitePreviewUrl` — генерация ссылок «Открыть на сайте» для статей, страниц, городов, пакетов и историй.
+    - `CrmSyncHelper` — header-экшен «Синхронизировать с CRM» для Пакетов/Услуг/FAQ (готов к подключению `SyncCrmCatalogAction` на этапе 4), повторная отправка лидов в CRM (`retryLeadSync`) и генератор прямой ссылки на лид в Vtiger (`vtigerLeadUrl`, использует `config('services.vtiger.url')`).
+  - Созданы все 10 ресурсов Filament 5 и страница настроек:
+    - `LeadSubmissionResource` (+ `ViewLeadSubmission` с подробным `Infolist`: пара, анкета, `gclid`/UTM/GDPR-атрибуция, статус синка с CRM, ссылка на Vtiger, текст ошибки, экшен «Повторить отправку в CRM», бейдж количества проблемных/ожидающих заявок в навигации).
+    - `PostResource` (`B01`–`B16`, категории, обложка, время чтения, `target_form`, `source_topic`, 7-язычный `RichEditor` + Repeater структурированных секций `#p01`–`#p07`, CTA, SEO, `ToggleColumn`, «Открыть на сайте»), `PostCategoryResource`, `PageResource` (6 системных + произвольные SEO-страницы), `StoryResource`, `FaqResource` (фильтры по локали/категории/источнику `CRM`/`Local`, динамический RTL для `he`/`ar`, header-экшен синка CRM).
+    - `CityResource`, `PackageResource`, `AddonServiceResource` — визуальное разделение CRM-полей (бейдж `CRM Synced`, `vtiger_id`, `crm_code`, `synced_at`, цены EUR, `price_is_from`, `weekend_price_eur`, активность) и 7-язычных маркетинговых переводов, кнопка «Синхронизировать с CRM».
+    - `ManageSiteSettings` (Контакты и мессенджеры, 7-язычные реквизиты `Lady Neli LLC`, GA4/GTM/Google Ads, Соцсети + header-экшен «Очистить кэш сайта»), `TeamMemberResource`, `UserResource` (назначение `is_admin` и `email_verified_at` строго через `forceFill`, запрет самоудаления и снятия прав с самого себя).
+  - Реализованы бизнес-виджеты дашборда: `StatsOverviewWidget` (заявки за 7 дней, ошибки синка CRM, опубликованные статьи, статус последнего синка каталога) и `RecentLeadsWidget` (10 последних заявок со статусами и переходом к просмотру).
+  - Подключена автоинвалидация контентных кэшей (`ContentCacheService` + `CacheKeys` + `saved`/`deleted` хуки на `Post`, `PostCategory`, `Page`, `Story`, `TeamMember`).
+  - **Критический багфикс под Laravel 13 (`config/cache.php`: `'serializable_classes' => false`):** при живой проверке в браузере на `CACHE_STORE=database` обнаружено, что прямое кэширование Eloquent-моделей/коллекций возвращало `__PHP_Incomplete_Class`. Добавлен `App\Support\CacheModelHydrator` (дегидрация в чистые скалярные массивы и гидрация через `newFromBuilder()`), переведены `SiteSettingsService`, `CatalogCacheService` и `ContentCacheService` без ослабления защиты `serializable_classes = false`.
+- **Ключевые файлы и артефакты:**
+  - `app/Providers/Filament/AdminPanelProvider.php`
+  - `app/Filament/Support/{AdminNavigationGroup,TranslatableTabs,MediaUpload,SitePreviewUrl,CrmSyncHelper}.php`
+  - `app/Filament/Resources/{Posts,PostCategories,Pages,Stories,Faqs,Cities,Packages,AddonServices,LeadSubmissions,TeamMembers,Users}/**`
+  - `app/Filament/Pages/ManageSiteSettings.php`
+  - `app/Filament/Widgets/{StatsOverviewWidget,RecentLeadsWidget}.php`
+  - `app/Services/{ContentCacheService,CatalogCacheService,SiteSettingsService}.php`, `app/Support/{CacheKeys,CacheModelHydrator}.php`
+  - `tests/Feature/FilamentAdminPanelTest.php`
+- **Проверки (тесты, линтеры, браузер):**
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Pint (`passed`), PHPLint (`186 files OK`), Composer/npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build, Pest (`54 passed`, `7014 assertions`, включая регрессионный тест сериализации `database`-кэша с `serializable_classes = false`).
+  - Проведена живая проверка в Chrome через `playwriter` на `https://ladyneli-web.test/admin`: вход админом, логотип `Lady-Neli-Wordmark.svg` и фавикон `favicon.svg` загружаются, все 4 группы навигации на русском, прокликаны все 12 разделов, проверены 7 вкладок в `PostResource` (`RU ✓` .. `HE · RTL ✓`, `AR · RTL ✓`, `74` RTL-узла), кнопка «Синхронизировать с CRM» в Пакетах, «Очистить кэш сайта» в Настройках, скрытие самоудаления в `Users`, `0` ошибок 4xx/5xx и `0` JS-ошибок в консоли.
+- **Заметки и ограничения для следующей сессии:**
+  - На этапе 4 подключить `SyncCrmCatalogAction::run()` в `App\Filament\Support\CrmSyncHelper::syncCatalogHeaderAction()` и диспатч `PushLeadToVtigerJob` в `CrmSyncHelper::retryLeadSync()`, а также задать `VTIGER_URL` в `.env` для прямых ссылок на лиды.
+  - Все сервисы кэширования обязаны кэшировать только скалярные массивы (через `CacheModelHydrator`), чтобы не нарушать Laravel 13 `cache.serializable_classes = false`.
+  - Следующий шаг: запуск **Этапа 4** в `/data/web/ladyneli-web` (сквозная интеграция с Vtiger CRM).
 
 ---
 

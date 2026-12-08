@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Models;
 
 use App\Models\Concerns\HasTranslations;
+use App\Services\ContentCacheService;
 use Database\Factories\PostCategoryFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -36,6 +37,16 @@ class PostCategory extends Model
             'name' => 'array',
             'description' => 'array',
         ];
+    }
+
+    protected static function booted(): void
+    {
+        $clearCache = static function (): void {
+            resolve(ContentCacheService::class)->forgetPostCategories();
+        };
+
+        static::saved($clearCache);
+        static::deleted($clearCache);
     }
 
     /**

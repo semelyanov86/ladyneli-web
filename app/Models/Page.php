@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Models;
 
 use App\Models\Concerns\HasTranslations;
+use App\Services\ContentCacheService;
 use Database\Factories\PageFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -44,6 +45,23 @@ class Page extends Model
             'seo_title' => 'array',
             'seo_description' => 'array',
         ];
+    }
+
+    protected static function booted(): void
+    {
+        $clearCache = static function (self $page): void {
+            $slugs = [$page->slug];
+            $originalSlug = $page->getOriginal('slug');
+
+            if (is_string($originalSlug) && $originalSlug !== '' && $originalSlug !== $page->slug) {
+                $slugs[] = $originalSlug;
+            }
+
+            resolve(ContentCacheService::class)->forgetPages($slugs);
+        };
+
+        static::saved($clearCache);
+        static::deleted($clearCache);
     }
 
     /**

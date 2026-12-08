@@ -6,6 +6,7 @@ namespace App\Models;
 
 use App\Enums\PostTargetForm;
 use App\Models\Concerns\HasTranslations;
+use App\Services\ContentCacheService;
 use Database\Factories\PostFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -65,6 +66,23 @@ class Post extends Model
             'seo_title' => 'array',
             'seo_description' => 'array',
         ];
+    }
+
+    protected static function booted(): void
+    {
+        $clearCache = static function (self $post): void {
+            $slugs = [$post->slug];
+            $originalSlug = $post->getOriginal('slug');
+
+            if (is_string($originalSlug) && $originalSlug !== '' && $originalSlug !== $post->slug) {
+                $slugs[] = $originalSlug;
+            }
+
+            resolve(ContentCacheService::class)->forgetPosts($slugs);
+        };
+
+        static::saved($clearCache);
+        static::deleted($clearCache);
     }
 
     /**

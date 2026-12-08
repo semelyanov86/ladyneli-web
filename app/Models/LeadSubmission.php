@@ -7,6 +7,7 @@ namespace App\Models;
 use App\Enums\CrmSyncStatus;
 use App\Enums\LeadFormId;
 use App\Enums\Locale;
+use Carbon\CarbonInterface;
 use Database\Factories\LeadSubmissionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -14,6 +15,19 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
+/**
+ * @property LeadFormId $form_id
+ * @property Locale $locale
+ * @property CarbonInterface|null $desired_date
+ * @property list<string>|null $inquiry_topics
+ * @property array<string, mixed>|null $form_payload
+ * @property array<string, mixed>|null $attribution
+ * @property bool $consent_analytics
+ * @property bool $consent_marketing
+ * @property CrmSyncStatus $crm_status
+ * @property int $crm_attempts
+ * @property CarbonInterface|null $crm_synced_at
+ */
 #[Fillable([
     'external_lead_id',
     'form_id',

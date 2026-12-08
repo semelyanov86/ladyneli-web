@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Models;
 
 use App\Models\Concerns\HasTranslations;
+use App\Services\ContentCacheService;
 use Database\Factories\StoryFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Scope;
@@ -46,6 +47,16 @@ class Story extends Model
             'quote' => 'array',
             'body' => 'array',
         ];
+    }
+
+    protected static function booted(): void
+    {
+        $clearCache = static function (): void {
+            resolve(ContentCacheService::class)->forgetStories();
+        };
+
+        static::saved($clearCache);
+        static::deleted($clearCache);
     }
 
     /**
