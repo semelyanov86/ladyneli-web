@@ -7,6 +7,13 @@
       "source": "Mindrally/skills",
       "sourceType": "github"
     },
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
     "laravel-blade-component-patterns": {
       "commit": "8868214ee3fe0eee4e865dd07dbb9832a05b6ddc",
       "computedHash": "bd8a236bca27ceb4916adfa22a8d44fce22aa9ac1a4357d6379dd535bc2bbccb",
