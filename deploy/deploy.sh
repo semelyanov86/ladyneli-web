@@ -53,8 +53,8 @@ mkdir -p \
     storage/framework/views \
     storage/logs
 
-chmod -R u+rwX,g+rwX,o-rwx storage bootstrap/cache
-find storage bootstrap/cache -type d -exec chmod g+s {} +
+find storage bootstrap/cache -user "$(id -un)" -type d -exec chmod 2770 {} +
+find storage bootstrap/cache -user "$(id -un)" -type f -exec chmod u+rw,g+rw,o-rwx {} +
 
 echo "==> Publishing public storage link and Filament assets"
 php8.5 artisan storage:link --no-interaction >/dev/null 2>&1 || true
