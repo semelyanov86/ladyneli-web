@@ -23,6 +23,9 @@ const paddingAroundControl = controlStatements.flatMap((stmt) => [
 export default [
     {
         ignores: [
+            '.agents/**',
+            '.claude/**',
+            '.codex/**',
             'vendor/**',
             'vendor-bin/**',
             'node_modules/**',
