@@ -1,0 +1,73 @@
+name: CD
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: CI
+    uses: ./.github/workflows/ci.yml
+
+  deploy:
+    name: Deploy to production
+    needs: ci
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    concurrency:
+      group: deploy-ladyneli-web-production
+      cancel-in-progress: false
+
+    steps:
+      - name: Deploy ${{ github.sha }} to server
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ vars.DEPLOY_PORT }}
+          DEPLOY_USER: ${{ vars.DEPLOY_USER }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts_deploy
+
+          output=$(ssh -i ~/.ssh/deploy_key -p "${DEPLOY_PORT:-22}" \
+            -o IdentitiesOnly=yes \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$HOME/.ssh/known_hosts_deploy" \
+            -o ServerAliveInterval=30 \
+            "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "$SHA")
+
+          echo "$output"
+          deployed=$(printf '%s\n' "$output" | sed -n 's/^deployed=//p' | tail -n 1)
+          echo "Deployed SHA on server: $deployed"
+          test "$deployed" = "$SHA"
+
+      - name: Verify website health over HTTPS
+        env:
+          HEALTHCHECK_URL: ${{ vars.HEALTHCHECK_URL }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${HEALTHCHECK_URL:-}" ]]; then
+            echo "HEALTHCHECK_URL not set, skipping external healthcheck"
+            exit 0
+          fi
+          base_url="${HEALTHCHECK_URL%/}"
+
+          up_code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 "${base_url}/up")
+          echo "Healthcheck /up HTTP status: $up_code"
+          test "$up_code" -eq 200
+
+          home_code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 20 "${base_url}/")
+          echo "Healthcheck / HTTP status: $home_code"
+          test "$home_code" -eq 200
