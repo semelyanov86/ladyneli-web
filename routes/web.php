@@ -3,9 +3,17 @@
 declare(strict_types=1);
 
 use App\Enums\Locale;
+use App\Http\Controllers\AboutController;
+use App\Http\Controllers\CityController;
+use App\Http\Controllers\CmsPageController;
+use App\Http\Controllers\ContactsController;
+use App\Http\Controllers\GuideController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\LeadSubmissionController;
+use App\Http\Controllers\PackagesController;
+use App\Http\Controllers\ServicesController;
 use App\Http\Controllers\SiteSectionController;
+use App\Http\Controllers\StoriesController;
 use App\Services\LocalizedUrlService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -28,20 +36,26 @@ Route::prefix('{locale}')
             ->name('localized.leads.store');
 
         Route::get('/documents', [SiteSectionController::class, 'documents'])->name('localized.documents');
-        Route::get('/guide', [SiteSectionController::class, 'guide'])->name('localized.guide');
-        Route::get('/packages', [SiteSectionController::class, 'packages'])->name('localized.packages');
-        Route::get('/services', [SiteSectionController::class, 'services'])->name('localized.services');
-        Route::get('/cities/{slug}', [SiteSectionController::class, 'city'])->name('localized.city.show');
-        Route::get('/about', [SiteSectionController::class, 'about'])->name('localized.about');
-        Route::get('/stories', [SiteSectionController::class, 'stories'])->name('localized.stories');
-        Route::get('/contacts', [SiteSectionController::class, 'contacts'])->name('localized.contacts');
+        Route::get('/guide', GuideController::class)->name('localized.guide');
+        Route::get('/packages', PackagesController::class)->name('localized.packages');
+        Route::get('/services', ServicesController::class)->name('localized.services');
+        Route::get('/cities/{slug}', CityController::class)
+            ->where('slug', '[a-z0-9-]+')
+            ->name('localized.city.show');
+        Route::get('/about', AboutController::class)->name('localized.about');
+        Route::get('/stories', StoriesController::class)->name('localized.stories');
+        Route::get('/contacts', ContactsController::class)->name('localized.contacts');
         Route::get('/blog', [SiteSectionController::class, 'blogIndex'])->name('localized.blog.index');
         Route::get('/blog/{slug}', [SiteSectionController::class, 'blogShow'])->name('localized.blog.show');
-        Route::get('/privacy', [SiteSectionController::class, 'privacy'])->name('localized.privacy');
-        Route::get('/terms', [SiteSectionController::class, 'terms'])->name('localized.terms');
+        Route::get('/privacy', [CmsPageController::class, 'privacy'])->name('localized.privacy');
+        Route::get('/terms', [CmsPageController::class, 'terms'])->name('localized.terms');
         Route::get('/photo-credits', [SiteSectionController::class, 'credits'])->name('localized.credits');
 
-        Route::get('/{slug}', [SiteSectionController::class, 'page'])
+        Route::get('/pages/{slug}', [CmsPageController::class, 'show'])
             ->where('slug', '[a-z0-9-]+')
             ->name('localized.page.show');
+
+        Route::get('/{slug}', [CmsPageController::class, 'show'])
+            ->where('slug', '[a-z0-9-]+')
+            ->name('localized.page.alias');
     });

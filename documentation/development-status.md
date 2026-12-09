@@ -20,7 +20,7 @@
 | **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `done` | 2026-12-08 | `main` |
 | **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `done` | 2026-12-08 | `main` |
 | **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `done` | 2026-12-09 | `main` |
-| **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `pending` | — | — |
+| **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `done` | 2026-12-09 | `main` |
 | **7** | `/data/web/ladyneli-web` | Интерактивные формы (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`) | `pending` | — | — |
 | **8** | `/data/web/ladyneli-web` | SEO, Google PageSpeed (Core Web Vitals), полный QA по брендбуку и продакшен-деплой | `pending` | — | — |
 
@@ -262,6 +262,39 @@
   - Не смешивать Tailwind `grid` с unlayered `.grid` из `public/assets/system.css` внутри форм и карточек — использовать `.ln-form-stack` / `.ln-form-row-2` или `flex`.
   - В `public/assets/img/` размещены 11 лицензионных stand-in фотографий Wikimedia Commons (задокументированы в `public/assets/img/credits.json` и на `/{locale}/photo-credits`) — подлежат замене при поступлении оригинального фотоархива клиента.
   - Следующий шаг: запуск **Этапа 6** в `/data/web/ladyneli-web` (коммерческие и инфо-страницы).
+
+### 2026-12-09 — Этап 6: Коммерческие, городские, трастовые и CMS-управляемые страницы (7 языков + RTL)
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Реализованы 8 выделенных Octane-safe контроллеров (`PackagesController`, `CityController`, `ServicesController`, `GuideController`, `AboutController`, `StoriesController`, `ContactsController`, `CmsPageController`) с чтением исключительно из `CatalogCacheService`, `ContentCacheService` и `SiteSettingsService`, очищен `SiteSectionController` (оставлены только маршруты Этапа 7 и `credits`), обновлены маршруты в `routes/web.php` (включая `/{locale}/pages/{slug}` → `localized.page.show`, `/{locale}/privacy`, `/{locale}/terms` и алиас `/{locale}/{slug}` → `localized.page.alias`).
+  - Созданы полные 7-язычные переводы `lang/{ru,en,de,tr,ka,he,ar}/pages.php` со строгим паритетом ключей (подключены в `TranslationParityTest`), без упоминаний `Bineli` и с сохранением `Lady Neli` / `Lady Neli LLC` латиницей.
+  - Созданы переиспользуемые Blade-компоненты (`<x-site.breadcrumbs>`, `<x-site.package-card>`, `<x-site.inline-f04>`) и Alpine-компоненты `packageCatalogFilter` и `addonBuilder` в `resources/js/app.js`.
+  - Реализованы все 8 типов страниц в единой дизайн-системе Брендбука v2.0 (7 языков + RTL):
+    - **`/{locale}/packages` (`pages/packages.blade.php`):** витрина 4 базовых пакетов + живой фильтр по городам (`tbilisi`/`batumi`/`kutaisi`) и форматам (`registration`/`ceremony`/`wedding_day`), актуальные цены CRM (`price_eur`, `weekend_price_eur`, `price_is_from`, `processing_days`, `includes`), прозрачный блок «Входит в базовый пакет / Оплачивается отдельно», CTA к `F03` (`?mode=estimate&city=...&package=...#estimate-form`) и ссылки на 3 города.
+    - **`/{locale}/cities/{slug}` (`pages/city.blade.php`):** локализованный hero с аутентичным фото и стартовой ценой, локации из `places_json`, советы по маршруту `route_advice`, городские пакеты на светлом фоне с CTA к `F03`, релевантные допуслуги города и ссылки на 2 других города.
+    - **`/{locale}/services` (`pages/services.blade.php`):** группировка допуслуг по категориям `AddonCategory` + интерактивный «Конструктор дополнений» на Alpine.js с фильтром по городу/категории, живым суммированием фиксированных позиций (`dir="ltr"`), явной пометкой «по расчёту» для позиций с `price_is_from` и динамической передачей выбранных услуг в `F03` (`?mode=estimate&addons=...[&city=...]#estimate-form`).
+    - **`/{locale}/guide` (`pages/guide.blade.php`):** открывается сразу без ввода контактов; контент из `Page(slug=guide)` (7 шагов, 4 категории расходов, чек-лист), таблица сравнения предложений, кнопка печати и аккуратный `@media print`.
+    - **`/{locale}/about` (`pages/about.blade.php`):** контент `Page(slug=about)`, блок команды из `TeamMember` (Илья Билецкий 10+ лет практики отдельно от юрлица `Lady Neli LLC` + Евгения) и встроенная форма `F04`.
+    - **`/{locale}/stories` (`pages/stories.blade.php`):** карточки структурированных кейсов из `Story` (город, юрисдикции, цитата, раскрываемые этапы) и честное пояснение публикации только с письменного разрешения пары.
+    - **`/{locale}/contacts` (`pages/contacts.blade.php`):** официальные каналы из `SiteSettingsService` (WhatsApp, Telegram, Viber, телефон с `dir="ltr"`, Email), часы работы, юрданные `Lady Neli LLC`, чек-лист первого сообщения и встроенная форма `F04`.
+    - **`/{locale}/pages/{slug}`, `/{locale}/privacy`, `/{locale}/terms` (`pages/cms-page.blade.php`):** универсальный шаблон управляемых из Filament страниц (`documents-overview`, `apostille-translation` с якорями `#for-germany`/`#for-israel`, `privacy`, `terms` и любых новых страниц `PageResource`) с оглавлением, перелинковкой и контекстным CTA.
+  - **CSS-находка из живого браузерного QA:** `public/assets/system.css` задавал фиксированную высоту `100svh`/`100lvh` на все `main > section` (с повышенной специфичностью `:not(.hero)` на `<=1279px`), что ломало вертикальный поток многокарточных внутренних страниц и вызывало наложение на футер. Добавлены целевые переопределения `main#top > section.ln-inner-hero` и `main#top > section.ln-page-section` (`height: auto; min-height: 0;`) в `resources/css/app.css`, не затрагивающие ритм Главной страницы, а также перенос длинных кнопок в карточках и при `<=639px` + правила `@media print`.
+  - В `app/Models/AddonService.php` добавлен PHPDoc `@property AddonCategory $category` (по конвенции `LeadSubmission`) для точного вывода типов под Larastan `level: max`.
+- **Ключевые файлы и артефакты:**
+  - `app/Http/Controllers/{PackagesController,CityController,ServicesController,GuideController,AboutController,StoriesController,ContactsController,CmsPageController,SiteSectionController}.php`
+  - `routes/web.php`, `app/Models/AddonService.php`
+  - `resources/views/components/site/{breadcrumbs,package-card,inline-f04}.blade.php`
+  - `resources/views/pages/{packages,city,services,guide,about,stories,contacts,cms-page}.blade.php`
+  - `resources/css/app.css`, `resources/js/app.js`
+  - `lang/{ru,en,de,tr,ka,he,ar}/pages.php`
+  - `tests/Feature/{CommercialAndInfoPagesTest,TranslationParityTest}.php`
+- **Проверки (тесты, линтеры, браузер):**
+  - Живой Chrome QA через `playwriter` на `https://ladyneli-web.test`: 53 прогона по 20 маршрутам (`1440px`, `390px`, `320px` + RTL `/he/*` и `/ar/*`) — `0` переполнений, `0` битых изображений, `0` консольных/JS-ошибок, `0` сетевых ошибок 4xx/5xx; проверены фильтры `/ru/packages` (4 Тбилиси / 3 Батуми / 9 всего), конструктор допуслуг `/ru/services` (`+ 270 €` + «по расчёту» + передача `addons=` в URL `F03`), эмуляция `@media print` на `/ru/guide`, RTL и `dir="ltr"` телефона/логотипа на `/he/contacts`, визуально проверены скриншоты desktop/mobile/RTL.
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Pint (`passed`), PHPLint (`267 files OK`), Composer/npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build, Pest (`108 passed`, `13715 assertions`).
+- **Заметки и ограничения для следующей сессии:**
+  - Контракт query-параметров ссылок в `F03` (`/{locale}/documents?mode=estimate...#estimate-form`) зафиксирован для Этапа 7: `mode=estimate`, `city={city.slug}` (`tbilisi`/`batumi`/`kutaisi`), `package={package.slug}` (`tbilisi-classic-for-two` и т.д.), `addons={comma-separated addon slugs}` (например, `urgent-apostille,second-certificate-with-apostille,live-floral-arch`).
+  - Встроенные формы `F04` на `/about` (`source_topic=about`) и `/contacts` (`source_topic=contacts`) уже используют `POST /{locale}/leads` и `inlineLeadForm`.
+  - Следующий шаг: запуск **Этапа 7** в `/data/web/ladyneli-web` (интерактивные формы `F01`–`F06` на `/documents` и мультиязычный Блог `B01`–`B16`).
 
 ---
 

@@ -234,6 +234,131 @@ function initAlpineComponents() {
             this.selectedTopics = [];
         },
     }));
+
+    Alpine.data('packageCatalogFilter', (entries = []) => ({
+        entries,
+        selectedCity: 'all',
+        selectedFormat: 'all',
+        setCity(citySlug) {
+            this.selectedCity = citySlug;
+        },
+        setFormat(formatValue) {
+            this.selectedFormat = formatValue;
+        },
+        reset() {
+            this.selectedCity = 'all';
+            this.selectedFormat = 'all';
+        },
+        matches(citySlug, formatValue) {
+            const cityOk = this.selectedCity === 'all' || this.selectedCity === citySlug;
+            const formatOk = this.selectedFormat === 'all' || this.selectedFormat === formatValue;
+
+            return cityOk && formatOk;
+        },
+        get visibleCount() {
+            return this.entries.filter((entry) => this.matches(entry.city, entry.format)).length;
+        },
+    }));
+
+    Alpine.data('addonBuilder', (config = {}) => ({
+        items: Array.isArray(config.items) ? config.items : [],
+        baseUrl: typeof config.baseUrl === 'string' ? config.baseUrl : '',
+        activeCity:
+            typeof config.initialCity === 'string' && config.initialCity !== ''
+                ? config.initialCity
+                : 'all',
+        activeCategory: 'all',
+        selectedSlugs: [],
+        setCity(citySlug) {
+            this.activeCity = citySlug;
+
+            if (citySlug !== 'all') {
+                this.selectedSlugs = this.selectedSlugs.filter((slug) => {
+                    const item = this.items.find((entry) => entry.slug === slug);
+
+                    return Boolean(
+                        item && (item.city_scope === 'all' || item.city_scope === citySlug),
+                    );
+                });
+            }
+        },
+        setCategory(category) {
+            this.activeCategory = category;
+        },
+        isCardVisible(category, cityScope) {
+            const categoryOk = this.activeCategory === 'all' || this.activeCategory === category;
+            const cityOk =
+                this.activeCity === 'all' || cityScope === 'all' || cityScope === this.activeCity;
+
+            return categoryOk && cityOk;
+        },
+        isGroupVisible(category) {
+            if (this.activeCategory !== 'all' && this.activeCategory !== category) {
+                return false;
+            }
+
+            return this.items.some(
+                (item) =>
+                    item.category === category &&
+                    (this.activeCity === 'all' ||
+                        item.city_scope === 'all' ||
+                        item.city_scope === this.activeCity),
+            );
+        },
+        toggle(slug) {
+            if (this.selectedSlugs.includes(slug)) {
+                this.selectedSlugs = this.selectedSlugs.filter((entry) => entry !== slug);
+
+                return;
+            }
+
+            this.selectedSlugs = [...this.selectedSlugs, slug];
+        },
+        remove(slug) {
+            this.selectedSlugs = this.selectedSlugs.filter((entry) => entry !== slug);
+        },
+        reset() {
+            this.selectedSlugs = [];
+        },
+        isSelected(slug) {
+            return this.selectedSlugs.includes(slug);
+        },
+        get selectedItems() {
+            return this.selectedSlugs
+                .map((slug) => this.items.find((entry) => entry.slug === slug))
+                .filter(Boolean);
+        },
+        get fixedTotal() {
+            return this.selectedItems
+                .filter((item) => !item.price_is_from)
+                .reduce((sum, item) => sum + Number(item.price_eur || 0), 0);
+        },
+        get hasFixedItems() {
+            return this.selectedItems.some((item) => !item.price_is_from);
+        },
+        get hasVariableItems() {
+            return this.selectedItems.some((item) => Boolean(item.price_is_from));
+        },
+        get formattedFixedTotal() {
+            const rounded = Math.round(this.fixedTotal);
+
+            return `${String(rounded).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00A0')}\u00A0€`;
+        },
+        get estimateUrl() {
+            const params = new URLSearchParams();
+            params.set('mode', 'estimate');
+
+            if (this.activeCity !== 'all') {
+                params.set('city', this.activeCity);
+            }
+
+            if (this.selectedSlugs.length > 0) {
+                params.set('addons', this.selectedSlugs.join(','));
+            }
+
+            return `${this.baseUrl}?${params.toString()}#estimate-form`;
+        },
+    }));
 }
 
 initConsentDefaults();

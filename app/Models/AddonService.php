@@ -14,6 +14,12 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
+/**
+ * @property AddonCategory $category
+ * @property bool $price_is_from
+ * @property bool $is_active
+ * @property int $sort_order
+ */
 #[Fillable([
     'crm_code',
     'vtiger_id',
