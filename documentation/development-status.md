@@ -22,7 +22,7 @@
 | **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `done` | 2026-12-09 | `main` |
 | **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `done` | 2026-12-09 | `main` |
 | **7** | `/data/web/ladyneli-web` | Интерактивные формы (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`) | `done` | 2026-12-09 | `main` |
-| **8** | `/data/web/ladyneli-web` | SEO, Google PageSpeed (Core Web Vitals), полный QA по брендбуку и продакшен-деплой | `pending` | — | — |
+| **8** | `/data/web/ladyneli-web` | SEO, Google PageSpeed (Core Web Vitals), полный QA по брендбуку и продакшен-деплой | `done` | 2026-12-09 | `4c43d59` |
 
 Легенда статусов: `pending` · `in_progress` · `done` · `blocked`
 
@@ -73,7 +73,7 @@
 
 - [ ] Подтвердить финальные официальные каналы связи Lady Neli LLC (WhatsApp, Telegram по Грузии, Viber, телефон, email, адрес офиса в Тбилиси).
 - [ ] Передать оригиналы фотографий основателя Ильи Билецкого, локального координатора и реальных пар из клиентского архива.
-- [ ] Подключить боевые ID Google Analytics 4 / GTM / Google Ads и при необходимости настроить `api_website` Access Key в продакшен `.env` (`/var/www/ladyneli-web/.env`).
+- [ ] Подключить боевые ID Google Analytics 4 / GTM / Google Ads в Filament (`Настройки сайта`); боевая интеграция Vtiger CRM (`api_website`, `VTIGER_*` в `/var/www/ladyneli-web/.env`) настроена и верифицирована на проде.
 
 ---
 
@@ -330,6 +330,45 @@
   - Все маршруты публичного сайта и формы `F01`–`F06` + 16 статей `B01`–`B16` на 7 языках полностью реализованы; превью-шаблонов больше нет.
   - В `RateLimiter::for('lead-submissions')` лимиты разделены по IP (`10/min`, `60/hour`) и по сессии (`10/min`), чтобы исключить обход лимита при сбросе cookies.
   - Следующий шаг: запуск **Этапа 8** в `/data/web/ladyneli-web` (SEO, sitemap/robots/JSON-LD, Google PageSpeed Core Web Vitals, финальный QA по брендбуку и продакшен-деплой).
+
+### 2026-12-09 — Этап 8 (финальный): Техническое SEO, Core Web Vitals / PageSpeed, полный QA по Брендбуку v2.0 и продакшен-релиз
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · `4c43d59` (ветка `main`, CD Run `48394421870`)
+- **Что сделано:**
+  - Реализовано техническое SEO на всех 7 языках (`ru`, `en`, `de`, `tr`, `ka`, `he`, `ar`):
+    - Динамический кэшируемый stateless-эндпоинт `GET /sitemap.xml` (`App\Services\SitemapService`, `App\Http\Controllers\SitemapController`, `CacheKeys::SITEMAP_XML`, 224 `<url>` записи с `<xhtml:link rel="alternate" hreflang="..." />` + `x-default`, `lastmod`, `Cache-Control: public, max-age=3600`, без `Set-Cookie`) с автоинвалидацией при изменении городов, статей и страниц (`CatalogCacheService`, `ContentCacheService`).
+    - Динамический stateless-эндпоинт `GET /robots.txt` (`App\Http\Controllers\RobotsController`, удалён статический `public/robots.txt`) с `Disallow: /admin`, `Disallow: /api` и `Sitemap: https://ladyneli-web.bineli.de/sitemap.xml`.
+    - Структурированные данные **JSON-LD** (`App\Services\StructuredDataService`): глобальный `Organization` + `LocalBusiness` (`Lady Neli LLC`, Грузия), автоматический `BreadcrumbList` из `<x-site.breadcrumbs>`, `FAQPage` на главной, `Article` на статьях `B01`–`B16`, `Service` + `Offer` / `OfferCatalog` на страницах городов, пакетов и допуслуг.
+    - Очистка `canonical` и `hreflang` от tracking/UTM/mode-параметров и нормализация CMS-алиасов (`LocalizedUrlService::canonicalUrlForLocale`, `canonicalHreflangAlternates`, `resolveCanonicalRelativePath`), расширенные OpenGraph (`og:locale:alternate`, `og:type=article`, `article:*`, `og:image`) и Twitter-карточки в `resources/views/layouts/app.blade.php`.
+    - Локализованные брендированные страницы ошибок `404` и `500` (`resources/views/errors/{layout,404,500}.blade.php`) с поддержкой RTL (`he`, `ar`), `noindex, follow`, локальным шрифтом `Noto Sans` и нулевой зависимостью от БД/кэша при `500`.
+  - Оптимизированы производительность, N+1, изображения и Octane-безопасность:
+    - Включён `Model::preventLazyLoading(! $this->app->isProduction())` в `AppServiceProvider::boot()`.
+    - Убран конструкторный `Request` из `App\View\Composers\LayoutComposer` (разрешается через `request()` внутри `compose()`, Octane-safe).
+    - Создан `App\Support\ResponsiveImage`, сгенерированы адаптивные WebP-варианты (`catalog-batumi-*`, `catalog-kutaisi-1080w`, `blog-category-atlas-*`), пересжаты мобильный/десктопный hero и городские фото, добавлены `srcset`/`sizes`, `width`/`height` (CLS = 0) и `<link rel="preload" as="image">` для LCP; удалена неиспользуемая таблица `/assets/icons/icon.css`; исправлена WCAG Label-in-Name на переключателе языков в `header.blade.php` и мобильные высоты CTA / tap-targets (`min-h-[44px]` на `max-md`, компактная подпись `F06` в `lang/ru/forms.php`).
+    - Настроены заголовки `Cache-Control: public, max-age=31536000, immutable` для `/build/*`, `/fonts/*`, `/images/*`, `/assets/*`, `/favicon.{svg,ico}` в `deploy/Caddyfile` (в паре с `encode zstd br gzip`) и `public/.htaccess`.
+  - В `database/factories/PostFactory.php` диапазон генерации `code` сдвинут в `B100`–`B999`, чтобы исключить случайные коллизии с сидированными `B01`–`B16` в тестах.
+- **Ключевые файлы и артефакты:**
+  - `app/Services/{SitemapService,StructuredDataService,LocalizedUrlService,CatalogCacheService,ContentCacheService}.php`
+  - `app/Http/Controllers/{SitemapController,RobotsController}.php`, `app/Support/{CacheKeys,ResponsiveImage}.php`, `app/View/Composers/LayoutComposer.php`, `app/Providers/AppServiceProvider.php`, `routes/web.php`
+  - `resources/views/errors/{layout,404,500}.blade.php`, `resources/views/layouts/app.blade.php`, `resources/views/components/site/{breadcrumbs,header}.blade.php`, `resources/views/pages/{home,city,packages,services,about,stories,blog/index,blog/show}.blade.php`
+  - `deploy/Caddyfile`, `public/.htaccess`, `public/images/content/*`
+  - `tests/Feature/TechnicalSeoAndPerformanceTest.php`
+- **Проверки (тесты, линтеры, брендбук, продакшен и PageSpeed/Lighthouse):**
+  - `task all` — 100% зелёный: Rector (`0 errors`), Pint (`passed`), PHPLint (`286 files OK`), Composer/npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build (`175ms`), Pest (**`152 passed`, `17034 assertions`**).
+  - `design-taste-frontend`: `gate.mjs` → **`GATE: PASS`** (`0` open FAIL); `perf.mjs` по 6 маршрутам → **`0 FAIL`** на всех страницах.
+  - Полный браузерный аудит Брендбука v2.0 (раздел 7) через `playwriter`: **84/84** проверок (`320px`, `390px`, `414px` × 7 языков × главная, пакеты, длинная статья `B02`, `F01`) — `0` переполнений, `0` CTA < 48px, `0` упоминаний `Bineli`, RTL (`he`, `ar`) и локализованная `404` подтверждены.
+  - Продакшен-деплой (`https://ladyneli-web.bineli.de`, CD Run `48394421870`):
+    - HTTP `200 OK` по HTTP/2 + Brotli + `immutable` на `/up`, `/ru`, `/en`, `/de`, `/tr`, `/ka`, `/he`, `/ar`, `/sitemap.xml` (224 URL), `/robots.txt`, `/admin`; контент наполнен сидером.
+    - `php8.5 artisan crm:healthcheck` → `OK` по всем 4 модулям (`Leads` 87, `Products` 48, `Services` 34, `Faq` 17); `php8.5 artisan crm:sync-catalog` → синхронизированы `9` пакетов, `10` допуслуг, `6` FAQ (`0` ошибок).
+    - Живой end-to-end тест лида `TEST` через боевую форму `F05` с `utm_*`/`gclid` → доставка в `https://ladyneli.bineli.de` за 4 сек (`10x31`, `leadsource=Google Ads`, все `ln_*` поля заполнены) → тестовый лид полностью удалён из БД сайта и CRM.
+  - **Боевые метрики Lighthouse на `https://ladyneli-web.bineli.de` (Mobile / Desktop):**
+    - `/ru`: Perf **`99` / `100`**, A11y **`100`**, BP **`100`**, SEO **`100`** (Mobile LCP `1.8 s`, CLS `0`; Desktop LCP `0.6 s`, CLS `0`)
+    - `/he` (RTL): Perf **`99` / `99`**, A11y **`100`**, BP **`100`**, SEO **`100`** (Mobile LCP `1.9 s`, CLS `0`; Desktop LCP `0.6 s`, CLS `0`)
+    - `/ru/cities/tbilisi`: Perf **`92` / `100`**, A11y **`100`**, BP **`100`**, SEO **`100`** (Mobile LCP `1.9 s`, CLS `0`; Desktop LCP `0.4 s`, CLS `0.013`)
+    - `/en/packages`: Perf **`98` / `100`**, A11y **`100`**, BP **`100`**, SEO **`100`** (Mobile LCP `1.9 s`, CLS `0`; Desktop LCP `0.5 s`, CLS `0`)
+    - `/ru/blog/02-previous-marriage`: Perf **`99` / `100`**, A11y **`100`**, BP **`100`**, SEO **`100`** (Mobile LCP `1.7 s`, CLS `0`; Desktop LCP `0.4 s`, CLS `0`)
+    - `/ru/documents`: Perf **`99` / `100`**, A11y **`100`**, BP **`100`**, SEO **`100`** (Mobile LCP `1.3 s`, CLS `0`; Desktop LCP `0.4 s`, CLS `0.048`)
+- **Итог проекта:**
+  - Все 9 этапов (Этап 0 в CRM + Этапы 1–8 в веб-приложении) завершены и выведены в продакшен. Оставшиеся открытые пункты в разделе 4 носят чисто контентно-организационный характер (боевые каналы связи, клиентский фотоархив вместо stand-in фото, боевые ID GA4/GTM/Google Ads в Filament).
 
 ---
 
