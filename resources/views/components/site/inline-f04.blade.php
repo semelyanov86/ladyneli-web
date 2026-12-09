@@ -31,10 +31,31 @@
         </div>
     @endif
 
+    @if (session('lead_submitted.form_id') === 'F04')
+        <div class="ln-form-status" role="status" aria-live="polite">
+            <p class="mb-1 font-semibold">{{ session('lead_submitted.title') }}</p>
+            <p class="m-0">{{ session('lead_submitted.message') }}</p>
+            @if (session('lead_submitted.external_lead_id'))
+                <p class="mt-2 mb-0 text-sm font-medium">
+                    <span>{{ __('forms.common.reference_number') }}:</span>
+                    <span class="ln-ltr font-mono">{{
+                        session(
+                            'lead_submitted.external_lead_id',
+                        )
+                    }}</span>
+                </p>
+            @endif
+        </div>
+    @endif
+
     <template x-if="submitted">
         <div class="ln-form-status" role="status" aria-live="polite">
             <p class="mb-1 font-semibold">{{ __('forms.f04.done_title') }}</p>
             <p class="m-0">{{ __('forms.f04.done_body') }}</p>
+            <p class="mt-2 mb-0 text-sm font-medium" x-show="leadRef">
+                <span>{{ __('forms.common.reference_number') }}:</span>
+                <span class="ln-ltr font-mono" x-text="leadRef"></span>
+            </p>
         </div>
     </template>
 
@@ -48,7 +69,7 @@
         novalidate
         class="ln-form-stack"
     >
-        @csrf
+        <x-site.lead-guard :id-prefix="$idPrefix" />
         <input type="hidden" name="form_id" value="F04" />
         <input type="hidden" name="source_topic" value="{{ $sourceTopic }}" />
 

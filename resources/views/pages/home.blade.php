@@ -398,6 +398,10 @@
                             <div class="ln-form-status" role="status" aria-live="polite">
                                 <p class="mb-1 font-semibold">{{ __('forms.f05.done_title') }}</p>
                                 <p class="m-0">{{ __('forms.f05.done_body') }}</p>
+                                <p class="mt-2 mb-0 text-sm font-medium" x-show="leadRef">
+                                    <span>{{ __('forms.common.reference_number') }}:</span>
+                                    <span class="ln-ltr font-mono" x-text="leadRef"></span>
+                                </p>
                             </div>
                         </template>
 
@@ -411,7 +415,7 @@
                             novalidate
                             class="ln-form-stack"
                         >
-                            @csrf
+                            <x-site.lead-guard id-prefix="home-f05" />
                             <input type="hidden" name="form_id" value="F05" />
 
                             <div class="ln-form-row-2">
@@ -1038,6 +1042,10 @@
                         <div class="ln-form-status" role="status" aria-live="polite">
                             <p class="mb-1 font-semibold">{{ __('forms.f06.done_title') }}</p>
                             <p class="m-0">{{ __('forms.f06.done_body') }}</p>
+                            <p class="mt-2 mb-0 text-sm font-medium" x-show="leadRef">
+                                <span>{{ __('forms.common.reference_number') }}:</span>
+                                <span class="ln-ltr font-mono" x-text="leadRef"></span>
+                            </p>
                         </div>
                     </template>
 
@@ -1051,7 +1059,7 @@
                         novalidate
                         class="ln-form-stack"
                     >
-                        @csrf
+                        <x-site.lead-guard id-prefix="home-f06" />
                         <input type="hidden" name="form_id" value="F06" />
 
                         <div class="ln-form-row-2">

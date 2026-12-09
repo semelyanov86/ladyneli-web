@@ -15,6 +15,9 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+/**
+ * @property PostTargetForm|null $target_form
+ */
 #[Fillable([
     'category_id',
     'code',

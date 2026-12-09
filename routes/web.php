@@ -4,9 +4,11 @@ declare(strict_types=1);
 
 use App\Enums\Locale;
 use App\Http\Controllers\AboutController;
+use App\Http\Controllers\BlogController;
 use App\Http\Controllers\CityController;
 use App\Http\Controllers\CmsPageController;
 use App\Http\Controllers\ContactsController;
+use App\Http\Controllers\DocumentsController;
 use App\Http\Controllers\GuideController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\LeadSubmissionController;
@@ -32,10 +34,10 @@ Route::prefix('{locale}')
         Route::get('/', [HomeController::class, 'index'])->name('localized.home');
 
         Route::post('/leads', [LeadSubmissionController::class, 'store'])
-            ->middleware('throttle:30,1')
+            ->middleware('throttle:lead-submissions')
             ->name('localized.leads.store');
 
-        Route::get('/documents', [SiteSectionController::class, 'documents'])->name('localized.documents');
+        Route::get('/documents', DocumentsController::class)->name('localized.documents');
         Route::get('/guide', GuideController::class)->name('localized.guide');
         Route::get('/packages', PackagesController::class)->name('localized.packages');
         Route::get('/services', ServicesController::class)->name('localized.services');
@@ -45,8 +47,10 @@ Route::prefix('{locale}')
         Route::get('/about', AboutController::class)->name('localized.about');
         Route::get('/stories', StoriesController::class)->name('localized.stories');
         Route::get('/contacts', ContactsController::class)->name('localized.contacts');
-        Route::get('/blog', [SiteSectionController::class, 'blogIndex'])->name('localized.blog.index');
-        Route::get('/blog/{slug}', [SiteSectionController::class, 'blogShow'])->name('localized.blog.show');
+        Route::get('/blog', [BlogController::class, 'index'])->name('localized.blog.index');
+        Route::get('/blog/{slug}', [BlogController::class, 'show'])
+            ->where('slug', '[a-z0-9-]+')
+            ->name('localized.blog.show');
         Route::get('/privacy', [CmsPageController::class, 'privacy'])->name('localized.privacy');
         Route::get('/terms', [CmsPageController::class, 'terms'])->name('localized.terms');
         Route::get('/photo-credits', [SiteSectionController::class, 'credits'])->name('localized.credits');

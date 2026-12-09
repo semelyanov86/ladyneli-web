@@ -21,7 +21,7 @@
 | **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `done` | 2026-12-08 | `main` |
 | **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `done` | 2026-12-09 | `main` |
 | **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `done` | 2026-12-09 | `main` |
-| **7** | `/data/web/ladyneli-web` | Интерактивные формы (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`) | `pending` | — | — |
+| **7** | `/data/web/ladyneli-web` | Интерактивные формы (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`) | `done` | 2026-12-09 | `main` |
 | **8** | `/data/web/ladyneli-web` | SEO, Google PageSpeed (Core Web Vitals), полный QA по брендбуку и продакшен-деплой | `pending` | — | — |
 
 Легенда статусов: `pending` · `in_progress` · `done` · `blocked`
@@ -295,6 +295,41 @@
   - Контракт query-параметров ссылок в `F03` (`/{locale}/documents?mode=estimate...#estimate-form`) зафиксирован для Этапа 7: `mode=estimate`, `city={city.slug}` (`tbilisi`/`batumi`/`kutaisi`), `package={package.slug}` (`tbilisi-classic-for-two` и т.д.), `addons={comma-separated addon slugs}` (например, `urgent-apostille,second-certificate-with-apostille,live-floral-arch`).
   - Встроенные формы `F04` на `/about` (`source_topic=about`) и `/contacts` (`source_topic=contacts`) уже используют `POST /{locale}/leads` и `inlineLeadForm`.
   - Следующий шаг: запуск **Этапа 7** в `/data/web/ladyneli-web` (интерактивные формы `F01`–`F06` на `/documents` и мультиязычный Блог `B01`–`B16`).
+
+### 2026-12-09 — Этап 7: Интерактивный хаб форм (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`)
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Усилен единый backend-приёмник заявок `POST /{locale}/leads` (`LeadSubmissionController` + `SubmitLeadRequest`, заменивший `StoreLeadSubmissionRequest`): строгая валидация по `form_id` (`F01`–`F06`), канальная проверка контакта (`WhatsApp`/`Telegram`/`Viber`/`Phone`/`Email`), защита от спама **без CAPTCHA** (невидимый honeypot `website_url`, минимальное время заполнения `form_started_at >= 2s` через компонент `<x-site.lead-guard />`, именованный `RateLimiter::for('lead-submissions')` по IP и сессии в `AppServiceProvider`), поддержка AJAX JSON (`201`) и обычного POST с graceful fallback (`session('lead_submitted')`), резолв `package_slug` → CRM `PackageTier` и `addons` → `crm_code` из `CatalogCacheService`, сохранение всех 27 полей атрибуции контракта + GDPR-согласий в `SubmitLeadAction` → очередь `SyncLeadToVtigerJob`.
+  - Обновлены клиентские модули `resources/js/attribution.js`, `resources/js/lead-form.js`, `resources/js/forms-hub.js` и `resources/js/app.js`: автозахват `source_article`/`source_topic`/`cta_id` из query-параметров и CTA-кнопок, строго без PII пуш события `lead_submitted` (`form_id`, `city`, `package`) в `window.dataLayer` при активном согласии Consent Mode v2 (`analytics`), отображение номера заявки `external_lead_id` на экранах подтверждения всех форм `F01`–`F06` (`modal-f04`, `inline-f04`, `home.blade.php`, `documents.blade.php`).
+  - Реализован интерактивный хаб документов и форм `/{locale}/documents` (`DocumentsController`, `resources/views/pages/documents.blade.php` + партиалы `form-f01`, `form-f02`, `form-f03`):
+    - Переключатель режимов `?mode=plan|check|estimate` и якоря `#plan-form`, `#check-form`, `#estimate-form` с синхронизацией URL + баннер перехода к общей памятке `/{locale}/guide` без контактов.
+    - **`F01` (`f01Wizard`):** по одному вопросу на экран с прогресс-баром (`Вопрос X из Y`), кнопкой «Назад», условным ветвлением по предыдущему браку (если «Да» → «Развод / Смерть партнёра») отдельно для Партнёра 1 и Партнёра 2, основанием пребывания, страной легализации, городом, выбором даты (конкретная / диапазон с валидацией `end >= start` / без даты), контактом и экраном «Проверьте ответы» с кнопкой «Изменить» без потери остальных ответов.
+    - **`F02` (`f02CheckForm`):** компактная 1-экранная форма без загрузки файлов с контекстным баннером и подстановкой `source_article`/`source_topic`/`cta_id` при переходе из статей блога (`B02`–`B05`, `B09`).
+    - **`F03` (`f03EstimateWizard`):** 2-шаговый расчёт формата и бюджета с подхватом `?city=...&package=...&addons=...` (из `/packages`, `/cities/*`, `/services`), живым прозрачным подсчётом ориентира в EUR из актуальных CRM-цен (с `dir="ltr"` и пометкой для позиций «от»).
+  - Реализован мультиязычный Блог (`BlogController`, `pages/blog/index.blade.php`, `pages/blog/show.blade.php`, полностью очищен `SiteSectionController` и удалён устаревший `section-preview.blade.php`):
+    - Индекс `/{locale}/blog` с фильтрацией по категориям `PostCategory`, счётчиками, журнальной сеткой, временем чтения и пагинацией (`9` статей на страницу).
+    - Страница статьи `/{locale}/blog/{slug}` для всех 16 материалов `B01`–`B16` на 7 языках (включая RTL `he`, `ar`): комфортная колонка `68ch`, хлебные крошки, обложка WebP без подписи под фото, оглавление с якорями `#p01`–`#p07`, контекстный CTA по `post.target_form` с передачей `source_article`/`source_topic`/`cta_id` (и открытием модалки `F04` для `B08`/`B11`/`B13`) и блок связанных статей.
+  - Добавлены 7-язычные переводы для хаба форм, валидации и блога в `lang/{ru,en,de,tr,ka,he,ar}/{forms,pages}.php` (100% паритет ключей, 0 упоминаний `Bineli`); добавлены `@property` аннотации для enum-полей в `Post` и `Package` под Larastan `level: max`.
+- **Ключевые файлы и артефакты:**
+  - `app/Http/Requests/SubmitLeadRequest.php`, `app/Http/Controllers/{LeadSubmissionController,DocumentsController,BlogController,SiteSectionController}.php`, `app/Providers/AppServiceProvider.php`, `routes/web.php`
+  - `app/Models/{Post,Package}.php`
+  - `resources/views/components/site/{lead-guard,modal-f04,inline-f04}.blade.php`
+  - `resources/views/pages/documents.blade.php`, `resources/views/pages/partials/{form-f01,form-f02,form-f03}.blade.php`
+  - `resources/views/pages/blog/{index,show}.blade.php`, `resources/views/pages/home.blade.php`
+  - `resources/js/{attribution,lead-form,forms-hub,app}.js`, `resources/css/app.css`
+  - `lang/{ru,en,de,tr,ka,he,ar}/{forms,pages}.php`
+  - `tests/Feature/{LeadSubmissionHubTest,DocumentsAndBlogPagesTest}.php`
+- **Проверки (тесты, линтеры, браузер):**
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Pint (`passed`), PHPLint (`277 files OK`), Composer/npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build (`169ms`), Pest (`144 passed`, `16882 assertions` — включая все 16 статей `B01`–`B16` × 7 локалей, все формы `F01`–`F06`, валидацию каналов, honeypot, min-fill-time и rate-limiter).
+  - Сквозная проверка в реальном Chrome через `playwriter` на `https://ladyneli-web.test`:
+    - `F01`: пройден условный поток (предыдущий брак = «Да» → «Развод», проверка блокировки диапазона `end < start`), отредактирован город на экране проверки (`Тбилиси` → `Батуми`) без потери ответов, подтверждён `dataLayer` (`lead_submitted` без PII) и успешная отправка;
+    - `/services` → `F03`: выбраны 2 допуслуги (`150 € + 120 € = 270 €`) → переход в `F03` → добавлен пакет «Классика для двоих» (`1 450 €` → итог `1 720 €`) → успешная отправка;
+    - Блог `B02` на `/ru` и `/he` (RTL): проверены оглавление `#p01`–`#p07`, ширина колонки (`622px`), `0` переполнений на `1440px`/`390px`/`320px`, клик по CTA → переход в `F02` с `source_article=B02` и `source_topic=second-marriage-divorce-documents` → успешная отправка;
+    - `/admin/lead-submissions` (`LeadSubmissionResource`): подтверждено сохранение всех 3 тестовых заявок со всей атрибуцией (`gclid`, `utm_*`, `source_article=B02`, `package_tier`, `inquiry_topics`, GDPR-согласия), затем тестовые записи удалены из локальной БД (`0` ошибок приложения и `0` 4xx/5xx запросов).
+- **Заметки и ограничения для следующей сессии:**
+  - Все маршруты публичного сайта и формы `F01`–`F06` + 16 статей `B01`–`B16` на 7 языках полностью реализованы; превью-шаблонов больше нет.
+  - В `RateLimiter::for('lead-submissions')` лимиты разделены по IP (`10/min`, `60/hour`) и по сессии (`10/min`), чтобы исключить обход лимита при сбросе cookies.
+  - Следующий шаг: запуск **Этапа 8** в `/data/web/ladyneli-web` (SEO, sitemap/robots/JSON-LD, Google PageSpeed Core Web Vitals, финальный QA по брендбуку и продакшен-деплой).
 
 ---
 

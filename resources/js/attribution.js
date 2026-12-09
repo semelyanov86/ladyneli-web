@@ -154,6 +154,10 @@ function saveStoredState(state) {
     safeWriteStorage(window.localStorage, STORAGE_KEY, JSON.stringify(state));
 }
 
+let activeCtaId = '';
+let activeSourceArticle = '';
+let activeSourceTopic = '';
+
 function captureCurrentVisit() {
     const state = loadStoredState();
     const params = new URLSearchParams(window.location.search);
@@ -199,14 +203,42 @@ function captureCurrentVisit() {
         }
     }
 
+    const queryArticle = (params.get('source_article') || '').trim().slice(0, 100);
+    const queryTopic = (params.get('source_topic') || '').trim().slice(0, 150);
+    const queryCta = (params.get('cta_id') || '').trim().slice(0, 100);
+
+    if (queryArticle) {
+        activeSourceArticle = queryArticle;
+    }
+
+    if (queryTopic) {
+        activeSourceTopic = queryTopic;
+    }
+
+    if (queryCta) {
+        activeCtaId = queryCta;
+    }
+
     saveStoredState(state);
 
     return state;
 }
 
-let activeCtaId = '';
-
 export function setCtaId(ctaId) {
+    if (typeof ctaId === 'string' && ctaId.trim() !== '') {
+        activeCtaId = ctaId.trim().slice(0, 100);
+    }
+}
+
+export function setSourceContext({ article = '', topic = '', ctaId = '' } = {}) {
+    if (typeof article === 'string' && article.trim() !== '') {
+        activeSourceArticle = article.trim().slice(0, 100);
+    }
+
+    if (typeof topic === 'string' && topic.trim() !== '') {
+        activeSourceTopic = topic.trim().slice(0, 150);
+    }
+
     if (typeof ctaId === 'string' && ctaId.trim() !== '') {
         activeCtaId = ctaId.trim().slice(0, 100);
     }
@@ -240,6 +272,8 @@ export function getAttributionPayload() {
         ga_session_id: parseGaSessionId(cookies),
         landing_page: stored.landing_page || currentPath,
         source_page: currentPath,
+        source_article: activeSourceArticle,
+        source_topic: activeSourceTopic,
         referrer: stored.referrer || '',
         site_session_id: getOrCreateSessionId(),
         cta_id: activeCtaId,
@@ -313,6 +347,7 @@ export function initAttribution() {
     window.LadyNeliAttribution = {
         getPayload: getAttributionPayload,
         setCtaId,
+        setSourceContext,
         syncForm: syncAttributionToForm,
         syncAllForms,
     };

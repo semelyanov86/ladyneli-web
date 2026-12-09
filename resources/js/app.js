@@ -1,6 +1,7 @@
 import Alpine from 'alpinejs';
-import { initAttribution, setCtaId } from './attribution.js';
+import { initAttribution, setCtaId, setSourceContext } from './attribution.js';
 import { applyConsent, getConsentFlags, initConsentDefaults } from './consent.js';
+import { registerFormsHubComponents } from './forms-hub.js';
 import { submitLeadForm } from './lead-form.js';
 
 function initAlpineComponents() {
@@ -99,8 +100,11 @@ function initAlpineComponents() {
     Alpine.data('leadModal', () => ({
         open: false,
         topic: '',
+        article: '',
+        ctaId: '',
         submitting: false,
         submitted: false,
+        leadRef: '',
         errorMessage: '',
         fieldErrors: {},
         channel: '',
@@ -109,12 +113,23 @@ function initAlpineComponents() {
                 const detail = event.detail || {};
 
                 this.topic = detail.topic || '';
+                this.article = detail.article || '';
+                this.ctaId = detail.ctaId || '';
                 this.submitted = false;
+                this.leadRef = '';
                 this.errorMessage = '';
                 this.fieldErrors = {};
 
                 if (detail.ctaId) {
                     setCtaId(detail.ctaId);
+                }
+
+                if (detail.article || detail.topic || detail.ctaId) {
+                    setSourceContext({
+                        article: detail.article || '',
+                        topic: detail.topic || '',
+                        ctaId: detail.ctaId || '',
+                    });
                 }
 
                 this.open = true;
@@ -137,6 +152,8 @@ function initAlpineComponents() {
             const form = event.target;
             const result = await submitLeadForm(form, {
                 source_topic: this.topic || null,
+                source_article: this.article || null,
+                cta_id: this.ctaId || null,
             });
 
             this.submitting = false;
@@ -148,6 +165,7 @@ function initAlpineComponents() {
                 return;
             }
 
+            this.leadRef = result.externalLeadId || '';
             this.submitted = true;
             form.reset();
             this.channel = '';
@@ -157,6 +175,7 @@ function initAlpineComponents() {
     Alpine.data('inlineLeadForm', () => ({
         submitting: false,
         submitted: false,
+        leadRef: '',
         errorMessage: '',
         fieldErrors: {},
         channel: '',
@@ -177,6 +196,7 @@ function initAlpineComponents() {
                 return;
             }
 
+            this.leadRef = result.externalLeadId || '';
             this.submitted = true;
             form.reset();
             this.channel = '';
@@ -188,6 +208,7 @@ function initAlpineComponents() {
         selectedTopics: [],
         submitting: false,
         submitted: false,
+        leadRef: '',
         errorMessage: '',
         fieldErrors: {},
         channel: '',
@@ -228,6 +249,7 @@ function initAlpineComponents() {
                 return;
             }
 
+            this.leadRef = result.externalLeadId || '';
             this.submitted = true;
             form.reset();
             this.channel = '';
@@ -359,6 +381,8 @@ function initAlpineComponents() {
             return `${this.baseUrl}?${params.toString()}#estimate-form`;
         },
     }));
+
+    registerFormsHubComponents(Alpine);
 }
 
 initConsentDefaults();

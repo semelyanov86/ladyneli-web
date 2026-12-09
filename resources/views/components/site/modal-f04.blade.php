@@ -38,6 +38,10 @@
             <div class="ln-form-status" role="status" aria-live="polite">
                 <p class="mb-1 font-semibold">{{ __('forms.f04.done_title') }}</p>
                 <p class="m-0">{{ __('forms.f04.done_body') }}</p>
+                <p class="mt-2 mb-0 text-sm font-medium" x-show="leadRef">
+                    <span>{{ __('forms.common.reference_number') }}:</span>
+                    <span class="ln-ltr font-mono" x-text="leadRef"></span>
+                </p>
             </div>
         </template>
 
@@ -51,9 +55,11 @@
             novalidate
             class="ln-form-stack"
         >
-            @csrf
+            <x-site.lead-guard id-prefix="modal-f04" />
             <input type="hidden" name="form_id" value="F04" />
             <input type="hidden" name="source_topic" :value="topic" />
+            <input type="hidden" name="source_article" :value="article" />
+            <input type="hidden" name="cta_id" :value="ctaId" />
 
             <div class="ln-field">
                 <label for="f04-message"> {{ __('forms.f04.question_label') }} </label>
