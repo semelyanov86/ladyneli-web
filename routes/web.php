@@ -3,6 +3,9 @@
 declare(strict_types=1);
 
 use App\Enums\Locale;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\LeadSubmissionController;
+use App\Http\Controllers\SiteSectionController;
 use App\Services\LocalizedUrlService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -18,5 +21,27 @@ Route::prefix('{locale}')
     ->whereIn('locale', Locale::values())
     ->middleware('set.locale')
     ->group(function (): void {
-        Route::get('/', fn () => view('welcome'))->name('localized.home');
+        Route::get('/', [HomeController::class, 'index'])->name('localized.home');
+
+        Route::post('/leads', [LeadSubmissionController::class, 'store'])
+            ->middleware('throttle:30,1')
+            ->name('localized.leads.store');
+
+        Route::get('/documents', [SiteSectionController::class, 'documents'])->name('localized.documents');
+        Route::get('/guide', [SiteSectionController::class, 'guide'])->name('localized.guide');
+        Route::get('/packages', [SiteSectionController::class, 'packages'])->name('localized.packages');
+        Route::get('/services', [SiteSectionController::class, 'services'])->name('localized.services');
+        Route::get('/cities/{slug}', [SiteSectionController::class, 'city'])->name('localized.city.show');
+        Route::get('/about', [SiteSectionController::class, 'about'])->name('localized.about');
+        Route::get('/stories', [SiteSectionController::class, 'stories'])->name('localized.stories');
+        Route::get('/contacts', [SiteSectionController::class, 'contacts'])->name('localized.contacts');
+        Route::get('/blog', [SiteSectionController::class, 'blogIndex'])->name('localized.blog.index');
+        Route::get('/blog/{slug}', [SiteSectionController::class, 'blogShow'])->name('localized.blog.show');
+        Route::get('/privacy', [SiteSectionController::class, 'privacy'])->name('localized.privacy');
+        Route::get('/terms', [SiteSectionController::class, 'terms'])->name('localized.terms');
+        Route::get('/photo-credits', [SiteSectionController::class, 'credits'])->name('localized.credits');
+
+        Route::get('/{slug}', [SiteSectionController::class, 'page'])
+            ->where('slug', '[a-z0-9-]+')
+            ->name('localized.page.show');
     });

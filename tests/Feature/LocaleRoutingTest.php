@@ -5,6 +5,7 @@ declare(strict_types=1);
 use App\Enums\Locale;
 use App\Listeners\ResetLocaleViewState;
 use App\Services\LocalizedUrlService;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Config;
@@ -13,6 +14,8 @@ use Laravel\Octane\Events\RequestReceived;
 
 use function Pest\Laravel\get;
 use function Pest\Laravel\withHeaders;
+
+uses(RefreshDatabase::class);
 
 test('root route redirects 302 to default locale when Accept-Language is absent or unsupported', function (): void {
     Config::set('locales.default', 'ru');

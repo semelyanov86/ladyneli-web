@@ -19,7 +19,7 @@
 | **2** | `/data/web/ladyneli-web` | Фирменные ассеты и идемпотентные сидеры контента + хук в `deploy/deploy.sh` | `done` | 2026-12-08 | `main` |
 | **3** | `/data/web/ladyneli-web` | Админ-панель Filament 5 (Блог, Страницы, Каталог, Истории, Команда, FAQ, Лиды, Настройки) | `done` | 2026-12-08 | `main` |
 | **4** | `/data/web/ladyneli-web` | Сквозная интеграция с Vtiger CRM (Лиды + кэшированный каталог/FAQ + webhook коллтрекинга) | `done` | 2026-12-08 | `main` |
-| **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `pending` | — | — |
+| **5** | `/data/web/ladyneli-web` | Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут и Главная страница | `done` | 2026-12-09 | `main` |
 | **6** | `/data/web/ladyneli-web` | Коммерческие и инфо-страницы (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, CMS) | `pending` | — | — |
 | **7** | `/data/web/ladyneli-web` | Интерактивные формы (`F01`–`F06`) и мультиязычный Блог (`B01`–`B16`) | `pending` | — | — |
 | **8** | `/data/web/ladyneli-web` | SEO, Google PageSpeed (Core Web Vitals), полный QA по брендбуку и продакшен-деплой | `pending` | — | — |
@@ -230,6 +230,38 @@
   - На этапах 6–7 все формы `F01`–`F06` должны вызывать `App\Actions\Leads\SubmitLeadAction::run(new LeadSubmissionInputData(...))` — это автоматически обеспечит нормализацию E.164, атрибуцию, Consent Mode v2, дедупликацию и надёжную доставку в Vtiger через очередь.
   - В Vtiger 8.4 `Faq` Webservice API поле ответа называется `faq_answer` (а `category`/`status` → `faqcategories`/`faqstatus`).
   - Следующий шаг: запуск **Этапа 5** в `/data/web/ladyneli-web` (дизайн-система по Брендбуку v2.0, общий лейаут и Главная страница).
+
+### 2026-12-09 — Этап 5: Дизайн-система (`design-taste-frontend` + Брендбук v2.0), общий лейаут (7 языков + RTL) и Главная страница
+- **Репозиторий / Коммит:** `/data/web/ladyneli-web` · ветка `main`
+- **Что сделано:**
+  - Спроектирована дизайн-система Lady Neli LLC строго по Брендбуку v2.0 (`#FAF5EF` / `#302923` / `#984830` / `#FFFFFF`, границы `#EEE6D8`, поля `#D9D8CF`, успех `#DCE8DC`, бейдж `#F3D9C8`, скругление `4–6px`, CTA `min-height: 48px`) и стандарту `design-taste-frontend` (`page type = service`, `site-kind = other`, 0 WebGL/шейдеров, 0 подписей под фото): сгенерированы токены через `start.mjs brand`, скопированы неизменённые файлы кита в `public/assets/`, реализованы dealt-паттерны `hero: photo`, `nav: nav-split`, `footer: footer-dark`, `close: close-photo`, `rhythm: surface-pairs`, `buttons: arrow` и 2 dealt-момента (`picture-develops` в `#documents` и `pinned-chapters` в `#formats`).
+  - Подключены локальные self-hosted вариативные шрифты `Noto Sans` (400–700, WOFF2 в `public/fonts/noto/`) строго раздельно по локали через `resources/views/partials/fonts.blade.php` (`font-display: swap` + `<link rel="preload" as="font" crossorigin>`): `ru/en/de/tr` → `Noto Sans`, `he` → `Noto Sans Hebrew` (+ латиница), `ar` → `Noto Sans Arabic` (+ латиница), `ka` → `Noto Sans Georgian` (+ латиница); удалён Bunny `Instrument Sans`.
+  - Собран общий мультиязычный лейаут `resources/views/layouts/app.blade.php` (с `App\View\Composers\LayoutComposer`) и переиспользуемые Blade-компоненты: `<x-site.header>` (`Lady-Neli-Wordmark.svg` всегда LTR, навигация, переключатель 7 языков с сохранением маршрута, контакты, CTA, Alpine мобильное меню от `320px`), `<x-site.footer>` (`Lady-Neli-Logo-Compact.svg` всегда LTR взглядом вправо, реквизиты `Lady Neli LLC`, контакты из `SiteSettingsService`, Privacy/Terms, кнопка настроек cookie и единая ссылка на `/photo-credits`), `<x-site.consent-banner>` (неблокирующий LCP баннер Consent Mode v2 с раздельными согласиями `analytics_storage` и `ad_storage`/`ad_user_data`), `<x-site.modal-f04>` (глобальная модальная форма «Задать вопрос») и `<x-site.price>` (LTR-изолированный вывод EUR-цен).
+  - Реализованы клиентские модули в `resources/js/`: `attribution.js` (first-touch/last-touch `utm_*`, `gclid`, `gbraid`, `wbraid`, `fbclid`, `msclkid`, `yclid`, `ttclid`, `_ga` client/session IDs, `landing_page`, `referrer`, `site_session_id`, `cta_id` с автоподстановкой во все формы `F01`–`F06`), `consent.js` (Consent Mode v2 + `ln_consent_v2`), `lead-form.js` (AJAX-отправка на `POST /{locale}/leads`) и Alpine-компоненты в `app.js` (установлен `alpinejs`, 0 уязвимостей).
+  - Свёрстана эталонная Главная страница `resources/views/pages/home.blade.php` (`HomeController`, 100% чтение из Octane-safe кэшей `CatalogCacheService` и `ContentCacheService`) + 7-язычные переводы `lang/{ru,en,de,tr,ka,he,ar}/home.php`: Hero с переключателем формата «Только для двоих» / «Свадьба с гостями», Документы (`picture-develops`), Форматы (`pinned-chapters`), 7 этапов подготовки + короткая форма `F05`, Допуслуги (`AddonService`), Города (`Тбилиси · от 800 €`, `Батуми · от 900 €`, `Кутаиси · от 850 €` в одной строке на светлом фоне), Обзор 4 пакетов, Команда и контур доверия Lady Neli (Илья Билецкий 10+ лет практики отдельно от юрлица `Lady Neli LLC` + Евгения), FAQ-аккордеон текущей локали, Консультация по выбранным темам `F06` с чипами `ln_inquiry_topics` и Блог-подборка. Подготовлены рабочие `200 OK` превью-маршруты (`SiteSectionController`) и страница `/photo-credits` (11 лицензионных stand-in фото Wikimedia Commons с точными кредитами в `public/assets/img/credits.json`).
+  - Реализован контроллер приёма заявок `LeadSubmissionController` + `StoreLeadSubmissionRequest` (`POST /{locale}/leads` → `SubmitLeadAction`).
+  - **Критические находки CSS-каскада и шрифтов:** (1) `public/assets/system.css` unlayered переопределял Tailwind v4 `.start-*` и `.grid`, что сдвигало колонки на 28px и ломало 2-колоночные строки форм — исправлено unlayered-сбросом `.grid > .start-2..10 { inset-inline-start: auto; }` и выделенными классами `.ln-form-stack` / `.ln-form-row-2` / `.ln-team-stack`; (2) `partials.fonts` перенесён после `system.css` с селектором `html[lang="..."]`, чтобы локальные WOFF2 `Noto Sans` реально применялись, а не перебивались `:root` из `system.css`.
+- **Ключевые файлы и артефакты:**
+  - `resources/views/layouts/app.blade.php`, `resources/views/partials/fonts.blade.php`
+  - `resources/views/components/site/{header,footer,modal-f04,consent-banner,price}.blade.php`
+  - `resources/views/pages/{home,section-preview,photo-credits}.blade.php`
+  - `resources/css/app.css`, `resources/js/{app,attribution,consent,lead-form}.js`
+  - `app/View/Composers/LayoutComposer.php`, `app/Http/Controllers/{HomeController,LeadSubmissionController,SiteSectionController}.php`, `app/Http/Requests/StoreLeadSubmissionRequest.php`, `routes/web.php`
+  - `lang/{ru,en,de,tr,ka,he,ar}/home.php`, `public/fonts/noto/*`, `public/assets/*`
+  - `tests/Feature/{HomePageTest,TranslationParityTest,LocaleRoutingTest,ExampleTest}.php`
+- **Проверки (тесты, линтеры, браузер, `design-taste-frontend`):**
+  - `copy-lint.mjs`: `0 FAIL` на `/ru` и `/en`.
+  - `moments.mjs check`: `2 moment(s) picture-develops, pinned-chapters · WebGL 0 of 4 · ok`.
+  - `assets/layout/check.mjs` на `1440x900,1024x768,820x1180,768x1024,390x844`: `no findings` на всех 5 ширинах.
+  - `perf.mjs` на `/ru` (`1440px` и `390px`): `0 FAIL` (LCP `72–76ms`, CLS `0.000–0.003`, `0ms` TBT, шрифт `19.9 KiB`, `0` битых запросов, `0` WebGL).
+  - `gate.mjs` (`https://ladyneli-web.test/ru`, `service`): `GATE: OPEN 2 (rounds used up)` — 123/125 проверок `PASS`, открыты только 2 мелких `photo-upscale` по `sizes`-атрибутам в `#documents` и `#topic-consultation` (исправлены сразу после 3-го раунда).
+  - Визуально проверены скриншоты `shoot.mjs` (`/ru` 1440/390, `/he` RTL 1440/390, `/ar` RTL 1440) и прогнан живой Chrome E2E на всех 7 локалях (`ru`, `en`, `de`, `tr`, `ka`, `he`, `ar`): подтверждены загрузка локальных шрифтов, `dir="rtl"` с LTR-логотипами и ценами, `0` горизонтального скролла при `320px`, сохранение маршрута в переключателе языков, переключатель Hero, FAQ-аккордеон, баннер Consent Mode v2, мобильное меню и реальная отправка `F04`/`F05`/`F06` в БД с `utm_*`/`gclid`/`consent_*`/`inquiry_topics` (`0` консольных и сетевых ошибок; тестовые заявки удалены).
+  - `task all` — все проверки зелёные: Rector (`0 errors`), Pint (`passed`), PHPLint (`240 files OK`), Composer/npm audit (`0 advisories`), PHPStan/Larastan `level: max` (`0 errors`), Blade `view:cache`, Prettier, ESLint, Vite build, Pest (`92 passed`, `9310 assertions`).
+- **Заметки и ограничения для следующей сессии:**
+  - На этапах 6–7 заменить превью-представления `SiteSectionController` полноценными страницами (Пакеты, 3 города, Допуслуги, Памятка, О компании, Истории, Контакты, Блог `B01`–`B16` и анкеты `F01`–`F03`), повторно используя `<x-site.*>`, `.ln-*` классы и `POST /{locale}/leads`.
+  - Не смешивать Tailwind `grid` с unlayered `.grid` из `public/assets/system.css` внутри форм и карточек — использовать `.ln-form-stack` / `.ln-form-row-2` или `flex`.
+  - В `public/assets/img/` размещены 11 лицензионных stand-in фотографий Wikimedia Commons (задокументированы в `public/assets/img/credits.json` и на `/{locale}/photo-credits`) — подлежат замене при поступлении оригинального фотоархива клиента.
+  - Следующий шаг: запуск **Этапа 6** в `/data/web/ladyneli-web` (коммерческие и инфо-страницы).
 
 ---
 

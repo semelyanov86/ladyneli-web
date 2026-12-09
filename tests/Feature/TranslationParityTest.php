@@ -22,8 +22,8 @@ function loadTranslationFile(Locale $locale, string $group): array
     return $data;
 }
 
-test('all 7 locales have complete key parity across nav, site, forms, and footer translation files', function (): void {
-    $groups = ['nav', 'site', 'forms', 'footer'];
+test('all 7 locales have complete key parity across nav, site, forms, footer, and home translation files', function (): void {
+    $groups = ['nav', 'site', 'forms', 'footer', 'home'];
 
     foreach ($groups as $group) {
         $reference = Arr::dot(loadTranslationFile(Locale::Ru, $group));
@@ -51,7 +51,7 @@ test('all 7 locales have complete key parity across nav, site, forms, and footer
 });
 
 test('translation files contain no forbidden legacy brand mentions and keep Lady Neli in Latin script', function (): void {
-    $groups = ['nav', 'site', 'forms', 'footer'];
+    $groups = ['nav', 'site', 'forms', 'footer', 'home'];
 
     foreach (Locale::cases() as $locale) {
         $site = loadTranslationFile($locale, 'site');
