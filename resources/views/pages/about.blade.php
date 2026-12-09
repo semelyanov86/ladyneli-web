@@ -135,6 +135,8 @@
                                 <img
                                     src="{{ str_starts_with($member->photo, '/') ? $member->photo : \Illuminate\Support\Facades\Storage::url($member->photo) }}"
                                     alt="{{ $member->getTranslation('name', $currentLocale) }}"
+                                    width="600"
+                                    height="400"
                                     loading="lazy"
                                     decoding="async"
                                 />

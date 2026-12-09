@@ -178,7 +178,7 @@
                     @click="toggleLang()"
                     :aria-expanded="langOpen.toString()"
                     aria-haspopup="menu"
-                    aria-label="{{ __('nav.language_switcher') }}"
+                    aria-label="{{ __('nav.language_switcher') }} ({{ strtoupper($localeCode) }})"
                 >
                     <span class="uppercase">{{ $localeCode }}</span>
                     <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">

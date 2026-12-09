@@ -26,6 +26,8 @@ final class CacheKeys
 
     public const string TEAM_MEMBERS_PUBLISHED = 'ladyneli.team_members.published';
 
+    public const string SITEMAP_XML = 'ladyneli.sitemap.xml';
+
     /** @var list<string> */
     public const array KNOWN_CITY_SLUGS = ['tbilisi', 'batumi', 'kutaisi'];
 

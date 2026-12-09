@@ -92,10 +92,11 @@
                             $postTitle = $post->getTranslation('title', $currentLocale) ?? $post->slug;
                             $postLead = $post->getTranslation('lead', $currentLocale) ?? '';
                             $categoryName = $post->category?->getTranslation('name', $currentLocale);
-                            $coverSrc =
+                            $coverRaw =
                                 is_string($post->cover_image) && $post->cover_image !== ''
                                     ? $post->cover_image
                                     : '/images/content/b13-civil-registration.webp';
+                            $coverMedia = \App\Support\ResponsiveImage::forPath($coverRaw, 800, 533);
                         @endphp
                         <article class="card ln-city-card" data-blog-card="{{ $post->code }}">
                             <a
@@ -106,10 +107,14 @@
                             >
                                 <img
                                     class="frame__img"
-                                    src="{{ $coverSrc }}"
+                                    src="{{ $coverMedia['src'] }}"
+                                    @if ($coverMedia['srcset'] !== '')
+                                        srcset="{{ $coverMedia['srcset'] }}"
+                                        sizes="(max-width: 639px) 342px, (max-width: 1023px) 46vw, 400px"
+                                    @endif
                                     alt="{{ $postTitle }}"
-                                    width="800"
-                                    height="533"
+                                    width="{{ $coverMedia['width'] }}"
+                                    height="{{ $coverMedia['height'] }}"
                                     loading="lazy"
                                     decoding="async"
                                 />
@@ -130,7 +135,7 @@
 
                                 <h2 class="m-0 text-lg leading-snug font-semibold text-[#302923]">
                                     <a
-                                        class="text-inherit no-underline hover:text-[#984830]"
+                                        class="inline-flex min-h-[44px] items-center text-inherit no-underline hover:text-[#984830]"
                                         href="{{ $postUrl }}"
                                     >
                                         {{ $postTitle }}

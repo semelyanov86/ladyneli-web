@@ -7,6 +7,43 @@
     $city->getTranslation('seo_description', $currentLocale) ??
         ($city->getTranslation('intro', $currentLocale) ??
             __('site.meta.default_description')))
+@section ('og_image',
+    $structuredData->socialImageUrl(
+        match ($city->slug) {
+            'batumi' => '/images/content/catalog-batumi.webp',
+            'kutaisi' => '/images/content/catalog-kutaisi.webp',
+            default => '/images/content/catalog-tbilisi.webp'
+        }
+    ))
+
+@php
+    $cityServiceJsonLd = $structuredData->encode(
+        $structuredData->cityService($city, $packages, $currentLocale, $canonicalUrl),
+    );
+@endphp
+
+@push ('head')
+    @php
+        $cityLcpWebp = match ($city->slug) {
+            'batumi' => '/images/content/catalog-batumi-720w.webp',
+            'kutaisi' => '/images/content/catalog-kutaisi-800w.webp',
+            default => '/images/content/catalog-tbilisi-720w.webp',
+        };
+    @endphp
+    <link
+        rel="preload"
+        as="image"
+        type="image/webp"
+        href="{{ $cityLcpWebp }}"
+        fetchpriority="high"
+    />
+@endpush
+
+@push ('json_ld')
+    <script type="application/ld+json">
+        {!! $cityServiceJsonLd !!}
+    </script>
+@endpush
 
 @section ('content')
     @php
@@ -23,30 +60,24 @@
 
         $heroMediaMap = [
             'tbilisi' => [
-                'webp' => '/images/content/catalog-tbilisi.webp',
+                ...\App\Support\ResponsiveImage::forPath('/images/content/catalog-tbilisi.webp'),
                 'jpg' => '/images/content/catalog-tbilisi.jpg',
-                'width' => 1600,
-                'height' => 1067,
             ],
             'batumi' => [
-                'webp' => '/images/content/catalog-batumi.webp',
+                ...\App\Support\ResponsiveImage::forPath('/images/content/catalog-batumi.webp'),
                 'jpg' => '/images/content/catalog-batumi.jpg',
-                'width' => 1600,
-                'height' => 1067,
             ],
             'kutaisi' => [
-                'webp' => '/images/content/catalog-kutaisi.webp',
+                ...\App\Support\ResponsiveImage::forPath('/images/content/catalog-kutaisi.webp'),
                 'jpg' => '/images/content/catalog-kutaisi.jpg',
-                'width' => 1600,
-                'height' => 1067,
             ],
         ];
 
         $heroMedia = $heroMediaMap[$citySlug] ?? [
-            'webp' => $city->hero_image ?: '/images/content/catalog-tbilisi.webp',
+            ...\App\Support\ResponsiveImage::forPath(
+                $city->hero_image ?: '/images/content/catalog-tbilisi.webp',
+            ),
             'jpg' => '/images/content/catalog-tbilisi.jpg',
-            'width' => 1600,
-            'height' => 1067,
         ];
 
         $otherCityMediaMap = [
@@ -139,7 +170,11 @@
 
                 <div class="ln-inner-hero__media">
                     <picture>
-                        <source srcset="{{ $heroMedia['webp'] }}" type="image/webp" />
+                        <source
+                            srcset="{{ $heroMedia['srcset'] !== '' ? $heroMedia['srcset'] : $heroMedia['src'] }}"
+                            sizes="(max-width: 639px) 360px, (max-width: 1023px) 720px, 480px"
+                            type="image/webp"
+                        />
                         <img
                             src="{{ $heroMedia['jpg'] }}"
                             alt="{{ __('home.cities_packages.city_alts.' . $citySlug) }}"

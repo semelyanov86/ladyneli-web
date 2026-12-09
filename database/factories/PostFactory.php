@@ -25,7 +25,7 @@ class PostFactory extends Factory
 
         return [
             'category_id' => PostCategory::factory(),
-            'code' => 'B'.str_pad((string) fake()->unique()->numberBetween(1, 999), 2, '0', STR_PAD_LEFT),
+            'code' => 'B'.str_pad((string) fake()->unique()->numberBetween(100, 999), 3, '0', STR_PAD_LEFT),
             'slug' => Str::slug($title).'-'.$suffix,
             'cover_image' => '/images/content/blog-default.webp',
             'target_form' => fake()->randomElement(PostTargetForm::cases()),

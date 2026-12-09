@@ -23,9 +23,12 @@
         <link rel="alternate" hreflang="{{ $hreflang }}" href="{{ $alternateUrl }}" />
     @endforeach
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="@yield('og_type', 'website')" />
     <meta property="og:site_name" content="{{ $siteSettings->brandName() }}" />
     <meta property="og:locale" content="{{ $currentLocale->ogLocale() }}" />
+    @foreach ($ogAlternateLocales as $alternateOgLocale)
+        <meta property="og:locale:alternate" content="{{ $alternateOgLocale }}" />
+    @endforeach
     <meta property="og:url" content="{{ $canonicalUrl }}" />
     <meta
         property="og:title"
@@ -35,8 +38,29 @@
         property="og:description"
         content="@yield('og_description', trim($__env->yieldContent('description', __('site.meta.default_description'))))"
     />
-    <meta property="og:image" content="{{ url('/images/content/b13-wedding-ceremony.jpg') }}" />
+    <meta
+        property="og:image"
+        content="@yield('og_image', url('/images/content/b13-wedding-ceremony.jpg'))"
+    />
+    @stack ('og_extra')
     <meta name="twitter:card" content="summary_large_image" />
+    <meta
+        name="twitter:title"
+        content="@yield('og_title', trim($__env->yieldContent('title', __('site.meta.default_title'))))"
+    />
+    <meta
+        name="twitter:description"
+        content="@yield('og_description', trim($__env->yieldContent('description', __('site.meta.default_description'))))"
+    />
+    <meta
+        name="twitter:image"
+        content="@yield('og_image', url('/images/content/b13-wedding-ceremony.jpg'))"
+    />
+
+    <script type="application/ld+json">
+        {!! $organizationJsonLd !!}
+    </script>
+    @stack ('json_ld')
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -45,7 +69,6 @@
     <link rel="stylesheet" href="/assets/ui/cards.css" />
     <link rel="stylesheet" href="/assets/motion/motion.css" />
     <link rel="stylesheet" href="/assets/layout/layout.css" />
-    <link rel="stylesheet" href="/assets/icons/icon.css" />
 
     @vite (['resources/css/app.css', 'resources/js/app.js'])
 

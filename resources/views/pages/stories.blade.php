@@ -66,21 +66,26 @@
                                     ),
                                 )
                                 : [];
-                        $photoSrc =
+                        $photoRaw =
                             is_string($story->photo) && trim($story->photo) !== ''
                                 ? (str_starts_with($story->photo, '/')
                                     ? $story->photo
                                     : \Illuminate\Support\Facades\Storage::url($story->photo))
                                 : '/images/content/b13-civil-registration.webp';
+                        $photoMedia = \App\Support\ResponsiveImage::forPath($photoRaw, 960, 640);
                     @endphp
                     <article id="{{ $story->slug }}" class="card ln-card m-nolift ln-story-card">
                         <div class="ln-story-card__grid">
                             <div class="ln-story-card__media">
                                 <img
-                                    src="{{ $photoSrc }}"
+                                    src="{{ $photoMedia['src'] }}"
+                                    @if ($photoMedia['srcset'] !== '')
+                                        srcset="{{ $photoMedia['srcset'] }}"
+                                        sizes="(max-width: 1023px) 100vw, 480px"
+                                    @endif
                                     alt="{{ $storyTitle }}"
-                                    width="960"
-                                    height="640"
+                                    width="{{ $photoMedia['width'] }}"
+                                    height="{{ $photoMedia['height'] }}"
                                     loading="lazy"
                                     decoding="async"
                                     data-source="client"

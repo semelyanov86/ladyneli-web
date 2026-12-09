@@ -34,8 +34,13 @@
 	# Compressing the Mercure stream costs memory per subscriber and enables BREACH-style attacks...
 	@compressible not path /.well-known/mercure
 
+	@immutable_assets {
+		path /build/* /fonts/* /images/* /assets/* /favicon.svg /favicon.ico
+	}
+
 	route {
 		root * "{$APP_PUBLIC_PATH}"
+		header @immutable_assets Cache-Control "public, max-age=31536000, immutable"
 		encode @compressible zstd br gzip
 
 		# Mercure configuration is injected here...

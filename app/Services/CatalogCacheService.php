@@ -165,6 +165,7 @@ final class CatalogCacheService
     public function forgetCities(array $extraCitySlugs = []): void
     {
         Cache::forget(CacheKeys::CITIES_ACTIVE);
+        Cache::forget(CacheKeys::SITEMAP_XML);
         $this->forgetPackages($extraCitySlugs);
         $this->forgetAddonServices($extraCitySlugs);
     }
@@ -214,6 +215,8 @@ final class CatalogCacheService
         foreach (CacheKeys::allCatalogKeys($this->citySlugs($extraCitySlugs)) as $key) {
             Cache::forget($key);
         }
+
+        Cache::forget(CacheKeys::SITEMAP_XML);
     }
 
     /**

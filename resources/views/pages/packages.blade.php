@@ -2,6 +2,19 @@
 
 @section ('title', __('pages.packages.meta_title'))
 @section ('description', __('pages.packages.meta_description'))
+@section ('og_image', $structuredData->socialImageUrl('/images/content/b14-georgian-wedding.webp'))
+
+@php
+    $packagesServiceJsonLd = $structuredData->encode(
+        $structuredData->packagesService($packages, $currentLocale, $canonicalUrl),
+    );
+@endphp
+
+@push ('json_ld')
+    <script type="application/ld+json">
+        {!! $packagesServiceJsonLd !!}
+    </script>
+@endpush
 
 @section ('content')
     @php

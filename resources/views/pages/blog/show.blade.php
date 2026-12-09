@@ -7,6 +7,43 @@
     $post->getTranslation('seo_description', $currentLocale) ??
         ($post->getTranslation('lead', $currentLocale) ??
             __('site.meta.default_description')))
+@section ('og_type', 'article')
+@section ('og_image',
+    $structuredData->socialImageUrl(
+        is_string($post->cover_image) && $post->cover_image !== ''
+            ? $post->cover_image
+            : '/images/content/b13-civil-registration.webp'
+    ))
+
+@php
+    $articleJsonLd = $structuredData->encode(
+        $structuredData->article($post, $currentLocale, $canonicalUrl),
+    );
+    $articlePublishedIso = ($post->published_at ?? $post->created_at)?->toAtomString();
+    $articleModifiedIso = (
+        $post->updated_at ??
+        ($post->published_at ?? $post->created_at)
+    )?->toAtomString();
+    $articleCategoryName = $post->category?->getTranslation('name', $currentLocale);
+@endphp
+
+@push ('og_extra')
+    @if ($articlePublishedIso !== null)
+        <meta property="article:published_time" content="{{ $articlePublishedIso }}" />
+    @endif
+    @if ($articleModifiedIso !== null)
+        <meta property="article:modified_time" content="{{ $articleModifiedIso }}" />
+    @endif
+    @if (is_string($articleCategoryName) && $articleCategoryName !== '')
+        <meta property="article:section" content="{{ $articleCategoryName }}" />
+    @endif
+@endpush
+
+@push ('json_ld')
+    <script type="application/ld+json">
+        {!! $articleJsonLd !!}
+    </script>
+@endpush
 
 @section ('content')
     @php
@@ -18,10 +55,11 @@
         $goal = $post->getTranslation('goal', $currentLocale) ?? '';
         $bodyHtml = $post->getTranslation('body', $currentLocale) ?? '';
         $categoryName = $post->category?->getTranslation('name', $currentLocale);
-        $coverSrc =
+        $coverRaw =
             is_string($post->cover_image) && $post->cover_image !== ''
                 ? $post->cover_image
                 : '/images/content/b13-civil-registration.webp';
+        $coverMedia = \App\Support\ResponsiveImage::forPath($coverRaw, 1200, 720);
 
         $breadcrumbs = [['label' => __('nav.items.blog'), 'url' => $blogUrl]];
 
@@ -72,10 +110,14 @@
                     {{-- Cover Image (WebP, no caption under photo per design-taste-frontend rule #1) --}}
                     <div class="ln-article-cover mb-8">
                         <img
-                            src="{{ $coverSrc }}"
+                            src="{{ $coverMedia['src'] }}"
+                            @if ($coverMedia['srcset'] !== '')
+                                srcset="{{ $coverMedia['srcset'] }}"
+                                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 92vw, 760px"
+                            @endif
                             alt="{{ $title }}"
-                            width="1200"
-                            height="720"
+                            width="{{ $coverMedia['width'] }}"
+                            height="{{ $coverMedia['height'] }}"
                             fetchpriority="high"
                             decoding="async"
                         />
@@ -235,10 +277,11 @@
                             $relatedTitle = $related->getTranslation('title', $currentLocale) ?? $related->slug;
                             $relatedLead = $related->getTranslation('lead', $currentLocale) ?? '';
                             $relatedCat = $related->category?->getTranslation('name', $currentLocale);
-                            $relatedImg =
+                            $relatedImgRaw =
                                 is_string($related->cover_image) && $related->cover_image !== ''
                                     ? $related->cover_image
                                     : '/images/content/b13-civil-registration.webp';
+                            $relatedMedia = \App\Support\ResponsiveImage::forPath($relatedImgRaw, 800, 533);
                         @endphp
                         <article class="card ln-city-card">
                             <a
@@ -249,10 +292,14 @@
                             >
                                 <img
                                     class="frame__img"
-                                    src="{{ $relatedImg }}"
+                                    src="{{ $relatedMedia['src'] }}"
+                                    @if ($relatedMedia['srcset'] !== '')
+                                        srcset="{{ $relatedMedia['srcset'] }}"
+                                        sizes="(max-width: 639px) 342px, (max-width: 1023px) 46vw, 400px"
+                                    @endif
                                     alt="{{ $relatedTitle }}"
-                                    width="800"
-                                    height="533"
+                                    width="{{ $relatedMedia['width'] }}"
+                                    height="{{ $relatedMedia['height'] }}"
                                     loading="lazy"
                                     decoding="async"
                                 />
@@ -272,7 +319,7 @@
                                 </div>
                                 <h3 class="m-0 text-lg leading-snug font-semibold text-[#302923]">
                                     <a
-                                        class="text-inherit no-underline hover:text-[#984830]"
+                                        class="inline-flex min-h-[44px] items-center text-inherit no-underline hover:text-[#984830]"
                                         href="{{ $relatedUrl }}"
                                     >
                                         {{ $relatedTitle }}

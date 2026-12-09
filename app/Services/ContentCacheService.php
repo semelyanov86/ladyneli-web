@@ -186,6 +186,7 @@ final class ContentCacheService
     public function forgetPosts(array $slugs = []): void
     {
         Cache::forget(CacheKeys::POSTS_PUBLISHED);
+        Cache::forget(CacheKeys::SITEMAP_XML);
 
         foreach ($slugs as $slug) {
             if (trim($slug) !== '') {
@@ -200,6 +201,7 @@ final class ContentCacheService
     public function forgetPages(array $slugs = []): void
     {
         Cache::forget(CacheKeys::PAGES_PUBLISHED);
+        Cache::forget(CacheKeys::SITEMAP_XML);
 
         $allSlugs = array_values(array_unique([...CacheKeys::KNOWN_PAGE_SLUGS, ...$slugs]));
 

@@ -3,6 +3,18 @@
 @section ('title', __('pages.services.meta_title'))
 @section ('description', __('pages.services.meta_description'))
 
+@php
+    $servicesCatalogJsonLd = $structuredData->encode(
+        $structuredData->addonServicesCatalog($addonServices, $currentLocale, $canonicalUrl),
+    );
+@endphp
+
+@push ('json_ld')
+    <script type="application/ld+json">
+        {!! $servicesCatalogJsonLd !!}
+    </script>
+@endpush
+
 @section ('content')
     @php
         $localeCode = $currentLocale->value;

@@ -4,7 +4,16 @@
 
 @php
     $localeCode = $currentLocale->value;
+    $breadcrumbJsonLd = $structuredData->encode(
+        $structuredData->breadcrumbs($currentLocale, $items, $canonicalUrl),
+    );
 @endphp
+
+@push ('json_ld')
+    <script type="application/ld+json">
+        {!! $breadcrumbJsonLd !!}
+    </script>
+@endpush
 
 <nav class="ln-breadcrumbs" aria-label="{{ __('pages.breadcrumbs.label') }}">
     <ol>

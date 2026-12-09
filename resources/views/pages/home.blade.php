@@ -3,6 +3,37 @@
 @section ('title', __('home.meta.title'))
 @section ('description', __('home.meta.description'))
 
+@push ('head')
+    <link
+        rel="preload"
+        as="image"
+        type="image/webp"
+        media="(max-width: 639px)"
+        href="/images/content/b13-wedding-ceremony-mobile.webp"
+        fetchpriority="high"
+    />
+    <link
+        rel="preload"
+        as="image"
+        type="image/webp"
+        media="(min-width: 640px)"
+        href="/images/content/b13-wedding-ceremony.webp"
+        fetchpriority="high"
+    />
+@endpush
+
+@php
+    $faqSchema = $structuredData->faqPage($faqs);
+@endphp
+
+@if ($faqSchema !== null)
+    @push ('json_ld')
+        <script type="application/ld+json">
+            {!! $structuredData->encode($faqSchema) !!}
+        </script>
+    @endpush
+@endif
+
 @section ('content')
     @php
         $localeCode = $currentLocale->value;
@@ -742,7 +773,7 @@
                                 }}</span>
                                 <h3 class="m-0 text-lg font-semibold text-[#302923]">
                                     <a
-                                        class="text-inherit no-underline hover:text-[#984830]"
+                                        class="inline-flex items-center text-inherit no-underline hover:text-[#984830] max-md:min-h-[44px]"
                                         href="{{ $packageUrl }}"
                                         data-cta-id="package-{{ $package->slug }}"
                                     >
@@ -1214,7 +1245,7 @@
                             </div>
                             <h3 class="m-0 text-lg leading-snug font-semibold text-[#302923]">
                                 <a
-                                    class="text-inherit no-underline hover:text-[#984830]"
+                                    class="inline-flex min-h-[44px] items-center text-inherit no-underline hover:text-[#984830]"
                                     href="{{ $postUrl }}"
                                 >
                                     {{

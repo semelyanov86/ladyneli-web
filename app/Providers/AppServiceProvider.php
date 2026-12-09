@@ -6,6 +6,7 @@ namespace App\Providers;
 
 use App\View\Composers\LayoutComposer;
 use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\View;
@@ -26,6 +27,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        Model::preventLazyLoading(! $this->app->isProduction());
+
         View::composer(['layouts.app', 'components.site.*', 'pages.*'], LayoutComposer::class);
 
         RateLimiter::for('lead-submissions', static function (Request $request): array {
